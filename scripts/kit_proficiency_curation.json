@@ -21010,7 +21010,7 @@
    "specialization": null
   },
   "unmatched": [],
-  "doubts": "The page says Moonsea rogues should always be non-player characters (generally evil); hidden until the user decides."
+  "doubts": "Made playable by the user (2026-11-28); the NPC warning stays in the note."
  },
  {
   "id": "rogues_of_the_old_empires",
@@ -24199,11 +24199,25 @@
  {
   "id": "alakvalt",
   "proficiencies": {
-   "bonus": [],
+   "bonus": [
+    "Animal Lore"
+   ],
    "bonusChoices": [],
    "required": [],
    "requiredChoices": [],
-   "recommended": [],
+   "recommended": [
+    "Animal Handling",
+    "Animal Training",
+    "Dancing",
+    "Disguise",
+    "Direction Sense",
+    "Herding",
+    "Hunting",
+    "Jumping",
+    "Singing",
+    "Tracking",
+    "Tribal Lore"
+   ],
    "forbidden": []
   },
   "weapons": {
@@ -24215,16 +24229,29 @@
    "specialization": null
   },
   "unmatched": [],
-  "doubts": null
+  "doubts": "Class decided by the user (2026-11-28) from the page: ranger experience table and 'none of the ranger's special benefits'."
  },
  {
   "id": "sarkany",
   "proficiencies": {
-   "bonus": [],
+   "bonus": [
+    "Animal Lore"
+   ],
    "bonusChoices": [],
    "required": [],
    "requiredChoices": [],
-   "recommended": [],
+   "recommended": [
+    "Appraising",
+    "Blind-fighting",
+    "Dancing",
+    "Direction Sense",
+    "Gaming",
+    "Gem Cutting",
+    "Set Snares",
+    "Singing",
+    "Tribal Lore",
+    "Weather Sense"
+   ],
    "forbidden": []
   },
   "weapons": {
@@ -24236,28 +24263,54 @@
    "specialization": null
   },
   "unmatched": [],
-  "doubts": null
+  "doubts": "Class decided by the user (2026-11-28) from the page: ranger experience table; 'paladin' read as a misprint. Could be Paladin."
  },
  {
   "id": "boszorkany",
   "proficiencies": {
-   "bonus": [],
+   "bonus": [
+    "Ancient History",
+    "Herbalism"
+   ],
    "bonusChoices": [],
    "required": [],
    "requiredChoices": [],
-   "recommended": [],
+   "recommended": [
+    "Animal Lore",
+    "Animal Training",
+    "Astrology",
+    "Blind-fighting",
+    "Cooking",
+    "Dancing",
+    "Direction Sense",
+    "Disguise",
+    "Healing",
+    "Languages, Ancient",
+    "Pottery",
+    "Religion",
+    "Seamstress/Tailor",
+    "Spellcraft",
+    "Weather Sense",
+    "Weaving"
+   ],
    "forbidden": []
   },
   "weapons": {
    "required": [],
    "requiredChoices": [],
-   "recommended": [],
+   "recommended": [
+    "Bill",
+    "Footman's flail",
+    "Scimitar",
+    "Quarterstaff",
+    "Sickle"
+   ],
    "forbidden": [],
    "allowed": [],
    "specialization": null
   },
   "unmatched": [],
-  "doubts": null
+  "doubts": "Class decided by the user (2026-11-28) from the page: loses priest spheres and turning, gains wizard schools: a priest base. 'Flail' read as Footman's flail; the 'Other' list (any bow, polearm, spear...) stays in the text."
  },
  {
   "id": "mystery_man",
@@ -24278,7 +24331,7 @@
    "specialization": null
   },
   "unmatched": [],
-  "doubts": null
+  "doubts": "Class decided by the user (2026-11-28) from the page: \"cannot be specialized mages\" makes it a mage kit; the clerical magic line only describes the tribe."
  },
  {
   "id": "tribal_scout",
@@ -24299,28 +24352,42 @@
    "specialization": null
   },
   "unmatched": [],
-  "doubts": null
+  "doubts": "Class decided by the user (2026-11-28) from the page: it rewrites thief skills, so Thief."
  },
  {
   "id": "zande_witch_woman",
   "proficiencies": {
    "bonus": [],
    "bonusChoices": [],
-   "required": [],
+   "required": [
+    "Herbalism"
+   ],
    "requiredChoices": [],
-   "recommended": [],
+   "recommended": [
+    "Cooking",
+    "Brewing",
+    "Healing",
+    "Intimidation",
+    "Observation"
+   ],
    "forbidden": []
   },
   "weapons": {
-   "required": [],
+   "required": [
+    "Short sword"
+   ],
    "requiredChoices": [],
-   "recommended": [],
+   "recommended": [
+    "Spear",
+    "Short bow",
+    "Sling"
+   ],
    "forbidden": [],
    "allowed": [],
    "specialization": null
   },
   "unmatched": [],
-  "doubts": null
+  "doubts": "Class decided by the user (2026-11-28) from the page: \"specialists of the school of enchantment\": Mage (enchanter). 'Bow' read as Short bow."
  },
  {
   "id": "manikin",
