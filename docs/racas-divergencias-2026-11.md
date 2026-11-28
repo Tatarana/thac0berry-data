@@ -181,7 +181,7 @@ Sem cenário do Forge claro no texto ou na fonte (artigos da Dragon Magazine e a
 - **Dryad** cita Krynn só em exemplos; o artigo é geral: escondida (decisão).
 - **Sundered Dwarf**: sem cenário no texto do Complete Book of Dwarves: subraça Core.
 - **Hengeyokai** e as **Half-Chiang/Shen Lung** são de Kara-Tur (Oriental Adventures); **Aranea, Lupin, Rakasta, Tortle** são de Red Steel (Savage Coast); **Fomorian** e **The Sidhe** são do Celts Campaign Sourcebook; **Trollborn** é de Vikings.
-- **Stout Halfling** e **Tallfellow Halfling**: o livro dá "+1 DEX or CON" / "+1 DEX or WIS"; o dado estruturado só tem o +1 DEX. O app aplica só o +1 DEX; a escolha fica no texto (`abilityScoreAdjustmentsText`).
+- **Stout Halfling** e **Tallfellow Halfling**: o livro dá "+1 DEX or CON" / "+1 DEX or WIS". O +1 vai para `abilityScoreAdjustmentChoice` (DEX é o padrão; o jogador escolhe no app); fica fixo só o −1 STR. Tallfellow: WIS mínimo minerado como 37, corrigido para 7 (`abilityScoreRequirementsFix`).
 
 ## Ids, nomes e duplicatas
 
