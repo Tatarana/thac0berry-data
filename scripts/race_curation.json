@@ -1737,12 +1737,15 @@
   "stout_halfling": {
    "campaignSetting": null,
    "playable": true,
-   "baseRace": "halfling"
+   "baseRace": "halfling",
+   "abilityScoreAdjustmentChoice": {"modifier": 1, "options": ["DEX", "CON"]}
   },
   "tallfellow_halfling": {
    "campaignSetting": null,
    "playable": true,
-   "baseRace": "halfling"
+   "baseRace": "halfling",
+   "abilityScoreAdjustmentChoice": {"modifier": 1, "options": ["DEX", "WIS"]},
+   "abilityScoreRequirementsFix": {"WIS": {"min": 7}}
   },
   "furchin_polar_halflings": {
    "campaignSetting": null,

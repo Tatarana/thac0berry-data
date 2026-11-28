@@ -239,10 +239,25 @@ def build(mined, cur):
             if m.get(key) is not None:
                 r[key] = m[key]
         reqs = c["abilityScoreRequirements"] if "abilityScoreRequirements" in c else m["abilityScoreRequirements"]
+        # Correção pontual de mineração (Tallfellow: WIS mínimo 37 → 7, confirmado pelo usuário).
+        if reqs and c.get("abilityScoreRequirementsFix"):
+            reqs = {k: dict(v) for k, v in reqs.items()}
+            for ab, fix in c["abilityScoreRequirementsFix"].items():
+                reqs.setdefault(ab, {}).update(fix)
         if reqs:
             r["abilityScoreRequirements"] = reqs
-        if m.get("abilityScoreAdjustments"):
-            r["abilityScoreAdjustments"] = [{"ability": a["ability"], "modifier": a["modifier"]} for a in m["abilityScoreAdjustments"]]
+        adj = [{"ability": a["ability"], "modifier": a["modifier"]} for a in (m.get("abilityScoreAdjustments") or [])]
+        # Ajuste à escolha do jogador ("+1 DEX or CON"): sai da lista fixa e vai para abilityScoreAdjustmentChoice.
+        choice = c.get("abilityScoreAdjustmentChoice")
+        if choice:
+            first = {"ability": choice["options"][0], "modifier": choice["modifier"]}
+            if first not in adj:
+                sys.exit(f"{mid}: o ajuste fixo não tem {first} para virar escolha")
+            adj.remove(first)
+        if adj:
+            r["abilityScoreAdjustments"] = adj
+        if choice:
+            r["abilityScoreAdjustmentChoice"] = {"modifier": choice["modifier"], "options": list(choice["options"])}
         limits, any_unlimited = norm_limits(c.get("classLevelLimits", m["classLevelLimits"]))
         if limits:
             r["classLevelLimits"] = limits
@@ -489,7 +504,7 @@ def write_doc(records, rows, mined):
     L.append("- **Dryad** cita Krynn só em exemplos; o artigo é geral: escondida (decisão).")
     L.append("- **Sundered Dwarf**: sem cenário no texto do Complete Book of Dwarves: subraça Core.")
     L.append("- **Hengeyokai** e as **Half-Chiang/Shen Lung** são de Kara-Tur (Oriental Adventures); **Aranea, Lupin, Rakasta, Tortle** são de Red Steel (Savage Coast); **Fomorian** e **The Sidhe** são do Celts Campaign Sourcebook; **Trollborn** é de Vikings.")
-    L.append("- **Stout Halfling** e **Tallfellow Halfling**: o livro dá \"+1 DEX or CON\" / \"+1 DEX or WIS\"; o dado estruturado só tem o +1 DEX. O app aplica só o +1 DEX; a escolha fica no texto (`abilityScoreAdjustmentsText`).")
+    L.append("- **Stout Halfling** e **Tallfellow Halfling**: o livro dá \"+1 DEX or CON\" / \"+1 DEX or WIS\". O +1 vai para `abilityScoreAdjustmentChoice` (DEX é o padrão; o jogador escolhe no app); fica fixo só o −1 STR. Tallfellow: WIS mínimo minerado como 37, corrigido para 7 (`abilityScoreRequirementsFix`).")
     L.append("")
     L.append("## Ids, nomes e duplicatas")
     L.append("")

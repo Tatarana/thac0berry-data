@@ -39,6 +39,15 @@
         "modifier": { "type": "integer" }
       }
     },
+    "AbilityAdjustmentChoice": {
+      "type": "object",
+      "description": "Ajuste em que o jogador escolhe o atributo (Stout Halfling: +1 DEX ou CON). A primeira opção é o padrão.",
+      "required": ["modifier", "options"],
+      "properties": {
+        "modifier": { "type": "integer" },
+        "options": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/AbilityKey" } }
+      }
+    },
     "LevelLimit": {
       "type": "object",
       "required": ["class", "levelLimit"],
@@ -117,6 +126,7 @@
 
         "abilityScoreRequirements": { "$ref": "#/$defs/AbilityRequirements" },
         "abilityScoreAdjustments": { "type": ["array", "null"], "items": { "$ref": "#/$defs/AbilityAdjustment" } },
+        "abilityScoreAdjustmentChoice": { "$ref": "#/$defs/AbilityAdjustmentChoice" },
         "abilityScoreRequirementsText": { "type": ["string", "null"] },
         "abilityScoreAdjustmentsText": { "type": ["string", "null"] },
         "noLevelLimit": { "type": "boolean", "description": "Sem limite de nível em nenhuma classe (humano, Half-Vistani)." },

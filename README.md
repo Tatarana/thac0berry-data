@@ -106,6 +106,11 @@ Gerado por `scripts/build_races.py` a partir de `../thac0berry-data-mining/data/
 (157 registros) e da curadoria `scripts/race_curation.json`. Para mudar uma raça, edite a
 curadoria e rode o script de novo (não edite o JSON à mão).
 
+- **Ajuste à escolha** (`abilityScoreAdjustmentChoice`, 2026-11-28): quando o livro dá "+1 DEX or
+  CON" (Stout e Tallfellow Halfling), o +1 sai de `abilityScoreAdjustments` e vira `{modifier,
+  options}`; a primeira opção é o padrão e o jogador escolhe no app. Na curadoria, o mesmo campo;
+  `abilityScoreRequirementsFix` corrige um valor minerado errado sem copiar a faixa inteira.
+
 - **As 17 raças que o app web tinha em código** (6 do PHB, 10 planares, Half-Vistani) vêm da
   curadoria com os valores do app (PHB Tabela 7, Planewalker's Handbook, Domains of Dread): são a
   verdade. A mineração só empresta textos. Onde ela discorda, nada é trocado e a diferença vai

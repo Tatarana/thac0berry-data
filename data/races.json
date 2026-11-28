@@ -4235,14 +4235,17 @@
     },
     "abilityScoreAdjustments": [
       {
-        "ability": "DEX",
-        "modifier": 1
-      },
-      {
         "ability": "STR",
         "modifier": -1
       }
     ],
+    "abilityScoreAdjustmentChoice": {
+      "modifier": 1,
+      "options": [
+        "DEX",
+        "CON"
+      ]
+    },
     "classLevelLimits": [
       {
         "class": "Cleric",
@@ -4344,7 +4347,7 @@
         "max": 18
       },
       "WIS": {
-        "min": 37,
+        "min": 7,
         "max": 19
       },
       "CHA": {
@@ -4354,14 +4357,17 @@
     },
     "abilityScoreAdjustments": [
       {
-        "ability": "DEX",
-        "modifier": 1
-      },
-      {
         "ability": "STR",
         "modifier": -1
       }
     ],
+    "abilityScoreAdjustmentChoice": {
+      "modifier": 1,
+      "options": [
+        "DEX",
+        "WIS"
+      ]
+    },
     "classLevelLimits": [
       {
         "class": "Cleric",
