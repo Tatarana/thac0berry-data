@@ -61,10 +61,14 @@ leem `../thac0berry-data-mining/data`.
   `mechanics` sai quase vazio: requisitos de atributo, proficiências bônus e slots ficam só no
   texto (`features`). `startingCash` só com fórmula de dados e moeda gp/cp/sp explícita.
   Fora (19, lista em `EXCLUDED` e `MANUAL`): 6 do Masque of the Red Death (classes próprias),
-  kits de dragão e 9 com classe ambígua (Zande Witch Woman, Tribal Scout, Mystery Man, Sarkany,
+  kits de dragão e 9 com classe ambígua (decididos depois, ver `docs/kits-faltantes-2026-11.md`: Zande Witch Woman, Tribal Scout, Mystery Man, Sarkany,
   Alakvalt, Boszorkany, Courier, Kshatriya, Manikin).
-- Nomes de kit precisam ser únicos (a ficha guarda o kit pelo nome). Já existe um duplicado:
-  "Forester" (ids `forester` e `forester_the_complete`).
+- Nomes de kit precisam ser únicos (a ficha guarda o kit pelo nome). O único duplicado,
+  "Forester", foi resolvido em 2026-11-28: o do Demihumans of the Realms virou "Forester - Faerûn".
+- **Demihumans of the Realms** (2026-11-28, `scripts/fix_demihumans_of_the_realms_kits.py`): os 35
+  kits com o quadro "{{Navbox Demihumans of the Realms}}" na página estavam com o livro de um
+  Complete Handbook; agora `sourceBook` = "Demihumans of the Realms" e `setting` = "Forgotten
+  Realms". Rodar depois de `add_*_kits.py`, que regravam o kit minerado.
 
 ## Proficiências e armas dos kits (2026-11-17)
 

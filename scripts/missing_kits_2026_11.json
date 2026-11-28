@@ -4461,10 +4461,9 @@
      "specialization": null
     },
     "unmatched": [],
-    "doubts": "The page says Moonsea rogues should always be non-player characters (generally evil); hidden until the user decides."
+    "doubts": "Made playable by the user (2026-11-28); the NPC warning stays in the note."
    },
-   "playable": false,
-   "hiddenReason": "undecided"
+   "note": "The book says Moonsea rogues should usually be non-player characters (generally evil); playable at the DM's discretion."
   },
   "rogues_of_the_old_empires": {
    "group": "Rogue",
@@ -9596,23 +9595,36 @@
   },
   "alakvalt": {
    "group": "Warrior",
-   "subclass": "Fighter",
-   "allowed": [],
+   "subclass": "Ranger",
+   "allowed": [
+    "Ranger"
+   ],
    "races": null,
    "abilities": {},
    "alignments": [],
    "setting": null,
-   "cash": null,
-   "note": "Taltos shapeshifter; the page does not say the class.",
-   "playable": false,
-   "hiddenReason": "undecided",
+   "cash": "2d4x10 gp",
    "curation": {
     "proficiencies": {
-     "bonus": [],
+     "bonus": [
+      "Animal Lore"
+     ],
      "bonusChoices": [],
      "required": [],
      "requiredChoices": [],
-     "recommended": [],
+     "recommended": [
+      "Animal Handling",
+      "Animal Training",
+      "Dancing",
+      "Disguise",
+      "Direction Sense",
+      "Herding",
+      "Hunting",
+      "Jumping",
+      "Singing",
+      "Tracking",
+      "Tribal Lore"
+     ],
      "forbidden": []
     },
     "weapons": {
@@ -9624,28 +9636,41 @@
      "specialization": null
     },
     "unmatched": [],
-    "doubts": null
-   }
+    "doubts": "Class decided by the user (2026-11-28) from the page: ranger experience table and 'none of the ranger's special benefits'."
+   },
+   "note": "Taltos shapeshifter: ranger experience table, none of the ranger's special benefits; no armor."
   },
   "sarkany": {
    "group": "Warrior",
-   "subclass": "Fighter",
-   "allowed": [],
+   "subclass": "Ranger",
+   "allowed": [
+    "Ranger"
+   ],
    "races": null,
    "abilities": {},
    "alignments": [],
    "setting": null,
-   "cash": null,
-   "note": "Taltos \"drakos\"; the page does not say the class.",
-   "playable": false,
-   "hiddenReason": "undecided",
+   "cash": "2d6x10 gp",
    "curation": {
     "proficiencies": {
-     "bonus": [],
+     "bonus": [
+      "Animal Lore"
+     ],
      "bonusChoices": [],
      "required": [],
      "requiredChoices": [],
-     "recommended": [],
+     "recommended": [
+      "Appraising",
+      "Blind-fighting",
+      "Dancing",
+      "Direction Sense",
+      "Gaming",
+      "Gem Cutting",
+      "Set Snares",
+      "Singing",
+      "Tribal Lore",
+      "Weather Sense"
+     ],
      "forbidden": []
     },
     "weapons": {
@@ -9657,54 +9682,88 @@
      "specialization": null
     },
     "unmatched": [],
-    "doubts": null
-   }
+    "doubts": "Class decided by the user (2026-11-28) from the page: ranger experience table; 'paladin' read as a misprint. Could be Paladin."
+   },
+   "note": "Taltos drakos: ranger experience table; the page also says \"none of the paladin's special abilities\" (likely a misprint). Donates 10% of wealth to the totem dragon."
   },
   "boszorkany": {
    "group": "Priest",
-   "subclass": "Any Priest",
-   "allowed": [],
+   "subclass": "Cleric",
+   "allowed": [
+    "Cleric",
+    "Specialty Priest"
+   ],
    "races": null,
    "abilities": {},
-   "alignments": [],
+   "alignments": [
+    "Neutral Good",
+    "True Neutral",
+    "Neutral Evil",
+    "Chaotic Good",
+    "Chaotic Neutral",
+    "Chaotic Evil"
+   ],
    "setting": null,
-   "cash": null,
-   "note": "Taltos witch (\"religion and spellcasting tradition\"); priest or wizard unclear.",
-   "playable": false,
-   "hiddenReason": "undecided",
+   "cash": "2d6x10 gp",
    "curation": {
     "proficiencies": {
-     "bonus": [],
+     "bonus": [
+      "Ancient History",
+      "Herbalism"
+     ],
      "bonusChoices": [],
      "required": [],
      "requiredChoices": [],
-     "recommended": [],
+     "recommended": [
+      "Animal Lore",
+      "Animal Training",
+      "Astrology",
+      "Blind-fighting",
+      "Cooking",
+      "Dancing",
+      "Direction Sense",
+      "Disguise",
+      "Healing",
+      "Languages, Ancient",
+      "Pottery",
+      "Religion",
+      "Seamstress/Tailor",
+      "Spellcraft",
+      "Weather Sense",
+      "Weaving"
+     ],
      "forbidden": []
     },
     "weapons": {
      "required": [],
      "requiredChoices": [],
-     "recommended": [],
+     "recommended": [
+      "Bill",
+      "Footman's flail",
+      "Scimitar",
+      "Quarterstaff",
+      "Sickle"
+     ],
      "forbidden": [],
      "allowed": [],
      "specialization": null
     },
     "unmatched": [],
-    "doubts": null
-   }
+    "doubts": "Class decided by the user (2026-11-28) from the page: loses priest spheres and turning, gains wizard schools: a priest base. 'Flail' read as Footman's flail; the 'Other' list (any bow, polearm, spear...) stays in the text."
+   },
+   "note": "Taltos witch: adds the wizard schools of Enchantment/Charm and Conjuration/Summoning; no Astral or Combat spheres; cannot help turn undead."
   },
   "mystery_man": {
    "group": "Wizard",
    "subclass": "Wizard",
-   "allowed": [],
+   "allowed": [
+    "Mage"
+   ],
    "races": null,
    "abilities": {},
    "alignments": [],
    "setting": null,
    "cash": null,
-   "note": "Page: \"cannot be specialized mages\" suggests a mage kit, but it also talks about clerical magic.",
-   "playable": false,
-   "hiddenReason": "undecided",
    "curation": {
     "proficiencies": {
      "bonus": [],
@@ -9723,21 +9782,21 @@
      "specialization": null
     },
     "unmatched": [],
-    "doubts": null
-   }
+    "doubts": "Class decided by the user (2026-11-28) from the page: \"cannot be specialized mages\" makes it a mage kit; the clerical magic line only describes the tribe."
+   },
+   "note": "Generalist mage only (\"cannot be specialized mages\")."
   },
   "tribal_scout": {
    "group": "Rogue",
    "subclass": "Thief",
-   "allowed": [],
+   "allowed": [
+    "Thief"
+   ],
    "races": null,
    "abilities": {},
    "alignments": [],
    "setting": null,
    "cash": null,
-   "note": "Replaces find traps with detect ambush (thief skills), but the page does not name the class.",
-   "playable": false,
-   "hiddenReason": "undecided",
    "curation": {
     "proficiencies": {
      "bonus": [],
@@ -9756,41 +9815,60 @@
      "specialization": null
     },
     "unmatched": [],
-    "doubts": null
-   }
+    "doubts": "Class decided by the user (2026-11-28) from the page: it rewrites thief skills, so Thief."
+   },
+   "note": "Detect ambush replaces find traps; no pick pockets, open locks or read languages."
   },
   "zande_witch_woman": {
-   "group": "Priest",
-   "subclass": "Any Priest",
-   "allowed": [],
+   "group": "Wizard",
+   "subclass": "Wizard",
+   "allowed": [
+    "Mage"
+   ],
    "races": null,
    "abilities": {},
-   "alignments": [],
+   "alignments": [
+    "Lawful Good",
+    "Lawful Neutral",
+    "Lawful Evil"
+   ],
    "setting": null,
    "cash": null,
-   "note": "Called by the gods to punish heresy; required short sword; priest or warrior unclear.",
-   "playable": false,
-   "hiddenReason": "undecided",
    "curation": {
     "proficiencies": {
      "bonus": [],
      "bonusChoices": [],
-     "required": [],
+     "required": [
+      "Herbalism"
+     ],
      "requiredChoices": [],
-     "recommended": [],
+     "recommended": [
+      "Cooking",
+      "Brewing",
+      "Healing",
+      "Intimidation",
+      "Observation"
+     ],
      "forbidden": []
     },
     "weapons": {
-     "required": [],
+     "required": [
+      "Short sword"
+     ],
      "requiredChoices": [],
-     "recommended": [],
+     "recommended": [
+      "Spear",
+      "Short bow",
+      "Sling"
+     ],
      "forbidden": [],
      "allowed": [],
      "specialization": null
     },
     "unmatched": [],
-    "doubts": null
-   }
+    "doubts": "Class decided by the user (2026-11-28) from the page: \"specialists of the school of enchantment\": Mage (enchanter). 'Bow' read as Short bow."
+   },
+   "note": "Female only. Specialist enchanter; also casts from the clerical Combat sphere."
   },
   "manikin": {
    "group": "Warrior",

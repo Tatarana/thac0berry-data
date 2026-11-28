@@ -77,7 +77,7 @@ aparecia com "todos os mundos".
 | `humanoid-not-playable` | 19: Complete Book of Humanoids (as raças humanoides não são jogáveis) |
 | `class-not-in-app` | 13: Complete Gladiator's Handbook 7 (classe Gladiator de Dark Sun) e Masque of the Red Death 6 (classes Tradesman e Mystic) |
 | `race-not-playable` | 1: Courier (avariel; a raça Avariel não é jogável em `races.json`) |
-| `undecided` | 11, abaixo |
+| `undecided` | 4 (eram 11; 7 decididos em 2026-11-28, abaixo) |
 
 ## Decisões de grupo e classe
 
@@ -108,7 +108,24 @@ aparecia com "todos os mundos".
   entra escondido pela raça. Os 6 de Masque of the Red Death entram escondidos (classe inexistente). Os 11 abaixo
   ficam para decisão.
 
-## Para decisão do usuário (`hiddenReason: undecided`, 11)
+## Decididos pelo usuário (2026-11-28)
+
+Jogáveis, com a classe lida da página (motivo em `doubts` na curadoria):
+
+| Kit | Classe | Por quê |
+|---|---|---|
+| Rogues of the Moonsea | Thief/Bard (como os irmãos) | Liberado; o aviso "NPC, geralmente malignos" fica na `note`. |
+| Mystery Man | Mage | "cannot be specialized mages" (só generalista). |
+| Tribal Scout | Thief | Reescreve as perícias de ladrão (detect ambush no lugar de find traps). |
+| Zande Witch Woman | Mage (encantadora) | "specialists of the school of enchantment"; só mulheres, sempre lawful. |
+| Boszorkany | Cleric/Specialty Priest | Perde esferas e o turn undead, ganha escolas de mago: base sacerdote. |
+| Alakvalt | Ranger | Tabela de XP do ranger, "none of the ranger's special benefits". |
+| Sarkany | Ranger | Tabela de XP do ranger; o "paladin" da página foi lido como erro (pode ser Paladin). |
+
+Continuam escondidos: Manikin (condição de campanha, não um kit de criação) e Dragon PC, Dragon
+Sage, Ward (esperam uma raça de dragão jogável).
+
+## Para decisão do usuário (lista original, 11)
 
 1. **Rogues of the Moonsea** (Forgotten Realms): a página diz que os ladrões de Moonsea "should always be
    non-player characters" (malignos). Entraria visível; deixei escondido.
