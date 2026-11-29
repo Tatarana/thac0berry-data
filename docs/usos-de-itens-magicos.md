@@ -380,3 +380,448 @@ Animal Friendship (um subagente os tinha como passivos); Dart Ring e Lanolin's R
 | Ring of the Vizier | Stored spell 'up to 10 times' treated as 10 charges (chargeCost 1); item is not flagged charge-based. |
 | Sherry's Ring of Animal Friendship | Moved from passive to the same free function as the Ring of Animal Friendship (consistency). |
 | Sherry's Ring of Animal Friendship | Moved from passive to the same free function as the Ring of Animal Friendship (consistency). |
+
+## Lote 3: Miscellaneous, parte 1 (2026-11-28)
+
+758 itens sem `power.uses`, de "'Ud of the Marids" a "Cloaked Wizardry*" (ordem alfabética): 388 com funções (583 no total), 370 de fora.
+
+### De fora (sem função ativável)
+
+| Item | Motivo |
+|---|---|
+| Aba of Displacement | passive (as cloak of displacement) |
+| Aba of Protection | passive (as cloak of protection) |
+| Aba of the Desert | passive (constant cool strength effect) |
+| Abbor Alz's Brooch of Warning | passive (cannot be surprised) |
+| Accursed Carpet | cursed item that attacks; no activatable power |
+| Aegir's Club | weapon strike only |
+| Aerial Ward | fixed fortress ward; no carried activatable power |
+| Ahto's Sickle | weapon strike only |
+| Airboat | vehicle steered by command and rowing; no discrete power |
+| Alarm Beacon | passive (helm alarm felt by ring wearers) |
+| Alternate World | plot device; summoned being takes the gate |
+| Amulet Against Crystal Balls & ESP | passive |
+| Amulet Against Disease | passive |
+| Amulet of Charm Resistance | passive (+4 saves vs charm) |
+| Amulet of Charming | passive |
+| Amulet of Communication | passive |
+| Amulet of Dragon Warding | passive (AC 0 and spell turning) |
+| Amulet of Dramatic Death | triggers automatically on a lethal attack |
+| Amulet of Elemental Command | refers to Greater Talisman of Elemental Travel |
+| Amulet of Emotions | cursed, passive |
+| Amulet of Hunting | passive (hunting bonus) |
+| Amulet of Immunity to Charm | passive |
+| Amulet of Inescapable Location | cursed, passive |
+| Amulet of Inescapable Location | cursed, passive |
+| Amulet of Insect Repellency | passive |
+| Amulet of Lathander | heals automatically when wearer falls; not activated |
+| Amulet of Leadership | passive (attracts followers) |
+| Amulet of Life Protection | passive |
+| Amulet of Life Protection | passive |
+| Amulet of Magic Resistance | passive |
+| Amulet of Metaspell Influence | passive (boosts metaspells) |
+| Amulet of Neutrality | passive |
+| Amulet of Perpetual Youth | passive |
+| Amulet of Perpetual Youth and Inexperience | cursed, passive |
+| Amulet of Perpetual Youth and Inexperience | cursed, passive |
+| Amulet of Power | periodic weekly boost; no activation stated |
+| Amulet of Proof Against Detection and Location | passive |
+| Amulet of Proof Against Detection and Location | passive |
+| Amulet of Proof Against Detection and Location | passive |
+| Amulet of Protection | passive (as ring of protection) |
+| Amulet of Protection from Alignment Change | passive |
+| Amulet of Protection from Crystal Balls and ESP | passive |
+| Amulet of Protection from Good | passive |
+| Amulet of Protection from Sleep | passive |
+| Amulet of Protection from Turning | passive |
+| Amulet of Psionic Interference | passive (cursed) |
+| Amulet of Psionic Reflection | passive (reflects psionic blast automatically) |
+| Amulet of Psychic Protection | passive |
+| Amulet of Sleeplessness | passive (protection from sleep), cursed |
+| Amulet of Undersea Friendship | passive (permanent friendship) |
+| Amulet of Weakening | passive aura |
+| Amulet of the Beast | silver passive; ivory is a curse on touch |
+| Amulet of the Cairn Hills | passive saves, charges spent automatically |
+| Amulet of the Spirit | passive protection |
+| Anagakok's Fur | passive |
+| Analect of Magic | study tome, no activated power |
+| Anchor of Staying | ship equipment, not a character power |
+| Anchor of Weight | cursed; refers to base item aerial anchor |
+| Anhur's Lance | weapon; refers to base items (rings, amulet of the planes, talisman) |
+| Anklet of Growth | cursed; refers to base item anklet of levitation |
+| Anklet of Hobbling | cursed |
+| Anklet of Sinking | cursed; refers to base item anklet of walking |
+| Anklet of Sure Footing | passive |
+| Anklet of Walking | passive |
+| Antennae of Triangulation | ship sensor, passive |
+| Anvil of the Lortmil Mountains | crafting tool |
+| Apparatus of Kwalish | vehicle operated by levers, not a power |
+| Apparatus of Spikey Owns | cursed |
+| Aquatic* | weapon/armor enhancement, passive |
+| Arabel's Huggable Bear | passive |
+| Arcane Beacon | fixed beacon device |
+| Arcane Formula for a Dracolich | lore/process |
+| Arcane Formula for a Lich | lore/process |
+| Archdruid Cauldron | refers to base items (nine cauldrons), each 1/week |
+| Ardraken's Refreshment Simulacrum | humorous vending construct, no activated power |
+| Arm Harness | automatic melee attack |
+| Arm of Doom | melee attacks and passive touch effect |
+| Armband of Comfort and Sleep | passive |
+| Armband of Death | cursed |
+| Armband of Healing | passive (maximizes cures) |
+| Armband of Music | cursed; refers to base items armband of healing/strength |
+| Armband of Salutation | cursed |
+| Armband of Variable Strength | cursed |
+| Armchair of Amnesia | passive |
+| Armchair of Helplessness | cursed trap |
+| Armchair of Retrieval | trap controlled by a distant creature |
+| Armchair of Ugliness | cursed |
+| Armored Caparison | passive |
+| Arnika's Mirror | lore/plot |
+| Artemus's Cloak of Displacement | passive |
+| Artemus's Cloak of Displacement | passive |
+| Artifurnace | spelljamming helm device |
+| Aruthir's Living Door | fixed door, passive |
+| Ashley's Net of Entrapment | net weapon; web effect only while ensnaring, command word just exempts owner |
+| Ashley's Net of Entrapment | net weapon; web effect only while ensnaring, command word just exempts owner |
+| Attraction Rug | passive |
+| Attraction Sphere | passive |
+| Awl Out | curse that happens on touch |
+| Baba Yaga's Hut | description only; legs strike on their own |
+| Back Door | trap that happens when opened |
+| Backpack of Holding | passive storage |
+| Bag of Beans II | alternative random table for bag of beans |
+| Bag of Devouring | cursed, passive |
+| Bag of Holding | passive storage |
+| Bag of Holding | passive storage |
+| Bag of Infinite Wealth | passive |
+| Bag of Plenty | passive (upgrades coins left inside 24 hours) |
+| Bag of Returning | passive |
+| Bag of Transmuting | cursed, passive |
+| Bag of Transmuting | cursed, passive |
+| Bag of Traveling | storage of fixed mundane gear |
+| Bahija's Slippers of Spider Climbing | passive (spider climbing while worn) |
+| Bahija's Slippers of Spider Climbing | passive (spider climbing while worn) |
+| Ball of Avian Attraction | passive while uncovered |
+| Ball of Endless String | passive |
+| Balor Whip | weapon strike only |
+| Baltron's Hand Mirror | passive (shows parasites when looked into) |
+| Baltron's Razor | passive (sharp razor) |
+| Bands of Bird Restraint | passive |
+| Bands of Denial | passive |
+| Bands of Might | passive Strength bonus |
+| Banner Protection II | passive aura |
+| Banner of Attraction | passive (when seen) |
+| Banner of Ferocity | passive aura |
+| Banner of Friendship | passive (when seen) |
+| Banner of Insults | passive (when seen) |
+| Banner of Privacy | passive (when seen) |
+| Banner of Protection | passive ward once hoisted (blocks 5th+ level spells) |
+| Banner of Renown | passive morale aura |
+| Banner of Terror | passive fear aura |
+| Baphomet's Bardiche | weapon strike only |
+| Bardic Helm | spelljamming helm; passive propulsion while music is played |
+| Barding of Missile Protection | passive AC bonus (command only resizes) |
+| Barrel of Hiding | passive concealment |
+| Barrel of Monkeys | curse that just happens |
+| Barrel of Poverty | curse that just happens |
+| Basin of Hidden Dangers | curse that just happens |
+| Basket of Devouring | passive |
+| Bead of Oblivion | artifact with always-on area effect; lore |
+| Bedroll of Dryness | passive |
+| Belial's Military Fork | weapon strike only |
+| Bell of Doom | automatic guardian bell (rings when perimeter violated) |
+| Bell of Lament | automatic guardian bell |
+| Bell of Treachery | guardian bell; text gives no user activation |
+| Bell of Warning | passive ship alarm |
+| Bell's Palette of Identity | passive protection via painted portrait |
+| Belt of Goblinoid Protection | passive AC/save bonus |
+| Beltpouch of Disappearance | cursed bag of holding; no activatable power |
+| Bench of Encumbrance | curse that just happens |
+| Benson's Scarab of Uncertain Friendship | passive |
+| Benson's Scarab of Uncertain Friendship | passive |
+| Bigby's Demanding Battering Ram | siege ram; passive triple damage |
+| Bimbomushi | passive AC/save bonus |
+| Bimbomushi | passive AC/save bonus |
+| Birth Spoon | passive luck effect; no activatable power |
+| Black Crown of Aerdy | passive bonuses and curse |
+| Black Crystal Door | door; only opens by command word |
+| Black Ivory Horn | cursed: summoned dragonne attacks the blower |
+| Black Quiver | weapon strike only (arrow effects on hit) |
+| Black Sickle | weapon strike only |
+| Black Wall | fixed wall; random aroma table only |
+| Blanket of Comfort | passive |
+| Blanket of Devouring | cursed |
+| Blanket of Protection | passive (while asleep) |
+| Blashphor's Magical Diapers and Crib of Pushing | passive; lore/novelty |
+| Bloodcoin | passive swindle power with curse |
+| Blowgun of Accuracy | weapon bonus only |
+| Blowgun of Distance | weapon range bonus only |
+| Blowgun of Wild Emotions | weapon strike only (dart effects on hit) |
+| Blue Mirror | trap |
+| Bolas of Sunlight | thrown weapon, nonmagical |
+| Bolder's Cloak of the Rogue | passive (skill/AC bonuses, hidden pockets) |
+| Boli | passive (offering-based proficiency bonus) |
+| Bolts of Lightning | ammunition; weapon strike only |
+| Boots of Balance | passive |
+| Boots of Carrying | passive |
+| Boots of Cleanliness | passive (cosmetic shine) |
+| Boots of Cloudwalking | passive |
+| Boots of Comfort | passive |
+| Boots of Concealing | passive |
+| Boots of Dancing | cursed |
+| Boots of Dancing | cursed |
+| Boots of Elvenkind | passive |
+| Boots of Elvenkind | passive |
+| Boots of Feather Falling | passive (permanent feather fall) |
+| Boots of Gentle Thievery II | passive (as boots of elvenkind) with geas |
+| Boots of Jogging | passive |
+| Boots of Speed | passive |
+| Boots of Speed | passive |
+| Boots of Star Striding | passive |
+| Boots of Stomping | passive |
+| Boots of Striding and Springing | passive |
+| Boots of Traveling and Leaping | passive |
+| Boots of the North | passive |
+| Boots of the North | passive |
+| Bottle of Containment | storage container |
+| Bottle of Evaporation | storage container (unreliable) |
+| Bottle of Preservation | passive |
+| Bowl of Watery Death | cursed item, traps the user |
+| Bowling Ball | weapon strike only |
+| Box of Many Holdings | passive storage |
+| Box of Preservation | passive |
+| Box of Preservation | passive |
+| Bracelet of Hog-Tying | cursed item |
+| Bragi's Harp of Calm | passive save bonus while played |
+| Brassier of Defense | passive AC bonus |
+| Brazier of Sleep Smoke | cursed item |
+| Bridle of Acquiesce | passive |
+| Bridle of Control | passive |
+| Bridle of Listening | passive |
+| Bridle of Speaking | passive |
+| Bridle of Taming | passive |
+| Bright White Rectangle | passive save bonus |
+| Broken Harp | cursed item |
+| Bronzewood Cudgel | weapon strike only |
+| Brooch of Falling | triggers automatically on a fall (3d10 charges) |
+| Brooch of Number Numbing | passive |
+| Brooch of Shielding | passive absorption |
+| Brooch of Shielding | passive absorption |
+| Broom of Animated Attack | cursed item |
+| Broom of Blindness | cursed item |
+| Broom of Sweeping | no activation described |
+| Brush of Detangling | passive |
+| Bubble Pipe | cursed item, triggers automatically |
+| Buckle of Faulty Lockpicks | cursed passive penalty |
+| Buckle of Lockpicks | passive skill bonus |
+| Buckle of Opening | cursed item |
+| Buckle of Protection | passive AC/save bonus |
+| Bucknard's Everfull Purse | passive |
+| Bucknard's Everfull Purse | passive |
+| Bugle of Reviving | cursed item; refers to base item bugle of waking |
+| Building Liar | no activatable power (bragging harp) |
+| Burning Wheel | refers to base item Wheel of Lighting; cursed heat effect |
+| Bush of Lemmikainen | passive warning (bleeds); lore |
+| Button of Confusion | curse that just happens |
+| Button of Rosy Vision | passive: holder sees through the paired button |
+| Caftan of Protection | passive (as cloak of protection) |
+| Cage of Entrapment | cursed lookalike of cage of carrying |
+| Cameo of Incompetence | cursed lookalike of cameo of appearance |
+| Can of Preserving | passive container |
+| Can of Worms | cursed: releases grayworms |
+| Candle Snuffer of Exploding | cursed lookalike: explodes as 10d6 fireball, destroyed |
+| Candle of Convocation | joke/cursed: strands party on another plane |
+| Candle of Everburning | passive: unquenchable 24-hour light |
+| Candle of Evocation | text too vague |
+| Candle of Unfailing Light | passive: unquenchable light |
+| Cane of Age | cursed; weapon strike only |
+| Cane of Blindness | cursed; weapon strike only |
+| Cane of Stiffness | curse that just happens |
+| Canister of Curses | cursed lookalike of canister of condiments |
+| Canteen of Coolness | passive |
+| Canteen of Purification | passive |
+| Cap of Evil | curse (alignment change) |
+| Cap of Sleep | curse that just happens |
+| Cap of the Beguiler | passive true sight while worn |
+| Caparison of Comparison | cursed caparison |
+| Caparison of Enslavement | cursed caparison |
+| Caparison of Protection | passive (AC/save bonus) |
+| Caparison of Silence | passive |
+| Caparison of Sustenance | passive |
+| Cape of Good Hope | passive (morale/save bonus) |
+| Cape of Horns | cursed: command only grows horns |
+| Cape of Protection | passive AC/save bonus |
+| Cape of Reeking | cursed |
+| Carnelian Idol | curse/plot item |
+| Carpet of Diving | cursed |
+| Carpet of Frying | cursed |
+| Cart of Convenience | passive |
+| Carving of Restful Sleep | cursed |
+| Case of Compression | passive |
+| Catapult | passive attack/range bonus |
+| Cauldron of Blindness | cursed |
+| Cauldron of Entrancement | cursed |
+| Ceiling Wax | cursed trap item |
+| Celestial Astrolabe | always on, cannot be turned off |
+| Censer of Conduct | cursed |
+| Censer of Controlling Air Elementals | joke item, no usable power |
+| Censer of Summoning Hostile Air Elementals | cursed |
+| Censer of Summoning Hostile Air Elementals | cursed |
+| Cerulean Blue Rhomboid | passive (free action) |
+| Chain Daisy | no activatable power |
+| Chain Gong | cursed |
+| Chalice of Colors | passive (always changes colors) |
+| Chalice of Irreversibility | cursed |
+| Chalice of Poison | cursed |
+| Chameleon Cloak | passive camouflage |
+| Chandrasakar's Air Spores | lore only |
+| Chandrasakar's Air Spores | lore only |
+| Chaplet of Creature Recognition | passive |
+| Chariot of Ra | passive bonuses |
+| Chariot of Vix | passive haste/levitation |
+| Charm of Pest Protection | passive |
+| Charm of Protection from Disease | passive |
+| Charm of Protection from Fire | passive |
+| Charm of Protection from Spirits | passive |
+| Charm of Protection from Theft | passive |
+| Charm of Resource | random type table, activation not described |
+| Charm of Sympathetic Heating | passive |
+| Charm of Tree Climbing | passive (+20% climb trees) |
+| Chest of Zorathus | no activatable power (trapped lock) |
+| Chicken Heart | curse (command word makes wearer fearful) |
+| Chilling Snare | placed trap; random effects on contact |
+| Chime of Hunger | refers to base item chime of opening; curse |
+| Circlet of Underwater Speech | passive |
+| Circlet of the Adder | passive; only unlocks the flail, curse |
+| Circlet of the Wyrm | passive |
+| Claws of Raking | weapon strike only (claws on command) |
+| Clear Pink Sphere | passive |
+| Clear Sphere | passive |
+| Cleats of Gripping | passive |
+| Cloak Clasp of Holding | mundane command (clasp holds/releases) |
+| Cloak of Appearance | passive |
+| Cloak of Blackflame | passive |
+| Cloak of Comfort | passive |
+| Cloak of Displacement | passive |
+| Cloak of Displacement | passive |
+| Cloak of Echoes | passive (cursed) |
+| Cloak of Elvenkind | passive |
+| Cloak of Elvenkind | passive |
+| Cloak of Guarding | passive |
+| Cloak of Plenty | passive (refills daily) |
+| Cloak of Poisonousness | curse; no activatable power |
+| Cloak of Poisonousness | curse; no activatable power |
+| Cloak of Protection | passive (AC and saves) |
+| Cloak of Protection +2 | passive (AC and saves) |
+| Cloak of Reflection | passive (spell reflection) |
+| Cloak of Survival | passive |
+| Cloak of Symbiotic Protection | passive |
+| Cloak of Warmth | passive |
+| Cloak of Weather | passive |
+| Cloak of the Hellfurnaces | passive |
+| Cloak of the Manta Ray | passive; tail spine is an attack |
+| Cloak of the Manta Ray II | passive; tail spine is an attack |
+| Cloaked Wizardry* | passive enhancement (no magic aura) |
+| Cloth of Cleanliness | passive |
+| Cloth of Perfect Fit | passive |
+| Cloth of Polishing | ordinary use (rubbing), no activated power |
+| Cloth of Polishing | ordinary use (rubbing), no activated power |
+| Cloud Castle | construction lore, no item power |
+| Cloud Castle II | construction lore, no item power |
+| Coal of Warmth | passive |
+| Coat of the Seas | passive |
+| Coin of Almor | curse that just happens |
+| Cold Fire | passive light source |
+| Collar of Charisma | activates itself automatically |
+| Collar of Protection | passive protection bonus |
+| Collar of Stiffness | passive |
+| Collar of Strangling | curse that just happens |
+| Collar of Tusmit | passive |
+| Combination Log | refers to base items (other magical logs) |
+| Cone of Communication | passive, always on |
+| Conical Hat | curse that just happens |
+| Continual Light Reflector | passive light source |
+| Continual Torch | passive light source |
+| Cool Hand Lute | passive resistance and side effects |
+| Cooling Fan | mechanical, works while cranked; no activated power |
+| Copper Bracelet | glow only, no function |
+| Copper Coin | passive location sense |
+| Cord of Ekbir | weapon strike only |
+| Cosmetology | works automatically when worn |
+| Cot of Entrapment | refers to base item cot of suspension; curse |
+| Cot of Restlessness | refers to base item cot of suspension; curse |
+| Cowl of Warding | passive, all powers automatic |
+| Cronus's Sickle | weapon strike only |
+| Crown of Souls | lore only, powers detailed elsewhere |
+| Crown of Souls II | lore only, powers not given |
+| Crown of Yarus | plot item |
+| Crown of the Stars | works as a minor helm (ship propulsion), no activated power |
+| Crown of the Unicorns | passive communication |
+| Crown of the Void | passive, functions continuously |
+
+### Dúvidas registradas na leitura
+
+| Item | Dúvida |
+|---|---|
+| 'Ud of the Marids | Text says 1/day, 2/day if a bard plays it, yet also says it lets a bard cast it; perDay set to 1 |
+| Air Mask | Only charged masks spend charges; uncharged masks are passive |
+| Alchemist's Apparatus | Stationary machine run by an operator; kept its invoked powers |
+| All-Knowing Eye of Yasmin Sira | Constant at-will avert evil eye/nondetection/true seeing left out as always-on |
+| Amazing Mice | Maze usable 1/day and picks one mouse at random (table skips 15-16) |
+| Amulet of Aquatic Transformation | Text says 'polymorph (4th-level wizard)'; chose Polymorph Self |
+| Amulet of Recall | text gives no frequency or command |
+| Amulet of the Hero | 3 heroes total treated as uses, not charges |
+| Anstruth Harp | second group: unclear if one power per day total or each once per day |
+| Apple of Bragi | text vague; treated as a single-use consumable |
+| Arm of Valor | 1% chance per use a piece vanishes (1d12 dmg) |
+| Astrolabe of Henrik | cursed item, but the user activates it; kept as a function |
+| Auquhol's Hourglass | three types (Extension I/II/III); spell left null since the type varies per item |
+| Bag of Beans | results are a random/DM table; kept as one consumable function |
+| Bag of Bones | 2/3 are one-shot, 1/3 replenish every sunset |
+| Bag of Wind | each bag is one of five types; all listed; 4 uses treated as charges (chargeCost 1, whirlwind 4) |
+| Barding of Deceptive Travel | no frequency given for the monster transformation |
+| Basin of the Angel | two spell effects in one sip; listed as cure light wounds with cure disease in effect |
+| Bead of Prayer | damnation/hindrance beads omitted as curses; unclear if beads are consumed |
+| Beaker of Cures | text gives no limit or charges |
+| Belenus's Torc | avatar item; no frequency given |
+| Bison Skull Totem | Kolkis's evil variant (confusion, slow, fear, sticks to snakes) not listed separately |
+| Biwa of Calming | Pacify exists in both lists; class chosen arbitrarily |
+| Black Hand | '14 charges' per touch is likely an OCR error for 1d4 |
+| Blessed Trident | text implies paladin-only for the spell powers but is not explicit |
+| Bone of Turning | thrown-on-hit effect; kept since turning is its only function |
+| Boots of Gentle Thievery | combat maneuvers rather than magic powers; may belong in none |
+| Boots of Levitation | at-will boots; kept as Levitate since wearer controls ascent/descent |
+| Bottle of Trapping | reduce/enlarge not in spell lists as such (Enlarge reversed) |
+| Bowl of Blood | fill trigger wording ambiguous; 9d10 fillings treated as charges |
+| Bragi's Harp of Calm | also has all bard instrument powers, unspecified |
+| Brass Lozenge | charge cost per use not stated; assumed 1 |
+| Bright Silver Cylinder | charge cost per use not stated; assumed 1 |
+| Brooch of Obsidian Shattering | charge cost per use not stated; assumed 1 |
+| Brown Rhomboid | charge cost per use not stated; assumed 1 |
+| Bupu's Emerald | bribe-offering is situational; could be treated as passive |
+| Cabinet of Air Restoration | charges drained from another item, not the cabinet; chargeCost left null |
+| Cameo of Appearance | text doesn't say if single use or reusable |
+| Canaith | Doss Lyre abilities not listed (refers to base item) |
+| Canaith Mandolin | songs: likely only one of the four per day total; dispel magic class guessed |
+| Cap of Teleportation | text says 'teleport without error' but behaviour differs from the spell; spell left null |
+| Cape of the Hornet | fly is constant use; invisibility mapped to the spell by analogy |
+| Castellan's Magical Prison | location-bound prison system; included gem functions |
+| Cegilune's Iron Pot | screen mapped to spell; web left as thrown web, not the spell |
+| Chalice of Detection | poison detection (3/day) is automatic, left out |
+| Chariot of Flames | smoke column is an optional power some chariots have |
+| Cheese of Vile Odors | 3/day taken from 'functions as a cheese of odors' |
+| Cindergem | single-touch gems granting 2-hour powers; one function per color |
+| Claw of Mighty Simurgh | artifact; use frequency not given |
+| Cli Lyre | sung abilities: 'one of the following ... once each day' may mean one total per day |
+| Cli Mandolin | Canaith lyre abilities not named; frequencies not given; elemental vague |
+| Cloak of Etherealness | 12 total uses treated as charges |
+| Cloak of Stars | a cloak has only one type (4 stars); all three types listed |
+| Cloak of the Clouds | text says 'lightning'; read as lightning bolt |
+| Codex of the Infinite Planes | Monster summoning level unstated; all powers need a daily human sacrifice |
+| Coin of Luck (Coin of Greed) | Powers only after pact with Hiddukel; antimagic area is Hiddukel's will, omitted |
+| Comb of the Korrigans | Listed as 'suggested powers'; no use limits given |
+| Coronet of Communication | Psionic dreamer abilities, so no spell link |
+| Cow Bell | Choir bell base effects not described in text |
+| Craven Oak | 500 power points (recharge 20/turn); per-power costs not stated |
+| Crown of Souls | Self-protection spells (blink, levitate, etc.) are used by the crown itself when threatened; omitted |

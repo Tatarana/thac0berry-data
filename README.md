@@ -165,4 +165,4 @@ O que um item lança ou ativa (magia equivalente, cargas por uso, limite por dia
 mão do texto; a ficha de magias da web puxa os itens da ficha por aqui. DMG:
 `scripts/add_magic_item_uses.py` (2026-10-24). Demais livros, por lotes:
 `scripts/magic_item_uses.json` aplicado por `scripts/add_magic_item_uses_2.py`; lista de cada lote,
-itens de fora e dúvidas em `docs/usos-de-itens-magicos.md`. Lote 1 (2026-11-28): Rods/Staves/Wands. Lote 2 (2026-11-28): anéis.
+itens de fora e dúvidas em `docs/usos-de-itens-magicos.md`. Lote 1 (2026-11-28): Rods/Staves/Wands. Lote 2 (2026-11-28): anéis. Lotes 3–6: Miscellaneous, em ordem alfabética.
