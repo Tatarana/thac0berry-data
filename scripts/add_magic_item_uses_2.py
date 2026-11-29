@@ -14,7 +14,7 @@ item não recebe `power.uses`). A lista de cada lote e os itens deixados de fora
 ficam em `docs/usos-de-itens-magicos.md`.
 
 Lote 1 (2026-11-28): Rods/Staves/Wands. Lote 2 (2026-11-28): anéis. Lotes 3–6:
-Miscellaneous, em ordem alfabética. Um item com `power.spell`
+Miscellaneous, em ordem alfabética. Lote 7: armas, armaduras e escudos. Um item com `power.spell`
 antigo cujo efeito é passivo entra com `[]` (nenhuma função), para a folha não o puxar.
 
 Confere cada magia contra a base (nome exato, na classe indicada) e para se alguma não
