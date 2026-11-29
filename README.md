@@ -158,3 +158,11 @@ decisões, descartados, lista para decisão do usuário, perícias sem regra): `
   (Priest). `sourceBook` corrigido para o livro de verdade quando o rótulo minerado mentia.
 - O repo do iPad precisa de `python Scripts/sync_data.py` (lá). Os kits novos de classe que o app não tem ou
   `allowedClasses` vazio nunca aparecem no iPad por classe; os campos novos são ignorados lá.
+
+## Funções ativáveis dos itens mágicos (`power.uses`)
+
+O que um item lança ou ativa (magia equivalente, cargas por uso, limite por dia, efeito), lido à
+mão do texto; a ficha de magias da web puxa os itens da ficha por aqui. DMG:
+`scripts/add_magic_item_uses.py` (2026-10-24). Demais livros, por lotes:
+`scripts/magic_item_uses.json` aplicado por `scripts/add_magic_item_uses_2.py`; lista de cada lote,
+itens de fora e dúvidas em `docs/usos-de-itens-magicos.md`. Lote 1 (2026-11-28): Rods/Staves/Wands.
