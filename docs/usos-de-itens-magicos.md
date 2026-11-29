@@ -2070,3 +2070,882 @@ Animal Friendship (um subagente os tinha como passivos); Dart Ring e Lanolin's R
 | Yellow Kohl | text only says the formula turns 1d10 lb of metal to gold; usage unclear |
 | Yo-Yo of Fate | 'during the course of a day' read as once per day |
 | Zadron's Pouch of Wonders | many drawn sub-items have functions (Zadron's wand, glove of push, etc.) but they are random |
+
+## Lote 7: armas, armaduras e escudos (2026-11-28)
+
+1151 itens sem `power.uses`, de "Abbathor's Armor" a "Hadrion's Spear" (ordem alfabética): 390 com funções (690 no total), 761 de fora.
+Correções da revisão: 3 itens reescritos, 5 movidos para de fora (motivos nas tabelas).
+
+### De fora (sem função ativável)
+
+| Item | Motivo |
+|---|---|
+| Aasimon | passive (dancing/vorpal sword) |
+| Aasimon Bow | weapon strike only |
+| Abhorrence of Shape Changers | passive |
+| Accelerator | ship weapon, no activatable power |
+| Acid Arrow | weapon strike only |
+| Adjatha, the Drinker | passive drain on contact |
+| Aegis-Fang | passive (returning) |
+| Agni's Red Axe | weapon strike only |
+| Agoraphobic* | weapon quirk, no activatable power |
+| Ama-Tsu-Mara's Vorpal Axe | weapon strike only |
+| Amatsu-Mikaboshi's Sword | weapon strike only |
+| Anti-stoneskin* | weapon strike only |
+| Antimagic Arrow | weapon strike only |
+| Aphrodite's Dagger | weapon strike only |
+| Apollo's Arrow | weapon strike only |
+| Aquatic Armor* | passive (underwater bonuses) |
+| Ar'ondight | passive |
+| Ares's Spear | weapon strike only |
+| Armor Bath | bath confers permanent armor; no activatable power |
+| Armor Piercing Dagger | passive |
+| Armor of Absorption | passive (absorbs energy drain) |
+| Armor of Acidic Secretion* | curse |
+| Armor of Blackflame | passive protection |
+| Armor of Charm | triggers when hit; not activated |
+| Armor of Comfort* | passive |
+| Armor of Command | passive aura |
+| Armor of Concealed Wizardry* | passive |
+| Armor of Continual Cleanliness | passive |
+| Armor of Coolness | passive |
+| Armor of Healing | automatic healing, not activated |
+| Armor of Horus | passive resistance |
+| Armor of Missile Attraction | curse |
+| Armor of Possession | curse |
+| Armor of Presence | passive aura |
+| Armor of Rage | curse |
+| Armor of Reflection | automatic reflection |
+| Armor of Solamnia | passive |
+| Armor of Swimming* | passive |
+| Armor of Temperature Control* | passive |
+| Armor of Underwater Action | passive air supply |
+| Armor of Vulnerability | curse |
+| Armor of Vulnerability II | curse |
+| Armor of Warmth | passive |
+| Armor of the Arcane | passive protection |
+| Armor of the Desert Evening | passive |
+| Armor of the Undead | always-on aura |
+| Arrow of Aggravation | cursed; no activatable power |
+| Arrow of Attraction | weapon strike only |
+| Arrow of Biting | weapon strike only |
+| Arrow of Blinding | weapon strike only |
+| Arrow of Blinking | passive |
+| Arrow of Bow-Breaking | cursed; no activatable power |
+| Arrow of Burning | weapon strike only |
+| Arrow of Charming | weapon strike only |
+| Arrow of Charming II | weapon strike only |
+| Arrow of Curing | weapon strike only |
+| Arrow of Darkness | weapon strike only (enspelled arrow used to blind) |
+| Arrow of Disarming | weapon strike only |
+| Arrow of Disintegration | weapon strike only |
+| Arrow of Dispelling | weapon strike only |
+| Arrow of Distance | passive |
+| Arrow of Draconian Slaying | weapon strike only |
+| Arrow of Enchantment | passive |
+| Arrow of Explosions | cursed; no activatable power |
+| Arrow of Extended Range | passive |
+| Arrow of Fear | effect occurs automatically when fired as an attack |
+| Arrow of Fire | weapon strike only |
+| Arrow of Flying | passive |
+| Arrow of Force | weapon strike only |
+| Arrow of Harm | weapon strike only |
+| Arrow of Holding | passive |
+| Arrow of Holding II | weapon strike only |
+| Arrow of Ice | weapon strike only |
+| Arrow of Justice | weapon strike only |
+| Arrow of Law | weapon strike only |
+| Arrow of Light | weapon strike only (enspelled arrow used to blind) |
+| Arrow of Lightning | weapon strike only |
+| Arrow of Maglubiyet's Wounding | weapon strike only |
+| Arrow of Misdirection | cursed; no activatable power |
+| Arrow of Multiplicity | passive |
+| Arrow of Paralyzation | weapon strike only |
+| Arrow of Penetrating | passive |
+| Arrow of Penetration | passive |
+| Arrow of Perseverance | passive |
+| Arrow of Piercing | weapon strike only |
+| Arrow of Polymorphing | weapon strike only |
+| Arrow of Pursuit | passive |
+| Arrow of Returning | passive |
+| Arrow of Rock Piercing | passive |
+| Arrow of Screaming | effect occurs automatically when fired as an attack |
+| Arrow of Screaming II | effect occurs automatically when fired as an attack |
+| Arrow of Seeking | passive |
+| Arrow of Seeking II | passive |
+| Arrow of Set | weapon strike only |
+| Arrow of Sinking | weapon strike only |
+| Arrow of Slaying | weapon strike only |
+| Arrow of Slaying II | passive |
+| Arrow of Slaying III | weapon strike only |
+| Arrow of Slaying IV | weapon strike only |
+| Arrow of Sleighing | automatic effect when drawn, no activated power |
+| Arrow of Stunning | weapon strike only |
+| Arrow of Teleporting | weapon strike only |
+| Arrow of Transporting | weapon strike only |
+| Arrow of Wounding | weapon strike only |
+| Arumdina | passive |
+| Arvoreen's Sword | passive |
+| Aslyferund's Armor | passive immunities |
+| Astral Deva | passive / weapon strike only |
+| Athena's Shield | passive gaze effect |
+| Athena's Spear | passive |
+| Axe +2, Throwing | passive |
+| Axe of Brotherhood | passive |
+| Axe of Cutting | passive |
+| Axe of Enchantment | passive |
+| Axe of Hurling | passive (thrown weapon) |
+| Axe of Hurling +4 | passive (thrown weapon) |
+| Axe of the Woodsman | passive |
+| Backbiter | cursed weapon, no activatable power |
+| Balisarda | passive |
+| Balmung | passive |
+| Bane of Enchanted Beings | passive |
+| Baravar Cloakshadow's Dagger | weapon strike only |
+| Bargrivyek's Flail | weapon strike only |
+| Barnus's Gnomebane | passive |
+| Barnus's Short Sword, +1 Gnomebane | passive |
+| Battle Star | passive / weapon strike only |
+| Beholder Mouthpick | weapon strike only |
+| Belenus's Sword | weapon strike only (flaming blade adds damage) |
+| Benn Griff's Sword | passive |
+| Berronar Truesilver's Mace | weapon strike only |
+| Berserk Dancing Sword | passive / curse |
+| Black Bow | passive / curse |
+| Black Kumade | passive |
+| Black Mace | passive / weapon strike only |
+| Blackflame | passive |
+| Blade of Banishing | passive (constant effect) |
+| Blade of Black Ice | passive |
+| Blade of Lathander | passive / weapon strike only |
+| Bladeless Sword | passive |
+| Blades of Corusk | list of swords, no activatable power |
+| Blood Drinker | weapon strike only |
+| Bloodfearer Weapon* | curse that just happens |
+| Bloodsword | passive |
+| Blue Armor of the Crystalmist Mountains | passive |
+| Bombard | passive |
+| Boneiron* | passive |
+| Bonewood* | passive |
+| Bow of Accuracy | passive |
+| Bow of Anshan | passive |
+| Bow of Distance | passive |
+| Bow of Doubling | passive |
+| Bow of Enchantment | passive |
+| Bow of Heartseeking | weapon strike only |
+| Bow of Lir | passive |
+| Bow of Marksmanship | passive |
+| Bow of Neverending Arrows | passive (creates arrows automatically) |
+| Bow of Speed | passive |
+| Bow of Vampire Slaying | weapon strike only |
+| Bow of Warning | curse, passive |
+| Bow of the Centaurs | passive |
+| Bow of the Forest | passive |
+| Bow of the Unicorn | weapon strike only (sleep/hold/slaying arrows) |
+| Bracer of Archery | passive |
+| Bracer of Attraction | curse |
+| Bracer of Brachiation | passive movement ability |
+| Bracer of Brandishing | curse/automatic |
+| Bracer of Cleanliness | passive |
+| Bracer of Defense | passive AC |
+| Bracer of Defenselessness | curse |
+| Bracer of Deflection | passive AC/parry bonus |
+| Bracers of Archery | passive |
+| Bracers of Defense | passive AC |
+| Bracers of Defenselessness | curse |
+| Bracers of Invulnerability | passive when worn |
+| Bradlie's Leather Armor | passive |
+| Bradlie's Leather Armor +1 | passive |
+| Brandobaris's Dagger | avatar weapon; transformation only |
+| Brihaspati's Axe | passive |
+| Brihaspati's Bow | weapon strike only |
+| Brittleblade Weapon* | passive |
+| Buckle Knife | passive |
+| Buckle of Armor | passive (AC 3) |
+| Buckler Knife | passive |
+| Callarduran Smoothhands's Axe | weapon strike only |
+| Callarduran Smoothhands's Chain Mail | passive |
+| Ceremonial Dagger | passive |
+| Chainsword | weapon strike only (extra damage on command) |
+| Chih-Nii's Dagger | weapon strike only |
+| Chill Blade | weapon strike only (chill on strikes) |
+| Chopping Sword | weapon strike only |
+| Clamorour | refers to base item holy avenger |
+| Claustrophobic Weapon* | curse, passive |
+| Claw of the Bear | weapon claws on command; climbing passive |
+| Clawed Gauntlets | weapon strike only |
+| Climbing Claws | passive climbing bonus / weapon |
+| Cloak of Shields | passive damage absorption |
+| Colada | refers to base item holy avenger |
+| Coldfire Shield | passive |
+| Companion Sword | passive |
+| Concussion Arrows | weapon strike only |
+| Copper Shield | passive blinding shine |
+| Coral Armor | passive |
+| Corellon's Long Bow | passive |
+| Corellon's Sword | passive |
+| Courtain | refers to base items holy avenger/vorpal/sharpness |
+| Crossbow of Accuracy | passive |
+| Crossbow of Distance | passive |
+| Crossbow of Enchantment (Magic Crossbow) | passive |
+| Crossbow of Klee | passive |
+| Crossbow of Multiplication | passive |
+| Crossbow of Speed | passive |
+| Crossbow of Speed II | passive |
+| Cursed Berserker Sword | curse, passive |
+| Cursed Bow | curse, passive |
+| Cursed Sword | curse, passive |
+| Cursed Sword II | curse, passive |
+| Cyric's Sword | sword-controlled healing; other powers unspecified |
+| Dagger +2, Longtooth | passive |
+| Dagger of Concealment | passive (ring/dagger shape change only) |
+| Dagger of Defiance | passive |
+| Dagger of Illusory Metal | passive |
+| Dagger of Impaling | weapon strike only |
+| Dagger of Quickness | passive |
+| Dagger of Resource | tools only; gem/lens functions not given |
+| Dagger of Set | weapon strike only |
+| Dagger of Sounding | passive tool |
+| Dagger of Throwing | passive |
+| Dagger of Throwing II | passive (thrown attack bonus) |
+| Dagger of Truth | curse, passive |
+| Dagger of Vengeance | weapon strike only / curse |
+| Dagger of Venom | weapon strike only |
+| Dagger of Venom | weapon strike only |
+| Dagger of the Evil Eye | curse, passive |
+| Dagger of the Magius | passive |
+| Dale Sword | flame tongue; extra damage on strikes only |
+| Death Watch Beetle | passive shield |
+| Defender | passive |
+| Delzoun's Fist | passive (throwing, giant strength, spell turning) |
+| Demeter's Spear | weapon strike only |
+| Desert Blade | refers to base item sun blade |
+| Discus Shield | thrown weapon only |
+| Dolphins' Bane | passive |
+| Dragon Crippler | passive |
+| Dragon Fang Dagger | passive |
+| Dragon Slayer | passive |
+| Dragonarmor | passive |
+| Dragonbait's Holy Avenger | passive (holy avenger dispel magic aura, 5 ft) |
+| Dragonflail | passive |
+| Dragonscale Shield | passive |
+| Dragonshield | passive |
+| Dragonslayer | passive |
+| Drain Life Energy Sword | weapon strike only |
+| Driver | passive |
+| Durandan | passive (vorpal, sharpness) |
+| Dwarf Thrower | weapon strike only |
+| Dwarven Thrower II | passive / thrown weapon |
+| Eagle Bow | passive |
+| Earth Arrows | weapon strike only |
+| Eastern Wooden Armor | passive |
+| Elkhorn's Sword | passive (glows near gold) |
+| Elven Arrow | passive |
+| Elven Chain Mail | passive |
+| Elven Dagger | passive detection glow |
+| Elven Sword | passive |
+| Elven Sword II | passive |
+| Emperor's Sword | passive (dancing, life stealing, sharpness) |
+| Enlil's Helmet | passive |
+| Equalizer of Gran March | weapon strike only |
+| Everstriking Sword | passive / curse |
+| Evil Dragon Armor | passive resistance |
+| Evil Wyrmslayer | passive |
+| Eviscerator | passive |
+| Evithyan's Blade | weapon strike only |
+| Excalibur | passive |
+| Excalibur | passive |
+| Excalibur II | refers to base item holy avenger |
+| Expeller | passive |
+| Faerie Fire Arrow | weapon strike only |
+| Fainil Armor | passive |
+| Fang Dagger | weapon strike only |
+| Fiendbane | passive (glow, immunity) |
+| Final Word | passive |
+| Fire Claws | passive / weapon |
+| Fire Seed Arrow | weapon strike only |
+| Fire Teeth Bow | extra fire damage on own arrows only |
+| Fire Trap Arrow | weapon strike only |
+| Fire's Shield | passive |
+| Firebow | extra fire damage on own arrows only |
+| Fist of Odin | passive |
+| Fjalar's Gauntlet | weapon strike only |
+| Flamberge | refers to base item flame tongue |
+| Flame Blade | passive (extra fire damage, ring of warmth) |
+| Flame of the North | passive (reflection, absorption, alignment detection) |
+| Flaming Arrow | weapon strike only |
+| Flaming Sword II | refers to base item flame tongue |
+| Fleeting Flail | weapon strike only |
+| Flying Dagger | animated guardian, no wielder-activated power |
+| Flying Dagger II | animated guardian, no wielder-activated power |
+| Flying Scimitar of Tusmit | weapon strike only (thrown, returning) |
+| Foefinder | always-on detect evil |
+| Forseti's Sword | weapon strike only |
+| Fossilized Weapon* | passive |
+| Frey's Sword | weapon strike only |
+| Frey's Sword II | weapon strike only |
+| Frey's Two-Handed Sword | weapon strike only |
+| Frey's Two-Handed Sword II | weapon strike only |
+| Freya's Fiery Dagger | weapon strike only |
+| Freya's Frost Brand | passive charm aura |
+| Frigga's Dagger | weapon strike only |
+| Frostreaver | passive |
+| Gae Bolg | passive |
+| Gaerdal Ironhand's Hammer | weapon strike only |
+| Galanti | no special powers |
+| Gauntlet of Dexterity | passive |
+| Gauntlet of Dexterity II | passive |
+| Gauntlet of Entrapment | curse |
+| Gauntlet of Fumbling | curse |
+| Gauntlet of Holding | passive grip / strike |
+| Gauntlet of Might | strike damage bonus; passive regeneration |
+| Gauntlet of Ogre Power | passive |
+| Gauntlet of Ogre Power II | passive |
+| Gauntlet of Polishing | passive |
+| Gauntlet of Proficiency | text too vague |
+| Gauntlet of Specialization | text too vague |
+| Gauntlet of Sticking | curse |
+| Gauntlet of Swimming and Climbing | passive |
+| Gauntlet of the Valorous | single gauntlet passive; pair powers random from table |
+| Gauntlets of Dexterity | passive |
+| Gauntlets of Ogre Power | passive |
+| Gauntlets of Swimming and Climbing | passive |
+| Gelliad's Armor | passive |
+| Gelliad's Dagger | weapon strike only |
+| Gelliad's Sword | weapon strike only (charges double damage) |
+| Gem Bow | weapon strike only (gem-charged arrow damage) |
+| Genie Slayer | passive |
+| Genieblight | passive |
+| Genies' Bane | passive |
+| Genies' Bane | passive |
+| Geniescourge | passive |
+| Giant Slayer | passive |
+| Githyanki Silver Sword | weapon strike only |
+| Glorius Sword | weapon strike only |
+| Gnarldan's Armor | passive |
+| Gnarldan's Battle Axe | weapon strike only |
+| Goblins' Bane | passive |
+| Goblinvolent | passive |
+| Goibhniu's Spear | weapon strike only |
+| Goibhniu's Warhammer | weapon strike only |
+| Golembane | passive |
+| Golemblight | passive |
+| Golgomere's Hammer of Thunderbolts | weapon strike only (storm on hurled hit) |
+| Golgomere's Hammer of Thunderbolts | weapon strike only (storm on hurled hit) |
+| Gram | weapon strike only |
+| Grankhul's Sword | weapon strike only |
+| Graz'zt's Sword | weapon strike only (acid on command, extra damage) |
+| Gregory's +5 Holy Avenger | passive (holy avenger dispel magic aura, 5 ft) |
+| Gregory's Holy Avenger | passive (holy avenger dispel magic aura, 5 ft) |
+| Griffon Mane | passive |
+| Grimjaw | involuntary contact effects |
+| Gruumsh's Spear | weapon strike only |
+| Hachiman's Sword | weapon strike only |
+| Hades's Sowrd | weapon strike only |
+| Hadrion's Spear | passive |
+| Hammer of Gesen | weapon strike only (power word, kill on a struck creature 1/week) |
+| Hammer of Nailing | passive tool |
+| Hammer of Penetration | passive (smash through walls as an attack) |
+| Hammer of Silence | passive |
+| Hammer of Thunderbolts | weapon strike only |
+| Hammer of Vengeance | weapon strike only |
+| Harmonizer | passive / uncontrolled sword effects |
+| Harpo's Orcslayer | passive |
+| Harpo's Short Sword +2 Orc-Slayer | passive |
+| Hastseltsi's Hand Axe | passive |
+| Hastseltsi's Throwing Dagger | passive |
+| Hastsezini's Bow | weapon attack only |
+| Hastsezini's Hand Axe | passive |
+| Hastsezini's Shield | passive |
+| Hawk Bow | passive |
+| Heartseeker | weapon strike only |
+| Heartseeker | refers to base item sword of dancing (passive) |
+| Heartseeker | weapon strike only |
+| Heartseeker Bow | weapon strike only |
+| Heartseeker II | weapon strike only |
+| Heartwood Spear | text too vague |
+| Heartwood Spear | text too vague |
+| Hecate's Dagger | avatar weapon, passive/strike only |
+| Heimdall's Armor | refers to base item gem of brightness |
+| Heimdall's Sword | avatar weapon, passive/strike only |
+| Heimdall's White Armor | passive |
+| Hel's Sword | avatar weapon, passive/strike only |
+| Helm of 40-Watt Brilliance | no activatable power |
+| Helm of Alignment Change | curse |
+| Helm of Blonding | no activatable power |
+| Helm of Comprehending Languages and Reading Magic | passive |
+| Helm of Light Seeing | passive |
+| Helm of Opposite Alignment | curse only |
+| Helm of Reading | passive |
+| Helm of Seabreathing | passive |
+| Helm of Sensory Protection | passive |
+| Helm of Subterranean Sagacity | passive (improves dwarf detection) |
+| Helm of Underwater Vision | passive |
+| Helm of Valor | passive (reactive missile defense) |
+| Helm of Waterdeep | passive |
+| Helmet of Liaison | no own power (companion piece) |
+| Hephaestus's Hammer | avatar weapon, passive/strike only |
+| Heracles's Bow | avatar weapon, passive/strike only |
+| Hiatea's Long Bow | avatar weapon, passive/strike only |
+| Hiatea's Spear | avatar weapon; flame tongue on wish is extra damage only |
+| Ho Masubi's Sword | avatar weapon, passive/strike only |
+| Hofud | avatar weapon, passive/strike only |
+| Holy Avenger | passive aura (magic resistance, dispel magic 5 ft radius) |
+| Holy Shield | passive (AC, permanent protection from evil) |
+| Holy Sword | passive aura (negates spells 10 ft) |
+| Hornblade | passive |
+| Hornblade | passive |
+| Hruggek's Morning Star | avatar weapon, passive/strike only |
+| Ice Claw | passive (intelligent sword; frost brand) |
+| Ice Fang | weapon attack only (creates ice arrows) |
+| Illusory Bow | weapon attack only (illusory ammunition) |
+| Illusory Missiles | ammunition, single use |
+| Ilneval's Broad Sword | avatar weapon, passive/strike only |
+| Ilneval's Red Chain Mail | passive |
+| Indra's Bow | avatar weapon; lightning bolts are its normal shots |
+| Indra's Flaming Sword | avatar weapon, passive/strike only |
+| Indra's Golden Armor | passive |
+| Intelligent Weapon II* | random-table generator; nothing named |
+| Intelligent Weapon* | random-table generator; nothing named |
+| Invisible Weapon* | passive (detect invisibility while grasped) |
+| Iron Gauntlet of Urnst | weapon strike only |
+| Ironfang | passive |
+| Ironstar Mace | weapon strike only |
+| Iyarim's Flying Dagger | autonomous guardian, no activated power |
+| Jaysen's Long Sword +1, +2 vs. Magic-using Creatures | passive |
+| Jaysen's Magebane | passive |
+| Joukahainen's Crossbow | passive |
+| Joukahainen's Golden Helmet | passive warning |
+| Joyeuse | weapon strike only |
+| Justicer | passive |
+| Kaldair Swiftfoot's Sword | weapon strike only |
+| Kali's Sword | avatar weapon, passive/strike only |
+| Karali's Silver Short Sword +3 | weapon strike only |
+| Karali's Silver Sword | weapon strike only |
+| Keolish Plate Mail of the Seas | passive |
+| Kiaransalee's Dagger | avatar weapon, passive/strike only |
+| Kirith-Kanoi | passive (spell turning for dwarves) |
+| Knife of Continual Sharpness* | passive |
+| Knife of Sharpness | refers to base item sword of sharpness |
+| Koalinth Slayer | passive |
+| Kostchtchie's Hammer | weapon strike only |
+| Kostchtchie's Hammer | weapon strike only |
+| Kullervo's Sword | weapon strike only |
+| Kumakawa | passive |
+| Kusunogi no Tsurugi (Grass Quelling) | automatic effects when drawn; passive |
+| Laduguer's Shield | passive |
+| Laeral's Spell Shield | passive |
+| Laeral's Storm Armor | passive |
+| Lafarallinn's Sword | passive |
+| Lance of Fire | passive |
+| Lancelin's Sword | passive |
+| Large Shield +1, +4 vs. missiles | passive |
+| Lassiviren's Sword | weapon strike only |
+| Last Shot | passive |
+| Lemmikainen's Armor | passive |
+| Lemmikainen's Sword | passive |
+| Life Taker | refers to base item nine lives stealer |
+| Lightweight Weapon* | passive |
+| Living Weapon* | guardian creature, no activatable power |
+| Loki's Envenomed Dagger | refers to base item dagger of venom |
+| Longtooth Dagger | passive |
+| Lycanthrope Slayer Arrow | weapon strike only |
+| Mace of Crushing | weapon strike only |
+| Mace of Disruption | weapon strike only |
+| Mace of Pain | weapon strike only |
+| Mace of Spellwarding | involuntary absorption; passive |
+| Mace-Wand | refers to random wand from wand table |
+| Mace-Wand of Lightning | refers to base item wand of lightning |
+| Mageslayer | passive |
+| Magic Bow | passive |
+| Magic Shield | always-on aura |
+| Magical Defense Shield | passive |
+| Maglubiyet's Axe | passive |
+| Mallet of Luck | weapon strike only |
+| Mamluk Sword of Obedience | weapon strike only |
+| Mantooth II | passive (deflects magic in combat; sword strike) |
+| Maul of the Titans | passive |
+| Medicine Bow | passive |
+| Medicine Shield | passive (protection from normal missiles) |
+| Memnor's Morning Star | weapon strike only |
+| Meredin's Luck Blade | text too vague |
+| Meredin's Short Sword +1 Luck Blade | text too vague |
+| Mervic's Dagger | passive; other powers unspecified |
+| Might of Heroes | passive |
+| Mimung | passive |
+| Missile Attractor | cursed, passive |
+| Missile Deflector | passive |
+| Missile Weapon of Accuracy | passive |
+| Missile Weapon of Distance* | passive |
+| Mitra's Sword of Light | passive |
+| Molydeus's Axe | refers to base item dancing sword |
+| Morgan's Half Plate Horse Barding +1 | passive |
+| Morglay | refers to base item luck blade |
+| Motopua | passive |
+| Mourner's Armor | passive / curse |
+| Movanic Deva | passive |
+| Nagelring | passive (sword +5 defender) |
+| Nanna Sin's Black Axe | weapon strike only |
+| Narcissistic Weapon* | passive / curse-like quirk |
+| Nebelun's Mace | weapon strike only; wand of wonder refers to base item |
+| Neekar | passive (speaks and reads languages) |
+| Nightbringer | weapon strike only (blinding on hit) |
+| Nightwatcher | passive (night vision, darkness dispel, alarm hum) |
+| Nightwind | no special powers |
+| Nilbog | arrow strike effect only |
+| Nine Lives Stealer | weapon strike only (natural 20) |
+| Nine Steps Draining | weapon strike only (natural 20) |
+| Noj's Bracers of Brandishing | passive aura on charged items |
+| Noj's Bracers of Brandishing | passive aura on charged items |
+| Noj's Missile Attractor | passive |
+| Noj's Shield-1, Missile Attractor | passive |
+| Nomog-Geaya's Broad Sword | weapon strike only (wounding) |
+| Nomog-Geaya's Hand Axe | weapon strike only |
+| Nut's Black Dagger | weapon strike only |
+| Oberon's Arrow of Slaying | arrow strike only |
+| Oberon's Arrow of Subduing | arrow strike only |
+| Odin's Bow | passive |
+| Odin's Sword | passive |
+| Oil of Armor | consumable oil, passive AC |
+| Oil of Armor | consumable oil, passive AC |
+| Osiris's Royal Flail | weapon strike only (as mace of disruption) |
+| Peacemaker | passive (+2) |
+| Petrified Shield | passive |
+| Petrified Weapon* | passive |
+| Phandoorl's Bracer | passive |
+| Phantom | passive (+1) |
+| Phantom Bow | passive (creates arrows when drawn) |
+| Philippan | passive |
+| Pickaxe of Piercing | weapon strike only |
+| Piercer | passive (sword of sharpness) |
+| Plate Mail of Vulnerability | cursed, passive |
+| Plate of Solamnus | passive |
+| Platter of Purity | passive (purifies automatically) |
+| Platter of Purity II | passive (purifies automatically) |
+| Poisonsword | weapon strike only |
+| Psychic Armor | passive |
+| Psychic Helm | passive |
+| Purple-Leaf* | passive |
+| Quarrel of Biting | missile strike only |
+| Quirk* | random quirk table; nothing activatable named |
+| Quiver of Arrow Storing | passive storage |
+| Quiver of Ehlonna & Bow +1 | storage quiver and +1 bow; no activatable power |
+| Rabbitslayer | passive (auto-returning) |
+| Raiden's Mace | weapon strike only |
+| Rainbow Armor | always-on aura |
+| Raji's Armor of the Desert Evening | passive |
+| Raji's Armor of the Desert Evening | passive |
+| Raji's Shield of the Holy | passive (turn undead bonus) |
+| Raji's Shield of the Holy | passive (turn undead bonus) |
+| Random Target Dagger | passive/cursed quirk |
+| Ratri's Sword | weapon strike only |
+| Razor Claws of Chakyik | weapon strike only |
+| Red Armor of the Hellfurnaces | passive |
+| Red Dragon Scale Mail | passive |
+| Red Robin | no special powers |
+| Red Shafted Arrow | passive |
+| Refilling Arrow | passive |
+| Rel Astran Sword of Enmity | passive |
+| Reptilian Legionnaire | passive |
+| Retaliator II | passive |
+| Returning Spear | passive (auto-returning) |
+| Ring of Resistance to Breath Weapons | passive immunity |
+| Rudra's Bow | missile strike only |
+| Runehammer | weapon strike only (rune effect on target struck) |
+| Rust Blade | weapon strike only (involuntary) |
+| Rutterkin Flatchet | passive |
+| Rutterkin Halberd | passive |
+| Rutterkin Sling Blade | passive enchantment |
+| Sahuagin Dolphin Dagger | passive |
+| Sampsa's Golden Axe | passive aura / on-contact effect |
+| Sauvagine | passive (flame tongue: strike damage only) |
+| Savitri's Sword | weapon strike only |
+| Scale Cleaver | passive |
+| Scale Mail of Horus | passive |
+| Scalebane | passive |
+| Scimitar of Speed | passive |
+| Scourge of Regenerators | passive |
+| Serpent Slicer | passive (glows near dragons, speak with dragons) |
+| Shag's Battle Axe | passive |
+| Shag's Battle Axe +1 | passive |
+| Sharkbane | passive |
+| Shichi's Daikyu | weapon strike only (unerring shots) |
+| Shield -1, Missile Attractor | cursed, passive |
+| Shield Ring | passive AC bonus |
+| Shield of Absorption | passive, not under user control |
+| Shield of Blow Turning | passive; sanctuary only an optional DM idea |
+| Shield of Charm | triggers automatically when user is hit |
+| Shield of Concealed Wizardry | passive (concealed magic) |
+| Shield of Huma | passive breath protection |
+| Shield of Lorin | passive breath protection |
+| Shield of Medusae | passive gaze reflection |
+| Shield of Proof Against Cold | passive save bonus |
+| Shield of Proof Against Electricity | passive save bonus |
+| Shield of Proof Against Fire | passive save bonus |
+| Shield of Proof Against... | passive save bonus |
+| Shield of Reflection | automatic reflection |
+| Shield of the Holy | passive turning bonus |
+| Shield, large, +1, +4 versus Missiles | passive |
+| Shina-Tsu-Hiko's Sword | weapon strike only |
+| Shivering Weapon* | passive |
+| Short Sword of Quickness | passive |
+| Shu's Sword | weapon strike only |
+| Shukenja | passive mental strength and AC |
+| Sif's Sword | passive immunity |
+| Silver Sword | weapon strike only |
+| Siva's Scimitar (Magic Sword) | weapon strike only |
+| Skoriaan's Drow Chain Mail | cursed, no activatable power |
+| Skorian's Drow Chain Mail +0 | cursed, no activatable power |
+| Slayer | weapon strike only |
+| Sleeping Bag of Armor Nullification | passive |
+| Snake Arrow | weapon strike only (arrow becomes viper) |
+| Snakebane | passive |
+| Soma's Dagger | weapon strike only |
+| Spear of Accuracy | passive |
+| Spear of Obliteration | weapon strike only |
+| Spear of Panic | weapon strike only |
+| Spear of Paralysis | weapon strike only |
+| Spear of Vix | weapon strike only (blinding strike) |
+| Spear of the Eagle | weapon strike only (thrown) |
+| Special Sword | generation tables only, no specific item |
+| Spectral Sword | passive / weapon strike only |
+| Spectral Weapon* | weapon strike only |
+| Spellblade | passive immunity/reflection vs. one spell |
+| Spirit Arrow | weapon strike only |
+| Spiritburner | passive (flame tongue: strike damage only) |
+| Staff-Mace | form change only |
+| Staff-Spear | form change only |
+| Staff-Spear | form change only |
+| Starfall | passive |
+| Sticky Shield | passive; command word only releases weapons |
+| Stirge's Bite | weapon strike only |
+| Stoneiron Weapon* | passive |
+| Storm Hammer | passive |
+| Stronmaus's Hammer of Thunderbolts | weapon strike only |
+| Sulward's Axe | passive / weapon strike only |
+| Sung Chiang's Dagger | weapon strike only |
+| Sunsword | passive (glows automatically near undead) |
+| Surtr's Flaming Sword | weapon strike only |
+| Surtr's Iron Armor | passive |
+| Surya's Sword of Light | passive aura |
+| Susanoo's Blue Sword | weapon strike only |
+| Susk, the Silent | passive |
+| Sword +1, Cursed | curse, passive |
+| Sword +2, Dragon Slayer | passive |
+| Sword +2, Giant Slayer | passive |
+| Sword +2, Nine Lives Stealer | weapon strike only (natural 20) |
+| Sword +5, Holy Avenger | passive (magic resistance and dispel aura) |
+| Sword of Arak | passive / curse |
+| Sword of Arvoreen | passive / weapon strike only |
+| Sword of Assassination | passive |
+| Sword of Backstabbing | passive |
+| Sword of Bast | passive (geas-granted bonuses) |
+| Sword of Cleaving | weapon strike only |
+| Sword of Cowardice | abilities from random table, none named |
+| Sword of Dragon Slaying | passive |
+| Sword of Efreeti Slaying | weapon strike only |
+| Sword of Free Action | passive |
+| Sword of Friendship | passive |
+| Sword of Honor | passive |
+| Sword of Horus | refers to base items holy avenger, luck blade, defender, vorpal |
+| Sword of Insanity | weapon strike only |
+| Sword of Life Stealing | weapon strike only (natural 20) |
+| Sword of Life Stealing | weapon strike only (natural 20) |
+| Sword of Lyons | passive (invisible while sheathed) |
+| Sword of Mammal Slaying | passive |
+| Sword of Odin | passive |
+| Sword of Quickness | passive |
+| Sword of Skewering | passive |
+| Sword of Souls | weapon strike only |
+| Sword of Underwear Snatching | joke entry, no function |
+| Sword of Vampiric Regeneration | weapon strike only |
+| Sword of Wounding | weapon strike only |
+| Sword of the Believer | passive |
+| Sword of the Ebon Flame | weapon strike only / passive infravision |
+| Sword of the Giants | passive |
+| Sword of the Golden Gulf | passive (water breathing while held) |
+| Sword of the Planes | passive |
+| Sword of the Planes | passive |
+| Sword of the Wild Coast | curse, passive |
+| Sword, +4 Defender | passive |
+| Taragarth, the Bloodbrand | passive protections |
+| Tefnut's Sword | weapon strike only |
+| The Answerer (Fragarach) | passive |
+| The Answerer II-VII | passive |
+| The Bearded Hammer | passive crafting bonus |
+| Thor's Kiss | passive |
+| Throwing Axe | passive |
+| Throwing Dagger of Returning | passive |
+| Thumb Height Man's Axe | weapon strike only |
+| Torshorak Axe | passive |
+| Tortoise Shield | passive |
+| Tufala's Jambiya | passive |
+| Tufala's Jambiya +2 | passive |
+| Tvashtri's Dagger | weapon strike only |
+| Twinkle | passive |
+| Unbreakable Weapon* | passive |
+| Uncharged Weapon* | passive |
+| Undeadbane | passive |
+| Undeadbane II | passive |
+| Underwater Crossbow | passive |
+| Uranus's Sword | passive |
+| Valis's Bow | fires special arrows (ammunition) |
+| Varuna's Mace | weapon strike only |
+| Voice of Heroes | passive |
+| Vorpal Sword | weapon strike only |
+| Vorpal Sword II | weapon strike only |
+| Warbringer | passive |
+| Warlord Blade of the Shield Lands | passive |
+| Weapon of Balance* | passive |
+| Weapon of Concealed Wizardry* | passive |
+| Weapon of Defending* | passive |
+| Weapon of Deflecting* | reactive passive defense |
+| Weapon of Detection* | detection chosen from random table |
+| Weapon of Disruption* | refers to base item mace of disruption (strike) |
+| Weapon of Draining* | weapon strike only |
+| Weapon of Enchantment* | passive |
+| Weapon of Extinguishing* | passive |
+| Weapon of Extra Damage* | weapon strike only |
+| Weapon of Flame* | weapon strike only |
+| Weapon of Flaming* | weapon strike only |
+| Weapon of Lefthandedness* | passive |
+| Weapon of Proficiency* | passive |
+| Weapon of Returning* | passive |
+| Weapon of Silence* | passive |
+| Weapon of Slaying* | weapon strike only |
+| Weapon of Slicing* | weapon strike only |
+| Weapon of Slowing* | weapon strike only |
+| Weapon of Specialization* | passive |
+| Weapon of Speed II* | passive |
+| Weapon of Speed* | passive |
+| Weapon of Surrender* | curse that just happens |
+| Weapon of Venom* | refers to base item dagger of venom |
+| Weapon with Bonus vs. Opponent* | passive |
+| Weapons of the Ether | spellbook, no activatable power |
+| Werebane | passive |
+| White Armor of the Griff Mountains | passive |
+| White Shield | passive |
+| Willow Wand* | passive |
+| Withering Pickaxe | weapon strike only |
+| Wood-Iron | passive |
+| Wooden Arrow | passive |
+| Woodiron Weapon* | passive |
+| World-Shield Ore | passive antimagic |
+| Wyrmcleaver | passive |
+| Wyrmslayer | passive |
+| Wyrmsvenin | passive |
+| Xochiquetzal's Dagger | weapon strike only |
+| Yama's Dagger | weapon strike only |
+| Yondalla's Shield | passive reflection |
+| Yondalla's Sword | passive |
+| Zeus's Spear | weapon strike only |
+| Zinzerena's Sword | weapon strike only |
+| Zzzzzz's Axe of Snoring | weapon strike only |
+
+### Dúvidas registradas na leitura
+
+| Item | Dúvida |
+|---|---|
+| Abaris's Arrow | legend entry, no frequency given |
+| Abbathor's Dagger | may be always-on detection |
+| Aegis | fear range 10 yards; duration not stated |
+| Albruin | heal amount not stated |
+| Anything Weapon* | form change is a command function with 3 lifetime uses; perDay left null |
+| Arbane's Sword of Agility-Mothers | haste is 2 rounds per 24 hours, not 2 uses; perDay null |
+| Armet by Wayland | artifact 'suggested powers'; frequency not stated |
+| Armor of Electricity | charge is a toggle; damage triggers when hit |
+| Armor of Energy Drain | charge is a toggle; drain triggers when hit |
+| Arrow of Roping | rope arrow; included as utility like climbing/connection, no command word |
+| Arrow of Signaling | utility firing rather than activated power; included as signal |
+| Arrow of Silence | text only implies effect at impact point; included as utility silence |
+| Arvoreen's Chain Mail | 'all cure wounds spells' read as the three PHB ones, each 1/day |
+| Athena's Helmet | unclear if shell is activated or always on |
+| Axe of the Emperors | Cause fear: no Cause Fear in lists, used Remove Fear reversed |
+| Bael's Morning Star | Strike-like power, kept because it reaches any location |
+| Balor | No Detect Good in lists; balor-only weapon |
+| Belenus's Sword | Flaming on command adds strike damage; may be passive |
+| Black Arrow of luz | Chosen before firing; could be seen as strike only |
+| Black Flame | Extraordinary powers extra damage and heating left out (unclear) |
+| Bow of Levitation | levitation seems continuous while the bow is used, not clearly activated |
+| Browdow's Ring of Utmost Weapon Harm | text reads as each ability once a day |
+| Caloric Shield | consumable oil, not armor; treated as 1 single-use charge |
+| Celestial Fury | lightning bolt not stated as the spell, so spell left null |
+| Chalice of the Shield Lands | ritual activated by a priest, not the holder |
+| Crusader | dispel magic listed without 'on command'; holy avenger radius power |
+| Dragon Claws | artifact powers loosely described; no limits given |
+| Dragonbait's Holy Avenger | holy avenger dispel may be meant as passive |
+| Dzance's Guardian Shield | borderline strike effect; needs absorbed lightning first |
+| Ebonbane | symbols are the intelligent sword's own power, not the wielder's |
+| Ebonbane II | symbols are the darklord sword's own power, not the wielder's |
+| Fate's Promise | dispel magic may be meant as passive (holy avenger style) |
+| Fionnghuala's Sword | 'heal her' may not be the Heal spell |
+| Flame Tongue | torch-light on command kept as light-on-command; may be judged strike flavor |
+| Flames on Command | same as flame tongue; main effect is combat bonus |
+| Floating Blade of Shin Lu | specific illusion/charm spells not named; luck blade wishes not named in text |
+| Foebane | 'jump' read as Jump spell; drink life force is a strike enhancement but also heals |
+| Frost Brand | extinguish fire is a use of the blade, not a command power |
+| Garl Glittergold's Battle Axe | unclear if 'heal' means the Heal spell |
+| Gauntlet of Heat | perDay given per gauntlet; pair doubles produce flame/heat metal |
+| Gauntlet of the Valorous | pair gets 1d3 of 12 named table powers (spells); could be listed if DM records the roll |
+| Gemsword | power stones optional (0-3); power strike kept as commanded 1/day attack |
+| Greenswathe | commanded special strike kept; may be weapon strike only |
+| Gregory's +5 Holy Avenger | holy avenger dispel may be passive rather than activated |
+| Gregory's Holy Avenger | holy avenger dispel may be passive rather than activated |
+| Gungnir | fear mapped to Symbol spell (fear only) |
+| Hammer of Gesen | Invoked power word, kill (1/week) needs a hit; excluded as strike-only, could be included |
+| Hammer of Kharas | Hammer itself chooses when to activate powers; 20th level of magic use |
+| Hammer of Vitroin | ESP and wall of stone left out: the hammer uses them against the wielder |
+| Helm of Brilliance | gems modeled as charges (separate pools per gem type) |
+| Helm of Dragons | locating may be passive knowledge; only while Tyranthraxus is in the Realms |
+| Helm of Selnor | 'special charm' – not mapped to Charm Person |
+| Helmet of Halav | chargeCost holds Power Points (265 PP, +20/turn) |
+| Helmet of Petra | chargeCost holds Power Points (300 PP, +20/turn) |
+| Holy Avenger | Dispel magic 5 ft radius treated as passive aura |
+| Holy Revenger | Two forms; detect traps could map to Find Traps |
+| Ilyana | 'heal its wielder' may mean the Heal spell |
+| Kura, The Darkness | blade's '-3 bonus' as written, probably +3; blade use limit not stated |
+| Laprov | hostile sword; powers may be withheld or misrepresented |
+| Luck Blade | wishes used as charges (1 per wish) |
+| Mace of St. Cuthbert | powers only after slaying the predetermined monster; fire resistance treated as passive |
+| Maroon | healing/levitation/teleportation are extraordinary powers with no stated limits or numbers |
+| Mirror-Shield of Rheddrian | summoning covers several spells; spell left null |
+| Mjolnir | avatar item |
+| Peregrine's Sword | cast as 8th-level priest; priest list only has Charm Person or Mammal, used wizard Charm Person |
+| Pharaoh's Crook | ring of human control is a base item; kept as a single control function |
+| Pharaoh's Flail | frequency of the fighter-skills power not stated |
+| Pipe Tomahawk | council-smoking effects; borderline as activated powers |
+| Remove Curse Armor | Remove Curse exists in both lists; chose Priest |
+| Rocksplitter Axe | strike-on-stone effect; borderline activated power |
+| Scroll of Protection from Magical Weapons | text says 1d4-4 rounds; assumed typo for 1d4+4 |
+| Sess'innek's Sword | text is garbled; powers assumed to belong to the two-handed sword |
+| Seventh Blade | scabbard works as a rod of victory (not listed); 'twice a day' read as each power |
+| Shield of Electricity | charging is activated but damage is reactive; may belong in none |
+| Shield of Energy Drain | charging is activated but drain is reactive; may belong in none |
+| Shield of Energy Drain II | charging is activated but drain is reactive; may belong in none |
+| Shield of Remove Curse | Remove Curse in both lists; Priest chosen |
+| Shimmering Blade of Shin Ginsen | 3/day may apply only to charm; vorpal/luck blade powers omitted |
+| Silencer of Bodash | random powers from tables omitted |
+| Singing Sword | suggestion depends on passive song entrancement; borderline activated |
+| Snow on the Mountain | 'healing' power not specified (heal or cure wounds) |
+| Spellbinder | absorption is reactive; kept as a usable function |
+| Storm Star | Bolt is unleashed with an attack, but hits even on a miss; kept as ranged power |
+| Stormbringer | Dancing is a wielder combat option; kept for consistency with sword of dancing |
+| Sword +3, Frost Brand | Extinguishing by thrusting blade into fire may be considered passive |
+| Sword of Babette Maelstrom | Unclear if sphere of force and dispel magic are one combined power |
+| Sword of Blackflame | Spell radius is 20 ft vs. 15 ft; automatic spell reflection left out |
+| Sword of Dancing | Dancing is a combat option rather than a spell-like power |
+| Sword of Kas | Water breathing listed without detail; treated as constant and left out |
+| Sword of Olynthos | Commanded once a day but effect depends on the next strike |
+| The Edge | pommel daggers counted as a ranged power fired on command |
+| Tideripper | class for dispel magic/part water/strength guessed |
+| Token | activated growth; text doesn't say how often |
+| Tri-Entity | many powers; unholy reaver powers not listed beyond detection; teleport-on-lethal-blow left out as automatic |
+| Tulen's Plate Mail of Etherealness | charge cost not stated; 1 assumed |
+| Tulen's Plate Mail of Etherealness | charge cost not stated; 1 assumed |
+| Weapon of Breathing* | one effect per day, water or air; unclear if wielder chooses |
+| Weapon of Flying II* | self-attacking flight counted as activated power |
+| Weapon of Forgetfulness* | activated by weaving the blade, no use limit given |
+| Weapon of Hiding* | invisibility frequency not stated |
+| Weapon of Illumination* | three versions; charge cost applies to lesser only |
+| Wyrmhelm | 'command dragons' could be Command or Command Dragon spell |
+| Zosh's Xebec of Doom | cursed item; ship function kept |
