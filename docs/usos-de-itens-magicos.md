@@ -179,3 +179,204 @@ Ficaram como escrito; vale conferir se aparecerem em jogo.
 | War Staff of Nyrond | Once per year; arguably not a sheet-style power. |
 | Whisper's Rod of Transportation | Twice-a-day limit stated for the lesser functions; unclear if it also applies to plane shift. Plane Shift only in the priest list. |
 | Witch Wand | Max 10 charges per day overall (not per function). Class picks for spells in both lists (Hold Person, Locate Object, Continual Light, Remove Curse, Plant Growth) are guesses. ESP cost not stated; protection from normal missiles and ring +3 vs. lycanthropes/undead/elementals are passive. |
+
+## Lote 2: anéis (2026-11-28)
+
+268 anéis sem `power.uses`: 139 com funções (251 no total), 129 de fora.
+Passivos com o `power.spell` antigo receberam `[]` (a folha não os puxa): Onyx Ring of Negative Plane Protection, Ring of Animal Magnetism, Ring of Free Action, Ring of Protection from the Elements.
+Correções da revisão: os dois Sherry's Ring of Animal Friendship ganharam a mesma função grátis do Ring of
+Animal Friendship (um subagente os tinha como passivos); Dart Ring e Lanolin's Ring of Power ficaram com
+`chargeCost` null (o texto não diz o custo por uso).
+
+### De fora (sem função ativável)
+
+| Item | Motivo |
+|---|---|
+| Admundfort, Ring of Leadership | passive (more followers, loyalty bonus) |
+| Air Balloon | consumable air supply, no activated power |
+| Annulment | passive (cursed, negates wearer's magic) |
+| Awareness | passive |
+| Balloon of Containment | trap/container, acts on its own |
+| Bard's Ring | passive (protection, charm bonus) |
+| Berronar Truesilver's Silver Ring | passive (always-on detect lies / thief-skill negation aura) |
+| Bone Ring | passive (charges spent automatically on drain) |
+| Carnivorous Balloon | hostile trap, no usable function |
+| Cat's Eye Ring | passive (infravision) |
+| Cilidarius's Ring of Wizardry | passive (extra spell slots) |
+| Cursed Ring of the Great Kingdom | curse that just happens |
+| Draupnir | produces rings automatically each night |
+| Draupnir II | passive (half damage) |
+| Gilidarius's Ring of Wizardry | passive (extra spell slots) |
+| Gordon's Magic Ring | no reliable activated power (levitates only at random, never on command) |
+| Hoinbee's Ring of Truth | passive (detects falsehoods) |
+| Hoinbee's Ring of Truth | passive (detects falsehoods) |
+| Hot Air Balloon | no activatable power |
+| Jhessail's Silver Ring | passive (mental protection) |
+| Lucky Ring of the Wild Coast | passive gambling bonus |
+| Moodarvian Ring of Emotion | passive (always-on attuned illusion) |
+| Mordmorgan's Ring of Warmth | passive |
+| Mordmorgan's Ring of Warmth | passive |
+| Nuggin's Cursed Ring of Armoring | curse that just happens |
+| Nuggin's Cursed Ring of Armoring | curse that just happens |
+| Onyx Ring of Negative Plane Protection | passive (charge spent automatically when attacked) |
+| Orbus Ring | passive (raises spelljamming ship SR) |
+| Pipe of Smoke Rings | cosmetic only, no game function |
+| Ring of Affliction | cursed; passive save penalty |
+| Ring of Amasis | passive (functions continuously) |
+| Ring of Animal Magnetism | passive |
+| Ring of Apathy | curse that just happens |
+| Ring of Armoring | passive (+1 to AC from own spells) |
+| Ring of Beauty | passive |
+| Ring of Boccob | passive (cancels magic devices on contact) |
+| Ring of Bureaucratic Wizardry | curse that just happens |
+| Ring of Clear Thought | passive |
+| Ring of Clumsiness | cursed; random secondary power of another ring |
+| Ring of Continual Churning | utility, works automatically when placed on a stirrer |
+| Ring of Contrariness | cursed; random extra power of another ring |
+| Ring of Coolness | passive |
+| Ring of Courtly Etiquette | passive |
+| Ring of Curses | random failed-enchantment effects, no activatable power |
+| Ring of Delusion | cursed; no real power |
+| Ring of Delusion | cursed; no real power |
+| Ring of Dizziness | curse that just happens |
+| Ring of Elemental Adaptation | passive |
+| Ring of Faerie | passive |
+| Ring of Fearlessness | passive |
+| Ring of Feather Falling | passive |
+| Ring of Fire Resistance | passive |
+| Ring of Fire Resistance | passive |
+| Ring of Folly* | cursed; secondary function left to the DM (text too vague) |
+| Ring of Fortitude | passive |
+| Ring of Free Action | passive |
+| Ring of Freedom | passive |
+| Ring of Harmlessness | passive |
+| Ring of Health | passive |
+| Ring of Holiness | passive |
+| Ring of Hunan Influence | curse that just happens |
+| Ring of Ice | passive |
+| Ring of Immunity | passive |
+| Ring of Infravision | passive |
+| Ring of Infravision Negation | passive |
+| Ring of Invisibility Negation | passive |
+| Ring of Ixitxachitl Warding | passive |
+| Ring of Jasmine Odor | passive |
+| Ring of Keys | no activatable power (mundane keys, 10% to open a lock) |
+| Ring of Languages | passive |
+| Ring of Life | passive |
+| Ring of Life Protection | passive |
+| Ring of Lightning Resistance | passive |
+| Ring of Magic Resistance | passive |
+| Ring of Marking* | curse that just happens |
+| Ring of Mind Shielding | passive |
+| Ring of Mind Shielding | passive |
+| Ring of Movement | refers to base item Ring of Flying |
+| Ring of Nature's Love | passive |
+| Ring of Neutralization | passive |
+| Ring of Oak | passive (lets a dryad leave her tree) |
+| Ring of Opposition | cursed; no activatable power |
+| Ring of Protection | passive |
+| Ring of Protection from Charming | passive (spell immunity operates automatically, using charges) |
+| Ring of Protection from Stone Guardians | passive |
+| Ring of Protection from the Elements | passive |
+| Ring of Regeneration | passive |
+| Ring of Regeneration | passive |
+| Ring of Resistance | passive |
+| Ring of Servitude | cursed; passive |
+| Ring of Spell Eating | passive (cursed spell turning) |
+| Ring of Spell Holding | passive (extends a spell cast on self while worn) |
+| Ring of Spell “Turning” | passive (joke item) |
+| Ring of Strength | passive |
+| Ring of Sustenance | passive |
+| Ring of Sustenance | passive |
+| Ring of Sustenance II | passive |
+| Ring of Swimming | passive |
+| Ring of Swimming | passive |
+| Ring of Three Witches | cursed; activation only releases hostile witches |
+| Ring of Tongues | passive |
+| Ring of Truth | passive |
+| Ring of Truthfulness | cursed; passive |
+| Ring of Truthlessness | cursed; passive |
+| Ring of Warding | passive (automatic deflection that consumes charges) |
+| Ring of Warmth | passive |
+| Ring of Warmth | passive |
+| Ring of Water Adaptation | passive |
+| Ring of Water Walking | passive |
+| Ring of Water Walking | passive |
+| Ring of Water Walking II | passive |
+| Ring of Windwarding | passive |
+| Ring of Winter | text too vague (rumored powers only) |
+| Ring of Winter | text too vague (rumored powers only) |
+| Ring of Wizardry | passive (extra spell slots) |
+| Ring of the Deep | passive |
+| Ring of the Drow | passive aura |
+| Ring of the Nibelungen | cursed artifact; no activatable power |
+| Rocckee's Ring of Bureaucratic Wizardry | cursed; passive modifier to wearer's spells |
+| Rocckoe's Ring of Bureaucratic Wizardry | cursed; passive modifier to wearer's spells |
+| Rust Balloon | passive (rust monster touch on contact) |
+| Samander's Ring | passive |
+| Sensor Ring | passive |
+| Thal's Ring of Mind Shielding | passive |
+| Thal's Ring of Mind Shielding | passive |
+| Tika's Ring | passive (protection +2 and from the elements) |
+| White Copper Ring of Fire | passive modifier to wearer's fire spells |
+| Wizzo's Ring of Compulsions* | cursed; passive |
+| Word Balloon | passive |
+
+### Dúvidas registradas na leitura
+
+| Item | Dúvida |
+|---|---|
+| Anything | perDay 1 taken from 'will change function once per day'; total of 3 uses is the real limit |
+| Balloon of Traveling | Balloon trap item; included because it is steered by command words |
+| Crius's Ring | Powers work only after the ring is immersed in a priest's blood; before that it is a passive ring of feather falling |
+| Dart Ring | Text gives 10d4 charges and 1 shot per turn but does not say each shot spends 1 charge; assumed 1 Cost per use not stated: chargeCost set back to null in review. |
+| Golden Ring of Healing | 'Save from death' is triggered by a mortal blow, maybe reactive rather than activated |
+| Halaster's Teleportation Ring | Uncursed versions teleport without error to a predetermined spot; Undermountain ones are cursed as written |
+| Intier's Ring of Shooting Stars | Refers to base ring of shooting stars; only the 3 named functions listed, limits from DMG (ball lightning/spark shower 1 per night, shooting stars 3/week). legacyPower links priest spell Shooting Stars, but the ring function is not said to be that spell |
+| Intier's Ring of Shooting Stars | Same as intier_s_ring_of_shooting_stars |
+| Laduguer's Ring | Avatar item; each protective type 1/day for 6 turns, so perDay left null |
+| Lanolin's Ring of Power | Each power has its own 1d6 charges; 1 charge per use assumed (not stated) Cost per use not stated: chargeCost set back to null in review. |
+| Lore Ring | Stone tell exists in both lists; Priest chosen (priest spell in PHB) |
+| Mud Ring | 'meld into stone and water breathing (three times a day)' read as 3/day each; could be 3/day combined |
+| Noora's Ring of Djinn Summoning | Refers to base ring of djinni summoning; no frequency given |
+| Pyros's Ring of Spell Storing | 'Stored spell, one use until stored again' comes from the usual ring of spell storing, which the text points to; it doesn't say this outright |
+| Pyros's Ring of Spell Storing | same as the other Pyros ring: refill rule taken from the usual ring of spell storing |
+| Ring of Animal Friendship | the friendship part seems to work just by approaching, with no charge (chargeCost 0); only the guard/protect order clearly costs 1 charge |
+| Ring of Armoring | EM text says it works up to 3 times a day for 1 hour, but it only adds to the AC of spells, so it went to none |
+| Ring of Burbul | the 'strength' power is mapped to the Strength spell; contrariness rings give Strength 18/00 instead |
+| Ring of Cirulon | 'cures light wounds' isn't treated as the Cure Light Wounds spell because its numbers are different |
+| Ring of Clairaudience | the text doesn't say it duplicates the spell; it's linked only because it is recharged by someone who can cast Clairaudience |
+| Ring of Cloaked Wizardry and Invisibility* | points to the ring of invisibility; usage limits aren't given |
+| Ring of Clumsiness | the secondary power may be invisibility or jumping (activatable), but it's rolled at random and the ring is cursed |
+| Ring of Contrariness | the extra property may be flying, invisibility or levitation (activatable), but it's rolled at random |
+| Ring of Distraction | 20% of these rings fire on their own in the first 5 combat rounds each day; 5% are cursed |
+| Ring of Gargoyles | no charges; cost is hit points. Margoyle variant (5%) summons a single margoyle once a day instead. |
+| Ring of Gax | each use starts on a random face (DM rolls); Fly/Wizard eye/detect have no frequency. Finger of death is listed after the penalties; kept as a power. |
+| Ring of Gaxx | artifact; only the two named invoked powers listed. 7 more random powers from artifact tables are not specified. |
+| Ring of Human Control | text only says 'same effect as the potion'; no frequency given. |
+| Ring of Impersonation | hat of disguise works like change self, but the text does not name the spell, so spell left null. |
+| Ring of Izmur | '10 uses altogether' is a use cap, not stated charges; chargeCost left null and cap put in effect. |
+| Ring of Jolting | text says '3 uses then recharge', not 'charges'; treated as 3 charges (chargeCost 1). |
+| Ring of Kings | demigod's ring 'for completeness'; functions vague. |
+| Ring of Limited Telepathy | communication may be considered always-on; both functions only work with the matching ring. |
+| Ring of Lolth | Spider climb/Web: text is silent on class; Wizard chosen (both lists have Spider Climb). Web is 'once per turn', not per day. |
+| Ring of Many Wishes | unique item (Vangerdahast); charge count unknown. |
+| Ring of Materialization | activated by putting the ring on; may be considered passive. |
+| Ring of Paraelemental Command | One id covers four ring types (Ice/Magma/Ooze/Smoke); functions labeled by type. Base ring powers (warmth etc.) left out as passive. Rock to mud and wall of fire are in both lists; chose Wizard |
+| Ring of Plant Control | Refers to potion of plant control; numbers not given |
+| Ring of Projection II | Text describes a project-image-like effect without naming the spell; spell left null |
+| Ring of Quasielemental Command | One id covers eight ring types; functions labeled by type. Transmute water to dust, wall of stone, preserve in both lists; chose Wizard |
+| Ring of Randomness | Cursed; power varies by 1d100 table (protection from evil, bless, cure light wounds...), so no spell linked |
+| Ring of Remedies | Once per day total across four remedies; listed four functions each perDay 1 with a shared-limit note |
+| Ring of Safety | 1d4 uses act like charges but the ring is not charge-based; chargeCost left null |
+| Ring of Shocking Grasp | Text does not name the spell; linked Shocking Grasp from legacyPower and the item name |
+| Ring of Stone | Flesh to Stone not in lists; used Stone to Flesh (reverse). Stone shape mode has no charges (limited by ring value) |
+| Ring of X-Ray Vision | Text does not say the vision is activated; treated as activated because of the use-frequency limit. |
+| Ring of the Hierophant | Four ring variants in one entry; listed all four spells, each tagged with its ring. Shapechange is not in the lists, so elemental form has spell null. |
+| Ring of the Holy Slayer | Suicide device (command word, single use); kept as an activated function, could go to none. |
+| Ring of the Little People | Reduce and improved invisibility are one combined daily use, split in two rows; reduce mapped to Enlarge (reverse). |
+| Ring of the Necromancer | Scroll of protection from undead is not the 'Protection from Undead, 5' Radius' spell, so spell null. |
+| Ring of the Phoenix | Powers exist only after the wearer dies by fire and is reborn as a phoenix; fire resistance (always on) omitted. |
+| Ring of the Vizier | Stored spell 'up to 10 times' treated as 10 charges (chargeCost 1); item is not flagged charge-based. |
+| Sherry's Ring of Animal Friendship | Moved from passive to the same free function as the Ring of Animal Friendship (consistency). |
+| Sherry's Ring of Animal Friendship | Moved from passive to the same free function as the Ring of Animal Friendship (consistency). |

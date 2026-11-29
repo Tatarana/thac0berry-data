@@ -13,7 +13,8 @@ detecções, cura); efeitos de golpe de arma, bônus passivos e itens sem funç�
 item não recebe `power.uses`). A lista de cada lote e os itens deixados de fora, com o motivo,
 ficam em `docs/usos-de-itens-magicos.md`.
 
-Lote 1 (2026-11-28): Rods/Staves/Wands.
+Lote 1 (2026-11-28): Rods/Staves/Wands. Lote 2 (2026-11-28): anéis. Um item com `power.spell`
+antigo cujo efeito é passivo entra com `[]` (nenhuma função), para a folha não o puxar.
 
 Confere cada magia contra a base (nome exato, na classe indicada) e para se alguma não
 existir; para também se um id não existir. Não sobrescreve os itens do DMG (que são de
