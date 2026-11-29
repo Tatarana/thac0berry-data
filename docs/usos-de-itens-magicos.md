@@ -825,3 +825,422 @@ Animal Friendship (um subagente os tinha como passivos); Dart Ring e Lanolin's R
 | Cow Bell | Choir bell base effects not described in text |
 | Craven Oak | 500 power points (recharge 20/turn); per-power costs not stated |
 | Crown of Souls | Self-protection spells (blink, levitate, etc.) are used by the crown itself when threatened; omitted |
+
+## Lote 4: Miscellaneous, parte 2 (2026-11-28)
+
+758 itens sem `power.uses`, de "Crucible of Melting" a "Holy Water" (ordem alfabética): 434 com funções (744 no total), 324 de fora.
+
+### De fora (sem função ativável)
+
+| Item | Motivo |
+|---|---|
+| Crystal Ball III | text too vague (setting note on communication/scrying use) |
+| Crystal Ball IV | random one-time effect on looking; no activatable power |
+| Crystal Coffin | passive (feign death on occupant) |
+| Crystal Hypnosis Ball | cursed; no usable function |
+| Crystal Mirror | passive save bonus |
+| Crystal Warrior | guardian NPC statues, not a usable item |
+| Crystal of Death Scrying | cursed; shows only random deaths |
+| Cube of Disabilities | cursed |
+| Cube of Farce | cursed trap |
+| Cube of Liquid Cooling | passive |
+| Cursed Banner | cursed |
+| Cursed Copper Piece | cursed |
+| Cursed Figurehead | cursed |
+| Cursed Javelin | cursed weapon |
+| Cursed School Cap | passive save modifiers; cursed |
+| Cursed School Cap | passive save modifiers; cursed |
+| Cursed Well Stone | cursed |
+| Curtain of Death | cursed trap |
+| Curtain of Spying | passive one-way view |
+| Cushion of Regeneration | passive |
+| Cymbal of Symbols | cursed |
+| Daffy Deck | random card draws referring to other decks |
+| Dalvan's Circlet | curse and passive bend bars bonus |
+| Danleor's Dungeon Chains | restraint; command word only opens shackles |
+| Dark Fire | passive (lightless fire) |
+| Dart of Biting | weapon strike only |
+| Dart of Blinking | weapon strike only |
+| Dart of Branding | weapon strike only |
+| Dart of Charming | weapon strike only |
+| Dart of Curing | weapon strike only (heals on hit) |
+| Dart of Disarming | weapon strike only |
+| Dart of Dispelling | weapon strike only |
+| Dart of Flying | passive range bonus |
+| Dart of Homing | weapon strike only |
+| Dart of Light | weapon strike only |
+| Dart of Penetrating | weapon strike only |
+| Dart of Screaming | weapon strike only |
+| Dart of Seeking | missile effect only |
+| Dart of Sinking | weapon strike only |
+| Dart of Slaying | weapon strike only |
+| Dart of Stunning | weapon strike only |
+| Dart of Teleporting | weapon strike only |
+| Dart of Transporting | weapon strike only |
+| Dart of Wounding | weapon strike only |
+| Dart of the Hornets' Nest | missile weapon only |
+| Dead Box | passive |
+| Death Helm | spelljamming helm with passive charm curse |
+| Death Lance | weapon strike only (charges spent on hits) |
+| Death Mask | cursed; passive disease aura |
+| Death Mask of Ptah | cursed effect on wearing |
+| Death Nail | refers to base item nail of pointing; cursed |
+| Death Rock | constant powers (necromancer abilities) and curse; no activated function |
+| Deck of Chance | random draw table only |
+| Deck of Decking | cursed |
+| Deck of Many Things | random draw table only |
+| Deck of Many Things II | random draw table only |
+| Deck of Restudying | cursed |
+| Deck of Wondrous Power | random draw table only |
+| Deep Black Sphere | passive |
+| Deep Purple Prism | passive |
+| Deep Red Sphere | passive |
+| Desert Boat | vehicle; no activatable power |
+| Devouring Pouch | cursed |
+| Dew | passive |
+| Diadem of Disenchantment | passive (charges drain on defenses) |
+| Diamond Orb of Tyche | artifact; DM-suggested powers learned by gazing, no defined uses |
+| Diamond and Silver Mobile | passive |
+| Dice of Certain Wagering | passive |
+| Dice of Chancelessness | lore only |
+| Dido's Flatbox | passive |
+| Dido's Flatbox | passive |
+| Dimensional Mine | passive trap |
+| Dimensional Mine | ship weapon; no activatable power |
+| Discus of Disenchantment | weapon strike only |
+| Displacer Cloak | passive |
+| Display Window | refers to base item window of peeping; cursed |
+| Dome of Shapes | passive |
+| Door of Disappearance | passive |
+| Door of Guarding | intelligent fixed door that obeys commands; no discrete power |
+| Door of Teleportation | fixed door; teleports whoever passes through |
+| Door of Terror | passive fear aura on approach |
+| Dragon Bone | spellcasting aid for divination spells; no power of its own |
+| Dragon Cloak | passive save bonuses |
+| Dragon Lily Seed | plant; passive fire burst when disturbed |
+| Dragon Pearl | passive (periapt of health, light, enlarges substances on contact) |
+| Dragon Whistle | signal whistle; no magical function to activate |
+| Dragonisle's Harbor Chains | fixed harbor defense; no magical activation described |
+| Dragonlance | weapon bonuses only |
+| Dragonlance | weapon damage only |
+| Draskilion's Amulet of Life | automatic essence capture/possession; cursed suggestion |
+| Draw Poker | refers to base item poker of fire control (cursed variant) |
+| Dream Cap of Veluna | passive warning dreams while asleep |
+| Dress of Amazement | passive Charisma and hypnotism effect |
+| Dress of Protection | passive AC and save bonuses |
+| Drow Treasure | lore on drow item decay; no function |
+| Druid's Cudgel | weapon only |
+| Dumathoin's Mattox | avatar weapon only |
+| Dunhill's Spelljamming Apparatus of Kwalish | vehicle; no spell-like function |
+| Dunhill's Spelljamming Apparatus of Kwalish | uncontrolled artifact juggernaut; no usable function |
+| Dunhill's Spelljamming Apparatus of Kwalish | vehicle; no spell-like function |
+| Dust of Opposition | cursed; harms the user |
+| Dust of Sneezing and Choking | cursed/deceptive dust mimicking dust of appearance |
+| Earring of Burrowing | cursed; harms the wearer |
+| Earring of Protection | passive (AC and save bonus) |
+| Earring of Seamanship | passive (seamanship knowledge) |
+| Earring of Understanding | passive (understand languages) |
+| Eartrumpet | passive (hear noise / open locks bonus) |
+| Egg of Shattering | trap; shatters when handled |
+| Elk Clan Ceremonial Belt | passive (ability score bonus) |
+| Ellister's Dimensional Mine | trap; triggers when a victim touches it |
+| Ellister's Dimensional Mine | trap; triggers when a victim touches it |
+| Elmarin Cannon Call | ammunition; effect on hit only |
+| Elven Boots | passive (silent movement) |
+| Elven Boots II | passive (silent movement) |
+| Elven Cloak | passive (near invisibility) |
+| Elven Cloak II | passive (near invisibility) |
+| Enchanted Grappling Iron | passive (hook chance, climbing bonus) |
+| Enhanced Ballistae | passive (attack/damage or range bonus) |
+| Enlarging Glass | passive (crossbow sight range) |
+| Evem's Mirror of Enviable Image | passive illusion mirror; random viewer effects |
+| Everclean Towel | passive (cannot be stained) |
+| Everdamp Sponge | passive (always damp and clean) |
+| Everfull Cask | passive (fills itself daily, no command word) |
+| Everfull Inkwell | passive (never empties) |
+| Evolution of Arcane Will Power | spellbook; no activatable power |
+| Exalted Component | passive |
+| Exploding Candle | trap item; explodes when lit |
+| Extreme Violins | curse triggered on attack roll of 20 |
+| Eye of Arik | lore/plot only |
+| Eye of Infravision | passive |
+| Eye of Night | passive |
+| Eye of Vecna | passive infravision/ultravision; other powers DM-determined |
+| Eye of the Gods | prison vessel; no direct powers |
+| Eye of the Leviathan | intelligent artifact casts its own spells; aura passive |
+| Eyeglasses of Enhanced Vision | passive |
+| Eyeglasses of Sight | passive |
+| Eyes of Minute Seeing | passive |
+| Eyes of Petrification | cursed; 25% give passive basilisk gaze |
+| Eyes of Petrification II | cursed |
+| Eyes of the Eagle | passive |
+| Eyes of the Eagle | passive |
+| Faceless Mask | cursed |
+| Faithful Knot | passive |
+| Fan Club | weapon only |
+| Fan of Dancing | cursed |
+| Fanfare | weapon strike only |
+| Fanged Mask | passive bite attack |
+| Fare's Coat of Protection | passive |
+| Fare's Coat of Protection +1 | passive |
+| Featherweight Boots | passive |
+| Feedbag of Plenty | passive |
+| Fez of Disguise | refers to base item hat of disguise |
+| Figurehead of Blessing | passive |
+| Figurehead of Protection | passive |
+| Figurehead of Protection II | passive |
+| Finger Nail | cursed |
+| Finger of the Master Thief | passive |
+| Fingernail of Rending | passive |
+| Finniginn's Sling | weapon only |
+| Fire's Club | weapon only |
+| Firebane Cloak | passive |
+| Fireproof Container | passive |
+| Fishing Anchor | random effect when dropped; no activated power |
+| Fishing Lure | passive proficiency bonus |
+| Five Fire | refers to base item jade scepter of defending |
+| Flag of Untrue Colors | passive illusion when flown |
+| Flask of Curses | curse that just happens |
+| Flask of Curses | curse that just happens |
+| Flatbox | passive container |
+| Flickering White Snowflake | passive save bonus |
+| Food Pouch | passive |
+| Foot Stool Chest | passive container |
+| Forge | spelljammer ship engine; no activated power |
+| Fork of Jabbing | cursed: attacks user when commanded |
+| Fountain of Time | fixed-location artifact; lore/plot |
+| Fountain of Tomorrow | fixed artifact; oracle powers permanent, lore |
+| Four-Leaf Clover | passive save bonus |
+| Frief's Magical Quiver | passive arrow replacement |
+| Frigga's Black Opal Necklace | always-on charm aura |
+| Front Door | passive |
+| Fur of Elsewhere | passive displacement |
+| Fur of Warmth | passive cold protection |
+| Furnace | spelljammer ship engine; no activated power |
+| Gaea's Black Sickle | weapon strike only |
+| Gamalon's Gem of Infravision and Detect Magic | passive (permanent infravision and detect magic) |
+| Gamalon's Gem of Infravision and Detect Magic | passive (permanent infravision and detect magic) |
+| Game Violin | cursed, passive |
+| Gauze of Appearance | passive ward |
+| Gavel of Auctions | cursed item; forced auction of user's magic items |
+| Gem of Drusion | cursed item; turns user into a tree |
+| Gem of Insight | passive; raises Int/Wis over time |
+| Gem of Insight | passive; raises Int/Wis over time |
+| Gem of Magic Missile Protection | automatic defense against magic missiles |
+| Gem of Retaliation | passive; save bonus and automatic reflection |
+| Gem of Shielding | passive psionic defense |
+| Gemcutter's Tools of Sunndi | proficiency aid; no activatable power |
+| Giant Black Pearl | passive; always-on area effect |
+| Ginzani's Riding Tack of Flight | works when bridle is placed on mount; passive |
+| Girdle of Back Defense | passive |
+| Girdle of Dwarvenkind | passive |
+| Girdle of Femininity/Masculinity | curse that just happens |
+| Girdle of Freshness | passive |
+| Girdle of Gender Alteration | curse that just happens |
+| Girdle of Giant Strength | passive Strength bonus |
+| Girdle of Giant Strength | passive Strength bonus |
+| Girdle of Many Pouches | storage; no activatable power |
+| Glass of Preserved Words | passive reading aid |
+| Glasses of Arcanist | passive reading aid |
+| Glasses of Arcanist II | passive while worn (true seeing 2 ft, reading) |
+| Glasses of Arcanist III | passive reading aid |
+| Glitterlode's Blessed Skyhooks | passive skill bonus |
+| Globe of Serenity | always-on aura |
+| Gloves of Evasion | passive skill bonuses |
+| Gloves of Interception | passive missile catching |
+| Gloves of Missile Snaring | passive missile catching |
+| Gloves of Missile Snaring | passive missile catching |
+| Gloves of Thievery | passive skill bonuses |
+| Glow Cube | passive light marker |
+| Gnaash's Hat of Stupidity | cursed; passive Int fluctuation |
+| Gnaash's Hat of Stupidity | cursed; passive Int fluctuation |
+| Gnomish Helm | spelljamming helm (ship propulsion); no activatable power |
+| Gnomish Sweeper | siege weapon only |
+| Goblet of the Great Kingdom | passive: neutralizes poison in the goblet |
+| Goggles of Underwater Sight | passive |
+| Gold Pearl | grants an extra priest spell slot; no own power |
+| Goldbug | creature/lore; no activatable power |
+| Golden | statue with a curse; no activatable power |
+| Golden Bridle | pegasus serves the virtuous owner; no activated power |
+| Golden Floor | fixed location feature; passive |
+| Golden Girdle of Urnst | passive AC bonus |
+| Golden Gloves | curse that just happens |
+| Golden Pool | fixed location feature |
+| Gollum Construckzion | cursed libram; no activatable power |
+| Gong of Stunning | cursed: stuns the user |
+| Gong of Summoning | cursed: summons hostile giants |
+| Graffiti Bottle | cursed/joke item; uncontrollable elementals |
+| Grand Helm | spelljamming helm; propulsion device |
+| Granite Marble | refers to base item cat's eye marble; cursed |
+| Grappling Hook of Luckless Returning | cursed grappling hook |
+| Gravitic Stabilizer | passive ship fitting |
+| Great Stone Club | weapon only |
+| Great Tree | material for making items |
+| Green Sphere | passive save bonus |
+| Greenmask | passive save bonus |
+| Greenstone Amulet | passive spell immunity |
+| Grolantor's Club | weapon only |
+| Gruumsh's Everburning Torch | passive |
+| Guardian Tail | automatic guard; no activated power |
+| H'Veyk's Cavernous Cabinet | storage container |
+| H'Veyk's Robe of Immediate Access | storage access; no activated power |
+| Half Mast | refers to base item portable mast; cursed |
+| Halruan Skyship | vessel; control rod steers it |
+| Hammock of Entrapment | cursed; passive |
+| Hammock of Protection | passive while sleeping |
+| Hand of Harrowing | passive ward / strike effect |
+| Hand of Vecna | text too vague: powers determined by the DM |
+| Handkerchief of Sneezing | cursed version of handkerchief of length |
+| Hare Net | refers to base item net of worth; cursed |
+| Haroistem's Phylactery of Faithfulness | passive continuous augury |
+| Haroistem's Phylactery of Faithfulness | passive continuous augury |
+| Harp of Fingerbreaking | refers to base item harp of throbbing (cursed variant) |
+| Harp of Questing | cursed: places a quest on the user when played |
+| Hasp of Reloading | passive auto-reload once attached |
+| Hastsezini's Lance of Fire | weapon strike only |
+| Hasty Wheel | passive movement bonus |
+| Hat of Command | cursed, passive |
+| Hat of Difference | passive while worn (assumed class) |
+| Hat of Fools | cursed, passive |
+| Hat of Hairiness | cursed variant of hat of disguise |
+| Hat of Hairlessness | cursed variant of hat of disguise |
+| Hat of Headlessness | cursed variant of hat of disguise; passive gaze save bonus |
+| Hat of Holding | passive extradimensional storage |
+| Hat of Imprisonment | cursed trap; text too vague |
+| Hat of Occupation | cursed, passive |
+| Hat of Stupidity | cursed, passive |
+| Hat of Stupidity | cursed, passive |
+| Hawk Blowgun | weapon bonus only |
+| Headdress of Peaceful Contact | passive |
+| Healing Cap of Veluna | passive (doubles cure spells) |
+| Health Amulet | passive; DM-defined |
+| Heart of Hearing | passive (functions continuously) |
+| Heart of Kazgaroth | passive (spells not forgotten) |
+| Heart of Stone | cursed: petrifies user when activated |
+| Heel of Reunion | passive |
+| Hefiz's Superb Shiny | cursed, passive |
+| Helm of Comprehending Languages and Reading Magic | passive |
+| Helm of Opposite Alignment | cursed, passive |
+| Helmseeker | ship ammunition only |
+| Henry's Carpetbag of Holding | passive storage |
+| Henry's Carpetbag of Holding | passive storage |
+| Heward's Handy Haversack | passive storage |
+| Heward's Mystical Organ | immobile artifact; song powers set by DM/random tables |
+| Heward's Mystical Organ II | artifact with random stop-result table only |
+| Hiatea's Net | thrown weapon (avatar item) |
+| High Anvil of the Dwarves | passive crafting bonus |
+| Hinge of Opening | passive once applied |
+| Hinge of Shrieking | cursed, passive |
+| Hold of Holding | passive extradimensional storage |
+| Holy Hand of Bane | guardian construct, not usable |
+| Holy Star of the Bright Desert | passive |
+| Holy Terror Hockey Stick | weapon strike only |
+| Holy Water | creation lore only |
+| Horn of Bubbles | cursed; bubbles just happen when threatened |
+| Horn of Change | artifact with only random tables, no named power |
+| Horn of Change | artifact with only random tables, no named power |
+| Horn of Hard Hearts | refers to base item horn of blasting (cursed) |
+| Horned Mask | passive |
+| Horseshoe of Flying | passive |
+| Horseshoe of Luck | passive |
+| Horseshoe of Petrification | curse that just happens |
+| Horseshoe of Speed | passive |
+| Horseshoe of a Zephyr | passive |
+| Horseshoe of the Gray Waste | curse that just happens |
+| Hourglass of Timekeeping | passive |
+| House Boat | passive |
+| Howling | weapon throw effect only |
+| Hruggek's Javelins of Lightning | weapon strike only |
+| Huitzilopochtli's Javelin | weapon strike only |
+| Hunter Cloaks | passive |
+| Hurricane Lamp | cursed trap, then lamp of long burning |
+| Hwesta's Talisman of Memorization | lore only; passive talisman |
+| Hwesta's Talisman of Memorization | lore only; passive talisman |
+| Ice Box | passive (temperature dial) |
+| Incandescent Blue Sphere | passive |
+
+### Dúvidas registradas na leitura
+
+| Item | Dúvida |
+|---|---|
+| Crutch of Lightning | Ship weapon 'similar to a wand of lightning'; 1 shot per use assumed from '20 shots' |
+| Crystal Ball avec Clairaudience | Works like a standard crystal ball; its 3/day limit is not stated here |
+| Crystal of the Ebon Flame II | 'Summon shades' may mean the Shades spell; random artifact powers not listed |
+| Cubic Foot | Has 2d10 charges but text only states the cost for wall pieces |
+| Cubic Yard | Refers to cubic foot; wall-absorbing and charges not restated |
+| Cursed Pick of Earth Parting | Cursed, but digging is still a usable function |
+| Daghdha's Club | Avatar's item; slaying blow left out as weapon strike |
+| Dalamar's Bracelet | Unclear whether listed MR % is passive or only when invoked |
+| Dane's Version | Base map of magic and illusions functions not described here |
+| Daoud's Wondrous Lanthorn | Jacinth fuel cost missing in text; confusion said to need several prisms |
+| Dart of Speaking | one-shot missile used for messages; kept as a function |
+| Death Dart | really an animated guardian creature; kept the activation as a function |
+| Death Rock of the Darad S'tin | text says 'rumored'; no frequency given |
+| Diamond Orb of Tyche | lists named powers (gaseous form, x-ray vision...) but only as DM suggestions |
+| Diirinka's Robe | 5 strands per day shared across the three types, so perDay left null |
+| Doss | Protection from fire 10' radius not in lists; Protection from evil 10' radius class (bard) picked as Wizard |
+| Doss | also has all abilities of the MacFuirmidh harp, not listed in text |
+| Dragonnel-by-the-Cliff | text says 'shape change (like the wizard spell)'; may mean polymorph self |
+| Drum of Menace | perDay 1 derived from '24 hours after drumming stops' |
+| Dugal's Bagpipes of Fear | unclear if the three effects are separate or simultaneous; no frequency given |
+| Dynamo of Flying | effects vary per dynamo; only fly assumed; cost scales with vessel tonnage |
+| Earring of Paralysis | Hold Person is in both lists; Wizard chosen, text silent |
+| Earth and Sea (Mudship) | ship powers; unsure the app wants vessel functions on the sheet |
+| Ebon Skull | Animate Dead in both lists, Wizard chosen; turning good priests kept as an activated power |
+| Egg of the Phoenix II | complex staged artifact; single summary function |
+| Eidolon of Khalk'Ru | 2d4 total uses treated as charges (chargeCost 1) |
+| Elvenstar | amplified spell casting needs lost incantations; left out |
+| Emperor's Crown | helm powers named only by reference; no limits given |
+| Erdlu Canteen | text says once per day but allows more up to 7/week; perDay left null |
+| Eversmoking Pipe | charges only on non-permanent pipe; airy water and missile protection are automatic, left out |
+| Extradimensional Safe | amulet's charge count not given |
+| Eye of Donoagi | 'up to five times a day' may apply to the whole amulet, not just stone meld |
+| Eye of Vecna II | water breathing and disease immunity read as passive; clairaudience frequency not given |
+| Eyes of Charming | gaze works continuously while worn; listed as a function since it targets one per round |
+| Face of Xenous | powers may be used only by Xenous herself rather than the owner |
+| Feather Turban | Wind Shadow/Wind Carpet mapped to spells by name; text doesn't say 'as the spell' |
+| Fextree Set | two pawns; unclear if once per day each |
+| Fiery Brand of Masauwu | suggested powers, unlocked one by one by kills; frequency not given |
+| Finder's Stone | destroyed artifact; wand charge costs not given |
+| Finder's Stone | destroyed artifact; wand charge costs not given |
+| Fire Pepper Talisman | how often the talisman creates peppers is not stated |
+| Fist | commanded blow with extra damage; could be seen as a weapon-strike effect |
+| Flute of Danger | number of creatures garbled in text ('1dH') |
+| Fochlucan Bandore | unclear if each of the 4 song powers is 1/day or only one of them per day |
+| Furyondy's Amulet | may trigger automatically on a cursed wearer rather than on command |
+| Gas Pipes | refers to pipes of the sewers; creature type and count not stated |
+| Gax's Sphere of Annihilation | control of the sphere may not belong on a spell sheet |
+| Gem of Curing | 'once a day' may mean one use total per day, not each |
+| Gem of Detection | each gem holds only one of the listed powers |
+| Girdle of Armida | suggested powers; frequency not stated |
+| Girdle of De'Rah | suggested powers; asterisks marking the active ones are missing in the text |
+| Girdle of Priestly Might | word of recall only on the holy might variant; protection from evil treated as passive |
+| Glowing Globe | 30% of globes are fixed continual light with no control |
+| Glowing Globe II | some globes are fixed continual light with no control |
+| Glowstone | recharge cost is 1 charge per charge transferred; beam needs the glowglory spell |
+| Gnomewrecker | charge cost per use not stated |
+| Goerl's Portable Canoe and Tackle Box | unfolding a boat may be better treated as non-spell utility |
+| Goerl's Portable Canoe and Tackle Box | same as the other Goerl entry |
+| Gold Ellipsoid | could map to Astral Spell; kept null |
+| Golden Bell of Blasting | number of uses not stated; effectively a trap on the user |
+| Golden Circlet of Greyhawk | frequency of summoning not stated |
+| Golden Serpent Belt | unclear if activated or constant; Antimagic Shell not in lists |
+| Hand of Vecna | monster summoning level not given; random/stress powers omitted |
+| Hand of Vecna II | random major/minor powers from artifact tables omitted |
+| Hands of the Healing Spirit | continual light frequency unclear (maybe also 1/day) |
+| Harp of Discord | essentially a cursed harp; kept as play function since user chooses to play |
+| Harp of Discord | essentially a cursed harp; kept as play function since user chooses to play |
+| Headband of the Corusk Mountains | frequency/duration of the control effect not stated |
+| Helm Bomb | spelljamming device, borderline as a character function |
+| Hill Seed | thrown missile; could be treated as a weapon only |
+| Holy Grail II | powers act automatically as need arises after a worthy knight drinks; may be passive |
+| Hooded Crown | unclear if 'once a day' covers repulsion and fireball or only teleport; set 1/day on all three |
+| Horn Bonnet | Dragon #205 version differs: Str 18/00 for 1 hour, 1/day; used Encyclopedia Magica numbers |
+| Horn of Fog II | text very vague about how the escape works |
+| Horn of Goodness/Evil | spell class not stated; chose Priest |
+| Horn of the Tritons | the 1/day limit is shared by all three functions (bard kits 2/day) |
+| Hsssthak's Mirror of Sight and Sound | refers to base item crystal ball with clairaudience |
+| Humbaba's Glaring Eye | suggested powers only; flesh to stone mapped to wizard Stone to Flesh reverse; 'summon weather' mapped to Weather Summoning |
+| Icon of Chemosh | contact-triggered artifact powers, may not be deliberately activated |
+| Icon of Halav | chargeCost values are power points, not charges |
+| Icon of Petra | text says 'Weather Control', mapped to Control Weather; chargeCost values are power points |
