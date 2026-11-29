@@ -1648,3 +1648,425 @@ Animal Friendship (um subagente os tinha como passivos); Dart Ring e Lanolin's R
 | Plasma Lancet | uses/limits taken from plasma lance ('corresponds in all ways') |
 | Poker of Summoning | also 'functions as a poker of fire control in all respects' (control fire 3/day) – not listed since text only refers to base item |
 | Prismal's Whetstone | 100 uses treated as charges (chargeCost 1) |
+
+## Lote 6: Miscellaneous, parte 4 (2026-11-28)
+
+761 itens sem `power.uses`, de "Psionic Dampener*" a "Wind Howdah" (ordem alfabética): 429 com funções (795 no total), 332 de fora.
+
+### De fora (sem função ativável)
+
+| Item | Motivo |
+|---|---|
+| Psionic Dampener* | passive restraint on psionicists |
+| Puchan's Golden Lance | weapon strike only |
+| Pulsing Red Star | passive save bonus |
+| Pump Helm | spelljamming helm; ship propulsion only |
+| Pure White Octahedron | passive Charisma bonus |
+| Purpose Whip | weapon strike only |
+| Pyramid Energy | campaign power source requiring a collector; not a carried item |
+| Quill of Erasing | cursed; erases scrolls when touched |
+| Quill of Longwriting | passive (never needs ink) |
+| Quill of Scribbling | cursed; writes gibberish |
+| Quill of Swift Writing | passive (writes twice as fast) |
+| Quill of Truth | passive |
+| Quirk* | random quirk tables for other items |
+| Quirk* | random quirk tables for other items |
+| Quiver of Ehlonna | storage container |
+| Quiver of Returning | passive |
+| Quiver of Wrong Returning | passive / cursed |
+| Rabbit's Foot | passive save bonus |
+| Racial Enhancements* | general rules for racial items |
+| Radiant Helm | spelljamming helm; ship propulsion only |
+| Raistlin's Cursed Money | curse that just happens |
+| Rakasta Tea | refers to base item: potions |
+| Rake of Tracking | cursed |
+| Rapture Weed | narcotic plant; no activatable power |
+| Razor of Close Shaving | passive (+1 Cha after shaving; small knife) |
+| Red Chariot of Agni | vehicle; heat aura always on |
+| Red Mirror | false prophecy / curse; no usable function |
+| Refilling Dart | passive: creates 1d20 darts per day |
+| Reptilebane | weapon bonus only |
+| Returning Penny | passive: returns to hand |
+| Revolving Door | trap door; command word only makes it a normal door |
+| Ricking Gong | cursed: striking puts user to sleep |
+| Rift Spanner | huge stationary plot device |
+| Robe of Blending | passive (cursed Ravenloft robe of blending) |
+| Robe of Blending (Agitater) | passive camouflage while worn |
+| Robe of Blending (Agitator) | joke cursed item: harms wearer |
+| Robe of Blending II (3-speed) | joke cursed item: harms wearer |
+| Robe of Eyes | passive |
+| Robe of Holding | passive storage |
+| Robe of Powerlessness | cursed |
+| Robe of Powerlessness | cursed |
+| Robe of Protection | passive AC |
+| Robe of Repetition | passive chance to recast |
+| Robe of Serration | cursed |
+| Robe of Veluna | passive |
+| Robe of Vermin | cursed |
+| Robe of Vermin | cursed |
+| Robe of Warmth | passive |
+| Robe of the Archmagi | passive |
+| Rope of Constriction | cursed |
+| Rose of Forgetfulness | hazard, no activatable power |
+| Rose of Ravenloft | curse that just happens |
+| Ruby, Turquoise, and Emerald Mobile | stationary object; triggers when touched |
+| Rudder of Guidance | passive ship equipment |
+| Rudder of Guidance II | passive ship equipment |
+| Rudder of Maneuverability | passive ship equipment |
+| Rudder of Maneuverability II | passive ship equipment |
+| Rudder of Propulsion | passive ship equipment |
+| Rudder of Propulsion II | passive ship equipment |
+| Rudder of Speed | passive ship equipment |
+| Rug of Mothering | joke item, no activatable power |
+| Rug of Smothering | cursed |
+| Rug of Smothering | cursed |
+| Rutterkin Snap-Tong | weapon only |
+| Sabbard of Holding | passive storage |
+| Sacred Bundle | passive |
+| Saddle of Secure Riding | passive |
+| Saddle of Stability | passive |
+| Saddle of Taming | passive while on the mount |
+| Saddle of the Spirit Horse | passive: animates on the horse's death |
+| Safety Bottle | passive (glassteel bottle) |
+| Safety Net | passive feather fall net |
+| Sail of Maneuverability | passive maneuverability bonus |
+| Sandals of Speed | passive movement bonus |
+| Sargasso Detector | passive: always senses sargassos |
+| Sash of Fire Resistance | passive fire immunity/resistance |
+| Sash of Heat Endurance | passive save bonus and heat tolerance |
+| Sash of Immolation | curse that just happens |
+| Saw of Mighty Cutting | mundane-use tool, no activated power |
+| Saw of Snoring | curse that just happens |
+| Saw-Toothed Glaive | weapon strike only |
+| Saxon Violin | no known effect |
+| Scabbard of Poison | weapon-strike effect: poisons blade automatically on draw |
+| Scarab of Death | curse that just happens |
+| Scarab of Pest Protection | passive |
+| Scarab of Protection | passive: absorbs curses automatically |
+| Scarab of Protection II | passive save bonus and absorption |
+| Scarab of Uncertainty | passive |
+| Scarab of Venom | weapon-strike effect: poisons the blade |
+| Scarlet and Blue Sphere | passive ioun stone |
+| Scepter of Defense | passive bonuses / parrying in combat |
+| Scepter of Light | refers to base item scepter of power; light is a curse |
+| Scepter of Truth | passive: affects anyone touching it |
+| School Cap | passive save bonus |
+| Scorpion Crown | curse only, no practical power |
+| Scorpion Ward | passive household ward |
+| Scythe of Pain | weapon strike only |
+| Sea Dew | crafting component, lore |
+| Seal of Vigor | passive healing bonus |
+| Seed of Wealth | text too vague |
+| Sehanine's Gown | passive (as cloak of displacement) |
+| Self-Protecting | refers to base item parchment of looping; trap is a curse |
+| Semekhtet Barge | vehicle; refers to base item undersea boat |
+| September Horn | refers to base item horn of plenty |
+| Series Helm | spelljamming helm, no activated power |
+| Serpé's Belt of Swimming | passive |
+| Serpé's Belt of Swimming | passive |
+| Shahpesh's Incense of Obsession | delusion effect on its owner; no usable function |
+| Shahpesh's Incense of Obsession | delusion effect on its owner; no usable function |
+| Shalandain's Boots of Starstriding | passive |
+| Shalandain's Boots of Starstriding | passive |
+| Shard of Shielding | passive (ring of protection +2, fire and cold resistance) |
+| Sheath of Frogs | curse that just happens |
+| Shell of Protection from Sharks | passive (always-on circle when worn) |
+| Ship Rake | refers to base item rake of retrieval; curse |
+| Ship's Wheel of Maneuverability | passive |
+| Shoe of Fharlanghn | passive |
+| Shoe of White Bronze | passive |
+| Shovel of Gravedigging | refers to base item shovel of digging; curse |
+| Shovel of Internment | curse that just happens |
+| Shuriken of Returning | weapon only |
+| Sickle of Lycanthropy | weapon strike only |
+| Signaling Crystal | no activatable power (signaling device) |
+| Silent Purse | passive |
+| Silk Coverlet of Warmth | passive |
+| Silver Arm of Ergoth | passive (regeneration) and forging lore |
+| Silver Arm of Ergoth II | passive (regeneration) and forging lore |
+| Silver Crown of Veluna | passive (protection from evil aura, Wisdom bonus) |
+| Silver Sphere | passive |
+| Silvery Mirror Cube | passive |
+| Skain's Satchel | passive |
+| Skates of the Roller Hoopers | passive |
+| Skull Mask | passive |
+| Skull Mask II | passive |
+| Sling Bullet of Impact | weapon strike only |
+| Sling of Seeking | weapon only |
+| Slingstone of Pulverizing | weapon strike only |
+| Slippers of Dancing | refers to base item boots of dancing (curse) |
+| Slippers of Drinking | curse that just happens |
+| Slippers of Kicking | weapon/passive |
+| Slippers of Slowness | curse that just happens |
+| Slippers of Soft Movement | passive (like boots of elvenkind) |
+| Slippers of Spider Climbing | passive while worn |
+| Smoke Detection Candle | passive alarm |
+| Snake Necklace | passive immunity |
+| Snare Drum | cursed; refers to base item bass drum |
+| Snowshoes of Speed and Traveling | passive movement |
+| Soap of Abrasion | cursed; no usable function |
+| Socks of Dryness | passive |
+| Socks of Sweating | cursed; passive fire resistance then curse |
+| Soft Black Rectangle | passive save bonus |
+| Soft-Boiled Egg | refers to base item hard-boiled egg |
+| Soul Gem | hostile trap device; not user-activated |
+| Spade of Colossal Excavation | digging tool; no activated power |
+| Species Enemy Medallion | passive warning |
+| Spell Mirror | passive automatic deflection |
+| Spelljammer Helm | ship propulsion device; no activated spell-like power |
+| Spelljamming Ram | passive ship weapon bonus |
+| Sphere of False Calling | cursed; random alarms |
+| Sphere of Warning | passive alarm |
+| Spider's Boots of Stealth | passive (as slippers of spider climbing, thief bonuses) |
+| Spirit Hut | passive location benefits |
+| Spirit Mask | passive spellcasting boost |
+| Spoon of Eating | passive |
+| Spoon of Mixing | passive bonus to potion mixing |
+| Spoon of Sticking | cursed |
+| Spyglass | passive viewing |
+| Square Wheel | passive |
+| Stairs of Breaking | cursed; refers to base item stairs of ascending/descending |
+| Stairs of Judgment | cursed; refers to base item stairs of ascending/descending |
+| Standing Stones | ceremonial site amplifier; no power of its own |
+| Star of Celene | passive reaction bonus |
+| Stick of Standing | passive |
+| Stirrups of Horsemanship | passive proficiency |
+| Stone of Cold Immunity | passive absorption |
+| Stone of Continual Light | passive light source |
+| Stone of Everburning | passive heat |
+| Stone of Good Luck | passive luck bonus |
+| Stone of Good Luck | passive luck bonus |
+| Stone of Silence | passive: silence permanently cast on the stone |
+| Stone of Weight | cursed item; just happens |
+| Stone of Weight | cursed item; just happens |
+| Stone of the Well | passive: works when placed in a well |
+| Storm Rider of the Gearnat Sea | passive ship enchantment |
+| String of Attachment | passive anti-theft tether |
+| Stun Bolt | weapon strike only |
+| Sulmish Robe of Magical Enhancement | passive: protection and extra spell slots |
+| Sumbar Oracle | fixed location (oracle well), not a carried item |
+| Sunbolt | weapon only |
+| Sundial of Timekeeping | passive |
+| Surya's Chariot | deity vehicle; lore only |
+| Svirfnebli | weapon strike only |
+| Sweet Onion | no activatable power |
+| Table of the Elements | cursed: creates hostile elementals instead of food |
+| Talisman of Chaos Supreme | refers to base item talisman of lawfulness |
+| Talisman of Memorization | passive |
+| Talisman of Orcas | passive turning penalty |
+| Talisman of the Griffon | passive |
+| Talisman of the Sphere | passive control bonus for sphere of annihilation |
+| Tangle of String | cursed item |
+| Tapestry of Disease Warding | passive |
+| Tar's Whip +2, +3 vs. Chaotic Creatures | weapon bonus only |
+| Tar's Whip Chaotic Creature | weapon bonus only |
+| Tarot Deck of Many Things | random card-draw effects only (like deck of many things) |
+| Tart of Accusation | curse that just happens |
+| Tart of Enticement | curse that just happens |
+| Tathlum | thrown weapon, single use |
+| Tea Set of Skill and Grace | passive proficiency bonus |
+| Tea of the Zhakar | poisonous drink, no magical function |
+| Teeth of Dalhvar-nar | powers left to the DM |
+| Teleportation Arches | construction manual; arches teleport passively |
+| Telescope of Fantastic Vision | cursed; refers to base item telescope of true vision |
+| Temperature Bottle | passive |
+| Ten-Penny Nail | cursed; refers to base item nail of securing |
+| Tenser's Tantalus | passive floating carrier |
+| Tent of Captivity | cursed; refers to base item tent of luxury |
+| Tent of Warning | refers to base item polychromatic tent |
+| The Biting Whetstone | passive |
+| The Dragon Bellows | passive forge bonus |
+| The Globe or a Million Wrongs | spirit container, no activatable power |
+| The Silver Tongs | passive |
+| The Stronghold Anvil | passive forge bonus |
+| Thor's Magical Gloves of Power | passive strength bonus |
+| Thread of Aging | curse that just happens |
+| Throne of Death | cursed |
+| Throne of Incineration | cursed |
+| Throwing Iron | thrown weapon only |
+| Throwing Star of Ojy-Du | weapon strike only |
+| Thuba's Efreeti Bottle | lore only; refers to base item efreeti bottle |
+| Thuba's Efreeti Bottle | lore only; refers to base item efreeti bottle |
+| Tiger Cloak of Chalyik | passive reaction bonus and automatic berserk |
+| Timberbane's Clockwork Chopper-Ripper | weapon only |
+| Tiny Hands Pouch (Magic Bag) | passive proficiency bonus |
+| Torc of Stability | passive |
+| Torloch's Saddle of Comforts | container of other magic items (each works as its own item) |
+| Torque of the Goddess | passive |
+| Travel Stone | lore; psionic wild talent from random table, gate use not described |
+| Tree of Malice | fixed tree; fruit effect is a hazard |
+| Tree of Unending Lamentation | fixed tree; aura hazard |
+| Tree of Venom | fixed tree; poisonous fruit hazard |
+| Tree of the Ravenous | fixed tree; fruit effect is a hazard |
+| Tribal Lance | weapon; fear is automatic |
+| Trick Door | fixed door opened by knock code |
+| Trident of Elemental Death | passive weapon bonus |
+| Trident of Fish Control | weapon strike only |
+| Trident of Submission | weapon strike only |
+| Trident of Yearning | cursed weapon |
+| Trollflower Seed | passive |
+| Troppenribb's Goggles | passive |
+| Tub of Fat | cursed |
+| Turret | passive |
+| Tvashtri's Golden Robe | passive |
+| Tzolo's Guardian | creature, not a usable item |
+| Udo's Belt of Flying | text too vague (works with a rider, no activation) |
+| Udo's Belt of Flying | text too vague (works with a rider, no activation) |
+| Ultimate Helm | powers from random tables only |
+| Uluth'gak's Gythka | passive weapon bonus |
+| Uluth'gak's Gythka +2 | passive weapon bonus |
+| Undead Bottle | cursed |
+| Underwater Boat | vehicle, no activated power |
+| Underwater Chariot | vehicle, no activated power |
+| Unnecessary Violin | passive |
+| Urn of Curses | cursed |
+| Urn of Water Purification | passive |
+| Utensil of Cleanliness | passive |
+| Utensil of Etiquette | passive |
+| Utensil of the Cultured Palate | passive |
+| Vainamoinen's Belt | passive: cloud giant strength |
+| Vainamoinen's Boat | passive |
+| Vainamoinen's Sledge | passive |
+| Vainamoinen's Tears | lore only |
+| Vampire Sheath | lore/plot: Immortal prison, no usable function |
+| Veil | passive |
+| Vest of Attraction | cursed, passive |
+| Vest of Missile Protection | passive |
+| Violets of Pain | natural poison flower, no activatable power |
+| Violin Rack | refers to random violins, no function given |
+| Vladium's Fabulous Equine Brush | no activatable power |
+| War Bonnet | passive |
+| War Paint | passive AC bonus once applied |
+| War Shirt | passive |
+| Warfu Stone | random table of passive boons |
+| Warming Cauldron | passive: heats contents |
+| Warmth Stone | passive: warms when held |
+| Water Elemental Slayer | weapon strike only |
+| Watertight Container | passive |
+| Wax of Careful Hearing | passive save bonus |
+| Wax of Hearing | cursed, passive |
+| Wax of Waning | cursed, passive |
+| Weightless Item* | passive |
+| Well of All Heals | fixed location; heals those who bathe |
+| Well of Dreams | fixed location; random tables only |
+| Well of Many Worlds | works passively like a portable hole |
+| Wemick's Cane of Striking | weapon strike only |
+| Wemick's Cane of Striking | weapon strike only |
+| Wheel of Floating | passive |
+| Wheel of Fortune | random table only |
+| Wheel of Keening | passive weapon bonus |
+| Wheel of Misfortune | random table only |
+| Whip of Feathers | weapon strike only |
+| Whip of Frost, Fire, and Fear | weapon strike only |
+| Whip of the Furies | weapon strike only |
+| Whistle of Deafness | refers to base item whistle of training (cursed) |
+| White Cloak of Charming | passive |
+| Winch of Power | mechanical tool; command word only fixes it in place |
+| Wind Fire | refers to base item staff of wizardry |
+| Wind Howdah | passive levitating vehicle |
+| Wind's Club | weapon strike only |
+| Window of Peeping | refers to base item Window of Spying |
+| Window of Visiting | refers to base item Window of Peeping (cursed) |
+| Wings of the Rakers | refers to base item Wings of Flying; other benefits passive |
+| Wizard's Key | passive |
+| Wizard's Robe | passive (casting bonus) |
+| Wolfspaw | passive aura |
+| Wondrous Writing Set | passive proficiency bonus |
+| Woodland Shoes | works when worn (passive) |
+| Woodworker's Tools of Dyvers | passive crafting bonus |
+| X | cursed tent; refers to base item Tent of Dew |
+| Yama's Robe | passive |
+| Yin-Yang Mirror | passive trap effect |
+| Yoke of Boar Harnessing | passive |
+| Yoke of Irritation | cursed, no activatable power |
+| Yoke of Underwater Action | passive |
+| Zadore's Poison Sheath | passive; weapon strike only |
+| Zadron's Pouch of Wonders | random grab bag; powers belong to drawn items (random tables) |
+| Zen's Banner | passive aura |
+| Zen's Banner | passive aura |
+| Zinzerena's Cloak | passive |
+| Zither of Zombie Protection | refers to base item Zither of Zombie Control (cursed) |
+| Zoster of Zoophobia | refers to base item Zoster of Zeal (cursed) |
+| Zwann's Irrigation Can | passive once buried |
+| Zwann's Irrigation Can | passive once buried |
+
+### Dúvidas registradas na leitura
+
+| Item | Dúvida |
+|---|---|
+| Psychometron of Nerad | psionic disciplines powered by PSPs, not charges |
+| Pyramid Energy | could be listed as point-cost uses (healing 2 pts/hp, control statue, etc.) |
+| Quaal's Mystical Feather Token | triggers automatically when wet; kept as a usable function |
+| Quaal's Mystical Feather Token | triggers automatically when wet; kept as a usable function |
+| Queen Ehlissa's Marvelous Nightingale | uses/day not stated for detect evil and speak with animals; 1-4% cumulative possession risk per use |
+| Queen's Eye | spell mappings for beholder-style rays (flesh to stone, slow, cause wounds) approximate |
+| Rainbow Scarf of Sinbad | artifact 'suggested powers'; frequencies not given |
+| Rainbow Spindle | 1 charge per use assumed |
+| Red Pearl | 'cure 10 hp a day' read as one 10-hp cure per day |
+| Regalia of Might | random artifact table powers omitted; Animate Dead class (Wizard) is a guess |
+| Regalia of Might | frequency not given for most powers (perDay null); 'Paralyzation' left as non-spell; pieces/sets prefixed in names |
+| Rhun's Horned Cloak | bull form kept as non-spell since limited to one form |
+| Robe of Stars | text only says the robe 'enables' astral travel; unclear if activated |
+| Robe of Useful Items II | text lists contents only; assumed patches like robe of useful items |
+| Rudra's Box of Cloning | 'works only 50 times' treated as 50 charges |
+| Scarab of Enraging Enemies | text gives no charges |
+| Scarab of Insanity | 1 charge per use implied, not stated |
+| Scarab of Insanity | 1 charge per use implied, not stated |
+| Scarab of Venom | activated 2/day blade poison; treated as weapon-strike effect |
+| Scepter of Life | text garbled; 'restore hit points at will' is vague |
+| Scepter of the Forgotten City | text reads '1d6-4 days', assumed 1d6+4 |
+| Seat of Bane | evil sitters only; one power at a time besides ESP; no charges |
+| Sebastian's Chime of Opening | base chime charges not stated in text |
+| Sebastian's Chime of Opening | base chime charges not stated in text |
+| Serpent Belt | remote sight/hearing may be always-on rather than activated |
+| Shadow Belt | artifact 'suggested powers'; no frequency given; immunity is passive |
+| Shadow Cloak | plain 'darkness' is not in the spell lists; left spell null |
+| Shakuhaci of Peace | Pacify has no stated daily limit; 'Protection from spirits, 15' radius' might be Circle of Protection from Spirits |
+| Shard of Sakkrad | powers are 'suggested' (DM may vary); no use limits given |
+| Sheath of Smallness | text garbled on shrink size (sheet version says 1/12) |
+| Ship of Pearl | vehicle; listed as a function because it obeys verbal commands |
+| Sigh Danovitche's Wings of Flying | activation not stated explicitly (cape turns into wings) |
+| Silver Carp | once per day refers to the whole 1-hour animation, not each power separately |
+| Sim's Prism of Light Splitting | the three primary colors refer to the base prism and are not listed |
+| Smoke | any amount can be used; chargeCost 1 is per 1d2 unit |
+| Snake Belt | two different source versions merged into one entry |
+| Solomon's Magic Carpet | text gives only flight stats; activation assumed |
+| Star | three separate gems in one entry; Mo-pelar refers to gem of true seeing |
+| Stone Scepter of Shih | protection from undead may be passive; minor powers usable by any good bearer |
+| Storm Rider's' Pearl | also has all powers of a traveler's pearl, not listed in text |
+| Syranita's Opal Necklace | also has all functions of a ring of shooting stars (not named in text) |
+| Table of Contents | also functions as a table of plenty (functions not repeated) |
+| Tablecloth of Feasting | has 1d20+80 charges but cost per meal not stated |
+| Talisman of Dreams | mostly a passive chance; 'controlled or randomly' suggests it can be invoked |
+| Talisman of Lawfulness | 7 charges; cost per use not stated |
+| Talisman of Pure Good | 7 charges; cost per use not stated |
+| Talisman of Ultimate Evil | 7 charges; cost per use not stated |
+| Tamate-Bako | may affect the opener too; reads like a trap item |
+| Teeth of Dalhvar-nar II | wall of fire linked to the spell though text only gives numbers; molar power is random |
+| Telescope of True Vision | 20 charges; text doesn't say cost per use, assumed 1 |
+| Tenser's Portmanteau of Frugality | case holds materials for 4d10 uses; treated as 1 charge per use |
+| The Watchers | dangerous painting; functions kept since a knowing user can choose to use them |
+| Timeglass of the Wizard | secondary powers cost age, not stated as charges; chargeCost left null |
+| Torc of Craftsmanship | treated each proficiency use as 1 of 30 charges |
+| Torc of the Gods | shapechange not tied to the Shape Change spell (likely druidic), so spell null |
+| Triad of Betrayal | invoked coin powers need oath to Hiddukel; Continual Light class chosen as Wizard |
+| Trident of Commanding Water Creatures | charge cost per use not stated (probably 1) |
+| Trident of the Hunter | perDay 3 assumes three tines |
+| Trident of the Phlogiston | unclear whether air purification is activated or automatic |
+| Tzolo's Guardian | its oval stone (sink 1/week, wall of stone 2/day) works only for the guardian per text |
+| Veil of X-Ray Vision | could be seen as passive while worn; kept due to daily limit |
+| Venom Lance | detect good/cause fear class not stated; Priest reversals assumed |
+| Verthandi's Invincible Hourglass | artifact 'suggested powers', revealed over time; DM may vary |
+| Vestments of Power | lesser vestments have only passive protections; uses are greater only |
+| Violet Dindower's Dust of Disappearance | permanency on dust; unclear if reusable or one-shot |
+| Violet Dindower's Dust of Disappearance | permanency on dust; unclear if reusable or one-shot |
+| Wave | fish commanding/warning only named by base item; warning omitted as mostly passive |
+| Weed of the Witch | burn duration garbled in text (1d6-10 rounds) |
+| Widow's Walk | anti-fog cloud is not a listed spell |
+| Wife of Ilmarinen | powers used by the construct on user's command |
+| Wind's Lance | avatar weapon; 'lightning bolt' not stated to be the spell |
+| Wizard's Tunic | activation and frequency not described |
+| Wo-ha Ui-jung | set of 10 vessels in one entry; only explicit invoked powers listed; one-time/permanent Squatting Toad and unclear Sitting Dog/Dancing Hart left out |
+| Yellow Kohl | text only says the formula turns 1d10 lb of metal to gold; usage unclear |
+| Yo-Yo of Fate | 'during the course of a day' read as once per day |
+| Zadron's Pouch of Wonders | many drawn sub-items have functions (Zadron's wand, glove of push, etc.) but they are random |
