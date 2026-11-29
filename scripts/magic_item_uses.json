@@ -6030,6 +6030,474 @@
    "effect": "1 use; within 1 hour of death; last 1d6 days replayed to next wearer"
   }
  ],
+ "crucible_of_melting": [
+  {
+   "name": "Melt metals",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Up to 1 cu ft; 1 turn to heat; 5% explosion 3d10 in 10 ft"
+  }
+ ],
+ "crutch_of_lightning": [
+  {
+   "name": "Lightning bolt",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "8d6 (2d6 hull); once per round; 20 shots; ship-mounted"
+  }
+ ],
+ "crystal_ball": [
+  {
+   "name": "Scry",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Wizard only; 5%/level success; must know subject"
+  }
+ ],
+ "crystal_ball_avec_clairaudience": [
+  {
+   "name": "Scry with clairaudience",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Wizard only; also hear sounds at the viewed place"
+  }
+ ],
+ "crystal_ball_ii": [
+  {
+   "name": "Scry",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "Wizard only; up to 1 turn per use"
+  },
+  {
+   "name": "Clairaudience (clairaudial ball)",
+   "spell": [
+    "Clairaudience",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Only if ball type is clairaudial (roll 5)"
+  },
+  {
+   "name": "ESP (extra-sensory ball)",
+   "spell": [
+    "ESP",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Only if ball type is extra-sensory (roll 6)"
+  },
+  {
+   "name": "Send object (sending ball)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Roll 7-8 only; up to 1,000 lb to the viewed spot"
+  }
+ ],
+ "crystal_of_awareness": [
+  {
+   "name": "Detect mind",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Dreamer skill"
+  },
+  {
+   "name": "Detect lie",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Dreamer skill"
+  },
+  {
+   "name": "Penetrate disguise",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Dreamer skill"
+  },
+  {
+   "name": "Read alignment",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Dreamer skill"
+  },
+  {
+   "name": "Sleep control",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Dreamer skill"
+  },
+  {
+   "name": "Awareness sleep",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Dreamer skill; once per week"
+  },
+  {
+   "name": "Empathic sleep",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Dreamer skill; once per week"
+  }
+ ],
+ "crystal_of_light": [
+  {
+   "name": "Dispel darkness (120 ft)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Any non-divine, non-artifact darkness"
+  },
+  {
+   "name": "Bless",
+   "spell": [
+    "Bless",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "By touch"
+  },
+  {
+   "name": "Light",
+   "spell": [
+    "Light",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "14 times per week"
+  },
+  {
+   "name": "Hypnotic pattern",
+   "spell": [
+    "Hypnotic Pattern",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "When the crystal is moved"
+  },
+  {
+   "name": "Sunray",
+   "spell": [
+    "Sunray",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "3 times per week"
+  },
+  {
+   "name": "Sunburst",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "As wand of illumination sunburst"
+  }
+ ],
+ "crystal_of_the_ebon_flame": [
+  {
+   "name": "Detect invisible objects",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Each use: 25% chance to lose 1 ability point"
+  },
+  {
+   "name": "Cold ray",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "10 dice; each use: 25% chance to lose 1 ability point"
+  },
+  {
+   "name": "Time stop",
+   "spell": [
+    "Time Stop",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Each use: 25% chance to lose 1 ability point"
+  }
+ ],
+ "crystal_of_the_ebon_flame_ii": [
+  {
+   "name": "Summon shades",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "Gaze into the crystal 1d4 rounds; curse: fire charm on all in 30 ft"
+  }
+ ],
+ "crystal_orb": [
+  {
+   "name": "Group telepathic contact",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Up to 500 attuned beings; 1 round to activate"
+  }
+ ],
+ "crystal_parrot": [
+  {
+   "name": "Activate sentinel",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "30 days; watches 50 ft arc; telepathic intruder reports"
+  }
+ ],
+ "cube_of_abilities": [
+  {
+   "name": "Reroll ability score",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; chosen score becomes 4d6 drop lowest"
+  }
+ ],
+ "cube_of_calling": [
+  {
+   "name": "Sound the cube",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Strike fork; cube repeats sound up to 3 miles away"
+  }
+ ],
+ "cube_of_luck": [
+  {
+   "name": "Choose die result",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Used as a d6; viewers may see through it after 6 rounds"
+  }
+ ],
+ "cube_of_sweetness": [
+  {
+   "name": "Charm animal",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "Animal-intelligence creature that eats it; no save; 2d10 charges"
+  }
+ ],
+ "cubic_foot": [
+  {
+   "name": "Store / retrieve items (1 cu ft)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Command word; no living or undead creatures"
+  },
+  {
+   "name": "Store part of a magical wall",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "Duration suspended while stored"
+  }
+ ],
+ "cubic_yard": [
+  {
+   "name": "Store / retrieve items (27 cu ft)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "As cubic foot; command word"
+  }
+ ],
+ "cue_ball": [
+  {
+   "name": "Ask advice",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "Random opinion if the choice is random"
+  }
+ ],
+ "cup_of_al_akbar": [
+  {
+   "name": "Cure critical wounds",
+   "spell": [
+    "Cure Critical Wounds",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Fill with holy water; shares the daily use"
+  },
+  {
+   "name": "Neutralize poison",
+   "spell": [
+    "Neutralize Poison",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Fill with holy water; shares the daily use"
+  },
+  {
+   "name": "Cure light wounds (3 portions)",
+   "spell": [
+    "Cure Light Wounds",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "3 doses, fade in 12 hours; shares the daily use"
+  }
+ ],
+ "cup_of_wine": [
+  {
+   "name": "Turn water to wine",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  }
+ ],
+ "cursed_pick_of_earth_parting": [
+  {
+   "name": "Part earth",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "10x10x60 ft per round; cursed: tunnel curves in a circle"
+  }
+ ],
+ "cursed_pick_of_earth_parting_magic_pick": [
+  {
+   "name": "Part earth",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "10x10x60 ft per round; cursed: tunnel curves in a circle"
+  }
+ ],
+ "curtain_of_scenery": [
+  {
+   "name": "Display scene",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Scene from user's memory; can change once per hour"
+  }
+ ],
+ "cyclocone": [
+  {
+   "name": "Whirlwind",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; wizard only; 4d4, kills under 2+1 HD; MV 18 for 1 round"
+  }
+ ],
+ "cymbal_of_crashing": [
+  {
+   "name": "Negate flight magic",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Cone 50 yd; one flying item or spell negated for 1 turn"
+  }
+ ],
+ "cymboli_s_pipes_of_sounding": [
+  {
+   "name": "Magical creature call",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Once per week; e.g. harpy charm; piper immune"
+  }
+ ],
+ "cymboli_s_pipes_of_sounding_1993_card_set": [
+  {
+   "name": "Magical creature call",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Once per week; e.g. harpy charm; piper immune"
+  }
+ ],
+ "cyria_s_winged_boots": [
+  {
+   "name": "Fly",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "MV 24 (A); 1 hour per 4 hours rest; 5% whisked to griffon lair"
+  }
+ ],
+ "cyria_s_winged_boots_1993_card_set": [
+  {
+   "name": "Fly",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "MV 24 (A); 1 hour per 4 hours non-use; 5% whisked to griffon lair"
+  }
+ ],
+ "daern_s_instant_fortress": [
+  {
+   "name": "Raise fortress",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "20x20x30 ft adamantite tower; 200 hp; 10d10 to those caught"
+  }
+ ],
+ "daghdha_s_club": [
+  {
+   "name": "Raise dead",
+   "spell": [
+    "Raise Dead",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Touch a dead being with the reversed club"
+  }
+ ],
+ "dalamar_s_bracelet": [
+  {
+   "name": "Magic resistance (3rd–5th level spells)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "10% MR; speak as foe casts; 9 uses shift alignment one step"
+  },
+  {
+   "name": "Magic resistance (6th–7th level spells)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "20% MR; speak as foe casts; 9 uses shift alignment one step"
+  },
+  {
+   "name": "Magic resistance (8th–9th level spells)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "30% MR; speak as foe casts; 9 uses shift alignment one step"
+  }
+ ],
  "dalamar_s_ring_of_healing": [
   {
    "name": "Last-defense healing",
@@ -6051,6 +6519,69 @@
    "effect": "15th level; spellcasters only; 5% chance Lord Soth notices"
   }
  ],
+ "damh_s_flute": [
+  {
+   "name": "Summon korreds or satyrs",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "2d4 if within a mile; 1 round of playing"
+  },
+  {
+   "name": "Forcecage",
+   "spell": [
+    "Forcecage",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "1 round of playing"
+  }
+ ],
+ "damh_s_harp": [
+  {
+   "name": "Irresistible dance",
+   "spell": [
+    "Otto's Irresistible Dance",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "Up to 1d4 creatures; 1 round of playing"
+  }
+ ],
+ "damh_s_pipes": [
+  {
+   "name": "Charm person or mammal",
+   "spell": [
+    "Charm Person or Mammal",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "At will; 60-ft radius; 1 round of playing"
+  },
+  {
+   "name": "Fear",
+   "spell": [
+    "Fear",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "At will; 60-ft radius; 1 round of playing"
+  },
+  {
+   "name": "Sleep",
+   "spell": [
+    "Sleep",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "At will; 60-ft radius; 1 round of playing"
+  }
+ ],
  "damh_s_staff": [
   {
    "name": "Grant invulnerability",
@@ -6058,6 +6589,149 @@
    "chargeCost": null,
    "perDay": 1,
    "effect": "Touch; 2d4 korreds/satyrs/atomies, as potion of invulnerability"
+  }
+ ],
+ "dane_s_version": [
+  {
+   "name": "Permanent illusion",
+   "spell": [
+    "Permanent Illusion",
+    "Wizard"
+   ],
+   "chargeCost": 1,
+   "perDay": 1,
+   "effect": "16th level; disbelief at -2; shares 1/day with programmed"
+  },
+  {
+   "name": "Programmed illusion",
+   "spell": [
+    "Programmed Illusion",
+    "Wizard"
+   ],
+   "chargeCost": 1,
+   "perDay": 1,
+   "effect": "16th level; disbelief at -2; shares 1/day with permanent"
+  },
+  {
+   "name": "Veil",
+   "spell": [
+    "Veil",
+    "Wizard"
+   ],
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "Once per week; 16th level; disbelief at -2"
+  }
+ ],
+ "daoud_s_wondrous_lanthorn": [
+  {
+   "name": "Hold person (ruby lens)",
+   "spell": [
+    "Hold Person",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 target; 19th level; burns 5 years of fuel"
+  },
+  {
+   "name": "Hold monster (ruby lens)",
+   "spell": [
+    "Hold Monster",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 target; 19th level; burns 5 years of fuel"
+  },
+  {
+   "name": "Haste (emerald lens)",
+   "spell": [
+    "Haste",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 target; 19th level; burns 5 years of fuel"
+  },
+  {
+   "name": "Color spray (diamond lens)",
+   "spell": [
+    "Color Spray",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 target; 19th level; burns 5 years of fuel"
+  },
+  {
+   "name": "Fear (sapphire lens)",
+   "spell": [
+    "Fear",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 target; 19th level; burns 5 years of fuel"
+  },
+  {
+   "name": "Emotion: rage (amethyst lens)",
+   "spell": [
+    "Emotion",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 target; 19th level; burns 5 years of fuel"
+  },
+  {
+   "name": "Flame strike (jacinth lens)",
+   "spell": [
+    "Flame Strike",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 target; 19th level; fuel cost not given"
+  },
+  {
+   "name": "Confusion (four lenses, spun)",
+   "spell": [
+    "Confusion",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "All in 30 ft but owner; burns 10 years of fuel"
+  },
+  {
+   "name": "Prismatic spray (all seven lenses)",
+   "spell": [
+    "Prismatic Spray",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 turn; burns 50 years of fuel; 10% shatter 1d4 lenses"
+  },
+  {
+   "name": "Prismatic sphere (all seven lenses)",
+   "spell": [
+    "Prismatic Sphere",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 turn; burns 50 years of fuel"
+  }
+ ],
+ "dark_crown": [
+  {
+   "name": "Disrupt undead",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Touch attack, 1 undead, as mace of disruption; once per 9 turns"
   }
  ],
  "dark_wand_of_the_sulhaut_mountains": [
@@ -6076,6 +6750,48 @@
    "effect": "Image of nearest drow/drider, 1 turn; 10 miles per charge"
   }
  ],
+ "darkness_candle": [
+  {
+   "name": "Darkness, 15' radius",
+   "spell": [
+    "Darkness, 15' Radius",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 candle"
+  }
+ ],
+ "dart_of_climbing": [
+  {
+   "name": "Create rope (50 ft)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; fire at an object; rope lasts 1 turn or until dismissed"
+  }
+ ],
+ "dart_of_lighting": [
+  {
+   "name": "Light",
+   "spell": [
+    "Light",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; on command or on hit; dart disintegrates"
+  }
+ ],
+ "dart_of_speaking": [
+  {
+   "name": "Deliver spoken message",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Up to 20 words, place within 10 miles; repeats it twice"
+  }
+ ],
  "dart_ring": [
   {
    "name": "Fire poison dart",
@@ -6083,6 +6799,266 @@
    "chargeCost": null,
    "perDay": null,
    "effect": "1 dmg + poison (death in 2 days, save -4); 30 ft, THAC0 10, 1/turn"
+  }
+ ],
+ "death_dart": [
+  {
+   "name": "Activate death dart",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Whispered command; flies and attacks movers within 60 ft"
+  }
+ ],
+ "death_dart_ii": [
+  {
+   "name": "Loose dart",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Straight line up to 120 ft in pointer direction; 1d4, no save"
+  }
+ ],
+ "death_rock_of_the_darad_s_tin": [
+  {
+   "name": "Shadow door",
+   "spell": [
+    "Shadow Door",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": null
+  },
+  {
+   "name": "Passwall",
+   "spell": [
+    "Passwall",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": null
+  },
+  {
+   "name": "Creeping darkness",
+   "spell": [
+    "Creeping Darkness",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": null
+  },
+  {
+   "name": "Pain",
+   "spell": [
+    "Pain",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": null
+  },
+  {
+   "name": "Mass suggestion",
+   "spell": [
+    "Mass Suggestion",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": null
+  },
+  {
+   "name": "Withering palm",
+   "spell": [
+    "Withering Palm",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": null
+  },
+  {
+   "name": "Power word, kill",
+   "spell": [
+    "Power Word, Kill",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": null
+  },
+  {
+   "name": "Ancient curse",
+   "spell": [
+    "Ancient Curse",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "As the shukenja spell"
+  },
+  {
+   "name": "Cause critical wounds",
+   "spell": [
+    "Cure Critical Wounds",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "As cause critical wounds (reverse)"
+  }
+ ],
+ "death_s_head_horn": [
+  {
+   "name": "Symbol of hopelessness",
+   "spell": [
+    "Symbol",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Hopelessness; only vs goblinkind in battle"
+  }
+ ],
+ "decanter_of_endless_water": [
+  {
+   "name": "Pour water",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Fresh water; flows until stopped by command word"
+  }
+ ],
+ "decanter_of_endless_water_1991_card_set": [
+  {
+   "name": "Pour water: stream",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 gal/round; fresh or salt"
+  },
+  {
+   "name": "Pour water: fountain",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "5-ft stream, 5 gal/round; fresh or salt"
+  },
+  {
+   "name": "Pour water: geyser",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "20-ft stream, 30 gal/round; holder must brace"
+  }
+ ],
+ "decanter_of_endless_water_ii": [
+  {
+   "name": "Pour water: stream",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 gal/round; fresh or salt"
+  },
+  {
+   "name": "Pour water: fountain",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "5-ft stream, 5 gal/round; fresh or salt"
+  },
+  {
+   "name": "Pour water: geyser",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "20-ft stream, 30 gal/round; holder must brace"
+  }
+ ],
+ "deceptor_s_boots": [
+  {
+   "name": "Become ethereal",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "As potion of etherealness"
+  },
+  {
+   "name": "Invisibility",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "As ring of invisibility"
+  },
+  {
+   "name": "Climbing",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "As potion of climbing"
+  }
+ ],
+ "deck_of_illusions": [
+  {
+   "name": "Throw illusion card",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Random creature illusion within 30 ft; card blanks when dispelled"
+  }
+ ],
+ "deck_of_illusions_magic_card_deck": [
+  {
+   "name": "Throw illusion card",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Random creature illusion within 30 ft; card blanks when dispelled"
+  }
+ ],
+ "deck_of_studying": [
+  {
+   "name": "Lock drawers",
+   "spell": [
+    "Wizard Lock",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "On command; as cast by 25th-level caster"
+  }
+ ],
+ "decoy_dust": [
+  {
+   "name": "Decoy snake",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; harmless snake decoy for 1 turn; biters save or die"
+  }
+ ],
+ "defender_s_harp": [
+  {
+   "name": "Shattering chord",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Once per hour; nonmagic weapons/shields/glass in 100 ft save or shatter"
+  }
+ ],
+ "defense_candle": [
+  {
+   "name": "Wall of fire",
+   "spell": [
+    "Wall of Fire",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Needs 2 candles; 60-ft curtain or 20-ft ring; 4d6 to pass"
   }
  ],
  "depetrification_ring": [
@@ -6097,6 +7073,203 @@
    "effect": "Touch; only magically petrified creatures"
   }
  ],
+ "desalination_tablet": [
+  {
+   "name": "Desalinate water",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 pill per gallon of seawater; 1d4 to water weirds/elementals"
+  }
+ ],
+ "desh": [
+  {
+   "name": "Light (30 ft)",
+   "spell": [
+    "Light",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "30-ft radius, 2 hours; blinds illithids in the light"
+  }
+ ],
+ "device_of_time_journeying": [
+  {
+   "name": "Journey through time",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Spoken verses; 10-ft radius (see Dragonlance Adventures)"
+  }
+ ],
+ "diadem_of_doom": [
+  {
+   "name": "Change shape",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 7,
+   "effect": "Any headwear form"
+  },
+  {
+   "name": "Animate dead",
+   "spell": [
+    "Animate Dead",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "16th-level caster"
+  },
+  {
+   "name": "Bestow curse",
+   "spell": [
+    "Remove Curse",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "As bestow curse (reverse); 16th-level caster"
+  },
+  {
+   "name": "Dispel magic",
+   "spell": [
+    "Dispel Magic",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "16th-level caster"
+  },
+  {
+   "name": "Fear",
+   "spell": [
+    "Fear",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "16th-level caster"
+  },
+  {
+   "name": "Flame strike",
+   "spell": [
+    "Flame Strike",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "16th-level caster"
+  },
+  {
+   "name": "Know alignment",
+   "spell": [
+    "Know Alignment",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "16th-level caster"
+  },
+  {
+   "name": "Meld into stone",
+   "spell": [
+    "Meld Into Stone",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "16th-level caster"
+  },
+  {
+   "name": "Speak with dead",
+   "spell": [
+    "Speak With Dead",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "16th-level caster"
+  }
+ ],
+ "dicerion_of_light_and_darkness": [
+  {
+   "name": "True sight in dark and glare",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Both candles lit; see as in daylight; candle lasts 1d4+4 turns"
+  },
+  {
+   "name": "Dispel shadows (30 ft)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Both candles lit, on command; special vision lost meanwhile"
+  },
+  {
+   "name": "Darkness sphere (15 ft)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Black candle only; wizard sees normally inside"
+  },
+  {
+   "name": "Light sphere",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Silver candle only; blinds evil creatures 2d4 rounds"
+  }
+ ],
+ "diirinka_s_robe": [
+  {
+   "name": "Slay living strand",
+   "spell": [
+    "Raise Dead",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "As slay living (reverse); touch; 5 strands/day total; save -4"
+  },
+  {
+   "name": "Disintegrate strand",
+   "spell": [
+    "Disintegrate",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Touch; 5 strands/day total; save -4"
+  },
+  {
+   "name": "Destruction strand",
+   "spell": [
+    "Resurrection",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "As destruction (reverse); touch; 5 strands/day total; save -4"
+  }
+ ],
+ "dimensional_pool": [
+  {
+   "name": "Set pool destination",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Talisman bearer concentrates on the water"
+  },
+  {
+   "name": "Return to pool",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Talisman bearer + up to 6, immersed in any normal water"
+  }
+ ],
  "diplomacy_rod_of_furyondy": [
   {
    "name": "Suggestion",
@@ -6107,6 +7280,84 @@
    "chargeCost": 1,
    "perDay": 1,
    "effect": "Must involve peace/cooperation or targets get +1 save"
+  }
+ ],
+ "discus": [
+  {
+   "name": "Enlarge discus",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "10 per card, 1 use each; thrown 200 ft, +2 to hit, 2d6"
+  }
+ ],
+ "disintegration_chamber": [
+  {
+   "name": "Disintegrate contents",
+   "spell": [
+    "Disintegrate",
+    "Wizard"
+   ],
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "Only what fits in the chamber; 1d20+80 charges"
+  }
+ ],
+ "disintegration_egg": [
+  {
+   "name": "Disintegrate",
+   "spell": [
+    "Disintegrate",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use (shatter); 12th-level caster"
+  }
+ ],
+ "disk_of_history": [
+  {
+   "name": "View past event",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Up to 500 years back; base 10% success (dragons 20%)"
+  }
+ ],
+ "disk_of_the_azure_sea": [
+  {
+   "name": "Ward ship",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "24 hours; 76% chance fog lets ship escape raiders"
+  }
+ ],
+ "displacer_disk": [
+  {
+   "name": "Teleport between disks",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Code word; master disk to/from a lesser disk only"
+  }
+ ],
+ "disruption_candle": [
+  {
+   "name": "Disrupt undead",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "While lit: 3d4/2d4/1d4 per round by undead type; turning +2 levels"
+  }
+ ],
+ "divination_candle": [
+  {
+   "name": "Cast divination",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "One unprayed detection/divination spell of caster's level; priest only"
   }
  ],
  "diviner_of_life": [
@@ -6125,6 +7376,356 @@
    "chargeCost": null,
    "perDay": null,
    "effect": "Touch shows hit points: 1 inch of green line per 10 hp"
+  }
+ ],
+ "djinn_nay": [
+  {
+   "name": "Enthrall",
+   "spell": [
+    "Enthrall",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Lasts while played; 2/day for bards"
+  },
+  {
+   "name": "Summon air elemental",
+   "spell": [
+    "Conjure Elemental",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Bard only; once per week; 8 HD, controlled while played"
+  }
+ ],
+ "doom_trumpet": [
+  {
+   "name": "Animate dead",
+   "spell": [
+    "Animate Dead",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Once per month; all corpses in 60 ft; duration 60 h / number"
+  }
+ ],
+ "door_of_displacement": [
+  {
+   "name": "Open extradimensional door",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Party hides adjacent space up to 1 turn; +1 surprise on return"
+  }
+ ],
+ "dori_s_obsidian_steed_of_wondrous_power": [
+  {
+   "name": "Summon steed",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Heavy war horse, 50 hp, fly 12; ethereal/astral; 48 h/week; neutral only"
+  }
+ ],
+ "dori_s_obsidian_steed_of_wondrous_power_magic_figurine": [
+  {
+   "name": "Summon steed",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Heavy war horse, 50 hp, fly 12; ethereal/astral; 48 h/week; neutral only"
+  }
+ ],
+ "dorus_s_lyre": [
+  {
+   "name": "Speak with animals",
+   "spell": [
+    "Speak with Animals",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "Bard only"
+  },
+  {
+   "name": "Animal friendship",
+   "spell": [
+    "Animal Friendship",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "Bard only"
+  }
+ ],
+ "doss": [
+  {
+   "name": "Hold animal",
+   "spell": [
+    "Hold Animal",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Bard 8th level+ only"
+  },
+  {
+   "name": "Neutralize poison",
+   "spell": [
+    "Neutralize Poison",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Bard 8th level+ only"
+  },
+  {
+   "name": "Protection from fire (10 ft radius)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "As protection from fire, 10-ft radius; bard 8th level+ only"
+  },
+  {
+   "name": "Protection from evil (10 ft radius)",
+   "spell": [
+    "Protection From Evil, 10' Radius",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Lasts level/2 turns"
+  },
+  {
+   "name": "Invisibility",
+   "spell": [
+    "Invisibility",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Lasts level/2 turns; music still faintly heard"
+  },
+  {
+   "name": "Levitation",
+   "spell": [
+    "Levitate",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Lasts level/2 turns"
+  },
+  {
+   "name": "Fly",
+   "spell": [
+    "Fly",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Lasts level/2 turns"
+  }
+ ],
+ "doss_magic_instrument": [
+  {
+   "name": "Fly",
+   "spell": [
+    "Fly",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Lasts as long as the bard plays; fatigue risk"
+  },
+  {
+   "name": "Dispel magic",
+   "spell": [
+    "Dispel Magic",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "At the bard's level"
+  }
+ ],
+ "dove_s_harp": [
+  {
+   "name": "Soothing music (20 ft)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Calms listeners; dispels fear, despair, rage; quells insanity while played"
+  },
+  {
+   "name": "Cure light wounds",
+   "spell": [
+    "Cure Light Wounds",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Listeners within 20 ft after 2 rounds; once per 9 days each"
+  }
+ ],
+ "dowsing_key": [
+  {
+   "name": "Unlock underground water",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "1 pint (desert) to 4 gallons"
+  }
+ ],
+ "drag_net": [
+  {
+   "name": "Search for named object",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "Up to 1,000 sq ft per use, 100 sq ft/turn; within 60 ft; no creatures"
+  }
+ ],
+ "dragon_flag": [
+  {
+   "name": "Dragon illusion (ship)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Ship appears as huge three-headed dragon; visual only; 1 hour/day"
+  }
+ ],
+ "dragon_lantern": [
+  {
+   "name": "Daylight beacon",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Lantern area as daylight; up to 20 turns/day; gazers blinded 10 turns"
+  }
+ ],
+ "dragon_orb": [
+  {
+   "name": "Summon evil dragons",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Save vs. spell or charmed (mindspin); dragons within 1d4x10 miles"
+  },
+  {
+   "name": "Cure serious wounds",
+   "spell": [
+    "Cure Serious Wounds",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "User saves vs. orb's charm on each use"
+  },
+  {
+   "name": "Continual light",
+   "spell": [
+    "Continual Light",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "At will; user saves vs. orb's charm on each use"
+  },
+  {
+   "name": "Detect magic",
+   "spell": [
+    "Detect Magic",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "At will; user saves vs. orb's charm on each use"
+  }
+ ],
+ "dragon_s_eye": [
+  {
+   "name": "Summon young adult dragon",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; random color; 6 turns minus 1 per alignment step"
+  }
+ ],
+ "dragon_s_tooth": [
+  {
+   "name": "Grow dragonman",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use per tooth; plant and command; warrior type by dragon color"
+  }
+ ],
+ "dragon_slippers": [
+  {
+   "name": "Dragon illusion",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Appear as 20-ft yellow dragon; no dragon powers; 1 hour"
+  }
+ ],
+ "dragon_wings": [
+  {
+   "name": "Grow dragon wings",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; needs silver dragon; fly as silver dragon for 24 h"
+  }
+ ],
+ "dragonnel_by_the_cliff": [
+  {
+   "name": "Summon dragonnel",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Obedient mount/fighter until next sunset or sunrise"
+  },
+  {
+   "name": "Shape change into dragonnel",
+   "spell": [
+    "Shape Change",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "Dragonnel form only; 20 turns"
+  }
+ ],
+ "drawer_of_easy_retrieval": [
+  {
+   "name": "Retrieve named object",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": null
+  }
+ ],
+ "dream_stone": [
+  {
+   "name": "Prophetic dream",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; sleep 6 h on it; moon symbols must match the sky"
+  }
+ ],
+ "dreamhold": [
+  {
+   "name": "Project images (30 ft)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Moving vignettes of dragon history"
   }
  ],
  "druid_staff": [
@@ -6270,6 +7871,1086 @@
    "effect": "Greater power: once a month (shared); recharge in a Moonwell"
   }
  ],
+ "drum_of_menace": [
+  {
+   "name": "Drums of menace (1,000 ft)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Listeners paranoid while played; morale -6; then 24 h rest"
+  }
+ ],
+ "drum_of_silence": [
+  {
+   "name": "Silence (15 ft radius)",
+   "spell": [
+    "Silence, 15' Radius",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "Range 180 ft, 12 turns"
+  }
+ ],
+ "drum_of_thunder": [
+  {
+   "name": "Fly",
+   "spell": [
+    "Fly",
+    "Wizard"
+   ],
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "1 turn"
+  },
+  {
+   "name": "Control weather",
+   "spell": [
+    "Control Weather",
+    "Wizard"
+   ],
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": null
+  },
+  {
+   "name": "Panic (as drums of panic)",
+   "spell": null,
+   "chargeCost": 2,
+   "perDay": null,
+   "effect": null
+  },
+  {
+   "name": "Cloud trapeze",
+   "spell": [
+    "Cloud Trapeze",
+    "Wizard"
+   ],
+   "chargeCost": 3,
+   "perDay": null,
+   "effect": "1 turn"
+  },
+  {
+   "name": "Lightning bolt",
+   "spell": [
+    "Lightning Bolt",
+    "Wizard"
+   ],
+   "chargeCost": 5,
+   "perDay": null,
+   "effect": "20d6"
+  }
+ ],
+ "drums_of_deafening_1991_card_set": [
+  {
+   "name": "Deafen (70 ft)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Permanent deafness within 70 ft; stun 2d4 rounds within 10 ft"
+  }
+ ],
+ "drums_of_panic": [
+  {
+   "name": "Panic (120 ft)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Save vs. spell or flee 1 turn; 20-ft safe zone around drums"
+  }
+ ],
+ "dryad_cordial": [
+  {
+   "name": "Drink cordial",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; dryad: 24 h away from tree; others: sex-based change"
+  }
+ ],
+ "dugal_s_bagpipes_of_fear": [
+  {
+   "name": "Confusion",
+   "spell": [
+    "Confusion",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Creatures smaller than L size; piper can't be attacked"
+  },
+  {
+   "name": "Fear",
+   "spell": [
+    "Fear",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Creatures smaller than L size; piper can't be attacked"
+  },
+  {
+   "name": "Dispel magic",
+   "spell": [
+    "Dispel Magic",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Creatures smaller than L size; piper can't be attacked"
+  }
+ ],
+ "dugal_s_percussion_instruments": [
+  {
+   "name": "Cast instrument's spell",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "One spell per instrument (1d12 table), 12th level; 1 turn to play"
+  }
+ ],
+ "dugal_s_stringed_instruments": [
+  {
+   "name": "Cast instrument's spell",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "One benign 1st–3rd level spell, 5th level; 1 turn to play"
+  }
+ ],
+ "dust_of_absorption": [
+  {
+   "name": "Absorb water or acid",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; up to 100 cu ft turned to mud"
+  }
+ ],
+ "dust_of_adhering": [
+  {
+   "name": "Reveal poison traps",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; auto find traps, +30% remove traps, +4 save vs. poison"
+  }
+ ],
+ "dust_of_appearance": [
+  {
+   "name": "Reveal invisible",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use per container; 10-ft radius or 20-ft cone; 2d10 turns"
+  }
+ ],
+ "dust_of_blandness": [
+  {
+   "name": "Make food or poison bland",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Vial covers 6 plates of food"
+  }
+ ],
+ "dust_of_blending": [
+  {
+   "name": "Blend into surroundings",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "2d6 cakes; each 50 cu ft, 90% invisible, 1d6+6 turns"
+  }
+ ],
+ "dust_of_disappearance": [
+  {
+   "name": "Become invisible",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; 2d10 turns; undetectable, lasts through attacks"
+  }
+ ],
+ "dust_of_dryness": [
+  {
+   "name": "Dry up water",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1d6+4 pinches; 1 cu yd per pinch into a pellet"
+  },
+  {
+   "name": "Destroy water elemental",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 pinch; save vs. spell or destroyed, else 5d6"
+  }
+ ],
+ "dust_of_dullness": [
+  {
+   "name": "Dull senses",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Pinch: 1 creature, handful: 1d4+1; thrown 10 ft; roll 1d6"
+  }
+ ],
+ "dust_of_forgetfulness": [
+  {
+   "name": "Forget last hour",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; no save; memories return after 1 week"
+  }
+ ],
+ "dust_of_illusion": [
+  {
+   "name": "Disguise creature",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1d10+10 pinches; similar shape, size ±50%; 1d6+6 hours"
+  }
+ ],
+ "dust_of_mind_dulling": [
+  {
+   "name": "Dull spellcasters",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 pinch; 5-ft radius at 30 ft; slower casting 1d4+1 turns"
+  }
+ ],
+ "dust_of_revealing": [
+  {
+   "name": "Reveal disguises (30 ft)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 grenade; shapechangers forced to true form"
+  }
+ ],
+ "dust_of_sleeping": [
+  {
+   "name": "Sleep",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; up to 9 HD, save vs. spell; up to 24 hours"
+  }
+ ],
+ "dust_of_small_bird_repulsion": [
+  {
+   "name": "Repel small birds",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; 20-ft square; 1 year"
+  }
+ ],
+ "dust_of_sneezing": [
+  {
+   "name": "Sneezing",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; save at -2; coughing 2d4 rounds"
+  }
+ ],
+ "dust_of_sneezing_ii": [
+  {
+   "name": "Sneezing",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; save vs. spell or no attacks/spells for 1 turn"
+  }
+ ],
+ "dust_of_tracelessness": [
+  {
+   "name": "Conceal passage",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1d12+12 pinches; room up to 1,000 sq ft or 1 mile of trail"
+  }
+ ],
+ "dust_of_trail_dispersion": [
+  {
+   "name": "Hide trail",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1d4+4 uses per container"
+  }
+ ],
+ "dynamo_of_flying": [
+  {
+   "name": "Fly ship",
+   "spell": [
+    "Fly",
+    "Wizard"
+   ],
+   "chargeCost": 3,
+   "perDay": null,
+   "effect": "Vessel-wide; 1 charge per spell level; recharged by casting spells"
+  }
+ ],
+ "dypshez_s_powder_of_the_black_veil": [
+  {
+   "name": "Blinding powder",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; save vs. spell or blind (-4 attack/AC, -2 init)"
+  }
+ ],
+ "dypshez_s_powder_of_the_black_veil_magic_powder": [
+  {
+   "name": "Blinding powder",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; save vs. spell or blind (-4 attack/AC, -2 init)"
+  }
+ ],
+ "earring_of_alignment_detection": [
+  {
+   "name": "Detect alignment (touch)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Stone changes color by alignment of creature touched"
+  }
+ ],
+ "earring_of_defense": [
+  {
+   "name": "Release sword and dagger",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Command returns a sword +1 and dagger +1 to the design"
+  }
+ ],
+ "earring_of_paralysis": [
+  {
+   "name": "Hold person",
+   "spell": [
+    "Hold Person",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "at 16th level"
+  }
+ ],
+ "earring_of_the_sea": [
+  {
+   "name": "Speak with sea creatures",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "speak/understand all sea creatures, 10 minutes"
+  }
+ ],
+ "earth_and_sea": [
+  {
+   "name": "Pass through earth",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "up to 500 yds of earth/stone, once/week; ship inactive 1 hour after"
+  },
+  {
+   "name": "Emergency speed",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "for 1 hour: water 14, land 6, underwater 7 /hour"
+  }
+ ],
+ "ebomara_s_slippers_of_spider_climbing": [
+  {
+   "name": "Web",
+   "spell": [
+    "Web",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "command word; one per slipper"
+  }
+ ],
+ "ebomara_s_slippers_of_spider_climbing_magic_slippers": [
+  {
+   "name": "Web",
+   "spell": [
+    "Web",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "command word; one per slipper"
+  }
+ ],
+ "ebon_skull": [
+  {
+   "name": "Animate dead",
+   "spell": [
+    "Animate Dead",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": null
+  },
+  {
+   "name": "Create bone chain",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "up to 16 skeletons, no bones needed"
+  },
+  {
+   "name": "Chilling black mist",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "as cloudkill area/move; 4d6 dmg; after 2 rds save or held 1d10 rds"
+  },
+  {
+   "name": "Turn good priests",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "priest owner only; as a paladin of same level"
+  }
+ ],
+ "efreeti_bottle": [
+  {
+   "name": "Release efreeti",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "serves owner; 10% insane and attacks, 10% grants 3 wishes"
+  }
+ ],
+ "efreeti_bottle_1991_card_set": [
+  {
+   "name": "Release efreeti",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "serves owner; 10% insane and attacks, 10% grants 3 wishes"
+  }
+ ],
+ "egg_of_desire": [
+  {
+   "name": "Rock egg (enspell viewers)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "20 ft, save vs magic; effect by egg color (hold, give treasure, rage)"
+  }
+ ],
+ "egg_of_distraction": [
+  {
+   "name": "Spin egg (distract)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "20 ft, save vs spell or -1 attack/AC, lose action; spinner AC -2"
+  }
+ ],
+ "egg_of_dragon_breath": [
+  {
+   "name": "Hurl egg (dragon breath)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; breath weapon of the dragon type, 20-ft radius"
+  }
+ ],
+ "egg_of_fascination": [
+  {
+   "name": "Spin egg (fascinate)",
+   "spell": [
+    "Hypnotic Pattern",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "30 ft; lasts 2 rds after spinning stops; save -2 in darkness"
+  }
+ ],
+ "egg_of_imprisonment": [
+  {
+   "name": "Imprison target",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "thrown vs AC 10; save vs paralyzation; up to 24 hours; reusable"
+  }
+ ],
+ "egg_of_reason": [
+  {
+   "name": "Eat egg",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; save vs poison or die; chance of +1 Int or Wis"
+  }
+ ],
+ "egg_of_the_phoenix": [
+  {
+   "name": "Summon phoenix",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "break egg; serves 3 days, then immolates all within 1,000 ft"
+  },
+  {
+   "name": "Fireball (6d6)",
+   "spell": [
+    "Fireball",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "6d6"
+  },
+  {
+   "name": "Fireball (8d6)",
+   "spell": [
+    "Fireball",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "8d6"
+  },
+  {
+   "name": "Fireball (10d6)",
+   "spell": [
+    "Fireball",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "10d6"
+  }
+ ],
+ "egg_of_the_phoenix_ii": [
+  {
+   "name": "Cast spell from spellbook",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "wizard only; spell levels by stage; costs 1/2/4+ hp per spell"
+  }
+ ],
+ "egg_of_wonder": [
+  {
+   "name": "Summon creature",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; thrown 60 ft; random animal (1d12) obeys for 1 hour"
+  }
+ ],
+ "eidolon_of_khalk_ru": [
+  {
+   "name": "Summon and charm sea monster",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "random sea monster, as 20th-lvl; range level x5 mi; 2d4 uses"
+  }
+ ],
+ "eight_diagram_coin": [
+  {
+   "name": "Fate",
+   "spell": [
+    "Fate",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": null
+  }
+ ],
+ "electrum_coin": [
+  {
+   "name": "Mental illusion",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "no larger than user; once/day per individual deceived"
+  }
+ ],
+ "elemental_ball": [
+  {
+   "name": "Elemental form",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "air: 3 h of air; earth: +1 boulder; fire: burns; water: 7 days"
+  }
+ ],
+ "elemental_compass": [
+  {
+   "name": "Find elemental plane",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "needs sample of the element; 300 mi range on Prime"
+  }
+ ],
+ "elvenstar": [
+  {
+   "name": "Full heal (2 characters)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "once/month; lawful good user; targets in mortal danger"
+  }
+ ],
+ "elyas": [
+  {
+   "name": "Apply perfume",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; female Cha 18 for 1d6 turns"
+  }
+ ],
+ "ema_of_wishes": [
+  {
+   "name": "Wish",
+   "spell": [
+    "Wish",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 per plaque; inscribe and hang at the spirit's shrine"
+  }
+ ],
+ "emerald_frog": [
+  {
+   "name": "Animate frog",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "see through its eyes within 100 yds; eats insects/arachnids"
+  }
+ ],
+ "emperor_s_crown": [
+  {
+   "name": "Telepathy",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "as helm of telepathy"
+  },
+  {
+   "name": "Teleport",
+   "spell": [
+    "Teleport",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "as helm of teleportation"
+  },
+  {
+   "name": "Comprehend languages",
+   "spell": [
+    "Comprehend Languages",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "as helm of comprehending languages"
+  },
+  {
+   "name": "Ask Amaterasu",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 question per week"
+  }
+ ],
+ "emperor_s_mirror": [
+  {
+   "name": "View known room",
+   "spell": null,
+   "chargeCost": 0,
+   "perDay": null,
+   "effect": "at will; see/hear any room ever visited, may speak"
+  },
+  {
+   "name": "Teleport being to self",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "once/week; living being seen in mirror; save negates"
+  }
+ ],
+ "enchanted_cherry_pits": [
+  {
+   "name": "Summon samurai (brown)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "per blossom (2d4); 3rd-lvl samurai serves 1 turn"
+  },
+  {
+   "name": "Exploding cherry (red)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "per blossom (2d4); thrown, 2d8 fire, 10-ft radius"
+  },
+  {
+   "name": "Moonlight blossom (gold)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "per blossom (2d4); 10 ft, 1 turn; +2 vs evil spirits"
+  }
+ ],
+ "enchanted_leaf": [
+  {
+   "name": "Reveal object history (his tree)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "wizards/priests; reveals command words"
+  },
+  {
+   "name": "Become clothing (pajon)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; permanent"
+  },
+  {
+   "name": "Create cage (convik)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "priests/thieves; 10-ft cage, 1 hour"
+  },
+  {
+   "name": "Become potion (kemis)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; wizards only; any potion named"
+  },
+  {
+   "name": "Random draught (mis)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; random effect (1d8 table)"
+  }
+ ],
+ "endless_stairs": [
+  {
+   "name": "Deploy stairs",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "ascend only, no altitude limit"
+  }
+ ],
+ "epox_s_iron_rations": [
+  {
+   "name": "Produce meal",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "6 days, recharges day 7; 1 hp healed per 2 meals"
+  }
+ ],
+ "equus": [
+  {
+   "name": "Transform into mount",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "command word; becomes its creature form"
+  }
+ ],
+ "equus_alt": [
+  {
+   "name": "Transform into mount",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "command word; 1 round to change either way; unlimited"
+  }
+ ],
+ "equus_anklet": [
+  {
+   "name": "Transform into mount",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "command word; becomes its creature form"
+  }
+ ],
+ "equus_coin": [
+  {
+   "name": "Transform into mount",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "command word; becomes its creature form"
+  }
+ ],
+ "equus_earring": [
+  {
+   "name": "Transform into mount",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "command word; becomes its creature form"
+  }
+ ],
+ "equus_magic_brooch": [
+  {
+   "name": "Transform into mount",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "command word; becomes its creature form"
+  }
+ ],
+ "equus_magic_cameo": [
+  {
+   "name": "Transform into mount",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "command word; becomes its creature form"
+  }
+ ],
+ "equus_medallion": [
+  {
+   "name": "Transform into mount",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "command word; becomes its creature form"
+  }
+ ],
+ "equus_pendant": [
+  {
+   "name": "Transform into mount",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "command word; becomes its creature form"
+  }
+ ],
+ "equus_scarab": [
+  {
+   "name": "Transform into mount",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "command word; becomes its creature form"
+  }
+ ],
+ "erdlu_canteen": [
+  {
+   "name": "Fill with erdlu yolks",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "meant 1/day; max 7/week, 8th explodes (1d4, 5 ft)"
+  }
+ ],
+ "esheen_s_harp": [
+  {
+   "name": "Shattering note",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "once/round; glass within 30 ft + 1 metal item save vs crushing blow"
+  }
+ ],
+ "eternal_peanut": [
+  {
+   "name": "Produce peanuts",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1/4 lb per hour, rations for 2"
+  }
+ ],
+ "eternal_salt_shaker": [
+  {
+   "name": "Shake salt",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1/4 gram per shake"
+  }
+ ],
+ "ether_oar": [
+  {
+   "name": "Open ethereal gate",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "vessel fully propelled by these oars; open 6 rds; also gate back"
+  }
+ ],
+ "eucharistic_chalice": [
+  {
+   "name": "Purified drink",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "purifies liquid; cures insanity; peace/communion for 1 week"
+  }
+ ],
+ "evelyn_s_lens_of_speedreading": [
+  {
+   "name": "Comprehend languages",
+   "spell": [
+    "Comprehend Languages",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  }
+ ],
+ "evelyn_s_lens_of_speedreading_magic_lens": [
+  {
+   "name": "Comprehend languages",
+   "spell": [
+    "Comprehend Languages",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  }
+ ],
+ "ever_full_bag_of_seeds": [
+  {
+   "name": "Draw tree-of-life seed",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "preservers/druids/priests; 1d10 total (unlimited for avangion)"
+  }
+ ],
+ "everbountiful_soup_kettle": [
+  {
+   "name": "Make soup",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "2 gallons, one meal for 6"
+  }
+ ],
+ "everproducing_rice_mortar_pestel": [
+  {
+   "name": "Produce food and drink",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "for 1d100 people"
+  },
+  {
+   "name": "Wish",
+   "spell": [
+    "Wish",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "extraordinary type only (20%); 1d4 total"
+  }
+ ],
+ "eversmoking_bottle": [
+  {
+   "name": "Release smoke",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "50,000 cu ft in 1 rd, +10,000/rd to 120,000"
+  }
+ ],
+ "eversmoking_bottle_1991_card_set": [
+  {
+   "name": "Release smoke",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "50,000 cu ft in 1 rd, +10,000/rd to 120,000"
+  }
+ ],
+ "eversmoking_pipe": [
+  {
+   "name": "Light pipe (repels insects)",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "7 hours per charge; clears insects in 10 ft; permanent pipe: no charge"
+  },
+  {
+   "name": "Ball of flame",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "1d4, up to 90 ft; permanent pipe: once per round, no charge"
+  },
+  {
+   "name": "Pyrotechnics",
+   "spell": [
+    "Pyrotechnics",
+    "Wizard"
+   ],
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "once every 3 rounds; permanent pipe: no charge"
+  },
+  {
+   "name": "Smoke images",
+   "spell": null,
+   "chargeCost": 0,
+   "perDay": null,
+   "effect": "wizard 9th level+; 2–5 rounds to form, lasts 2–5 rounds"
+  },
+  {
+   "name": "Return to owner's hand",
+   "spell": null,
+   "chargeCost": 0,
+   "perDay": null,
+   "effect": "any distance or plane; arrives in 1–3 rounds"
+  },
+  {
+   "name": "Dimension door",
+   "spell": [
+    "Dimension Door",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 9,
+   "effect": "Elminster's own pipe only; 700 yd, once per round"
+  }
+ ],
  "excellent_rod_engineering": [
   {
    "name": "Extend into measuring rod",
@@ -6342,6 +9023,546 @@
    "effect": "Mental command; up to 30 ft, 2 joints, Str 18 grip, pick pockets"
   }
  ],
+ "extradimensional_safe": [
+  {
+   "name": "Travel to the vault (Ethereal Plane)",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "puzzle sequence; wrong visualization sends user to a random plane"
+  }
+ ],
+ "eye_of_accuracy": [
+  {
+   "name": "Enchant thrown weapon",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; +4 to hit (as +4 weapon), +2 damage for 2 rounds"
+  }
+ ],
+ "eye_of_donoagi": [
+  {
+   "name": "Meld into stone",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 5,
+   "effect": "re-emerge up to 100 ft away after 3 rounds; invulnerable inside"
+  },
+  {
+   "name": "Phase through stone",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "at will; stone up to 2 ft thick"
+  },
+  {
+   "name": "Turn statue into stone golem",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "golem under owner's control"
+  }
+ ],
+ "eye_of_leviathan": [
+  {
+   "name": "Rulership",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "as a rod of rulership"
+  },
+  {
+   "name": "Mammal control",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "at will"
+  },
+  {
+   "name": "Summon water elemental",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "summon and control, as a bowl of commanding water elementals"
+  },
+  {
+   "name": "Hold monster",
+   "spell": [
+    "Hold Monster",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": null
+  },
+  {
+   "name": "Control weather",
+   "spell": [
+    "Control Weather",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  },
+  {
+   "name": "Water breathing",
+   "spell": [
+    "Water Breathing",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "at will"
+  }
+ ],
+ "eye_of_the_immortals": [
+  {
+   "name": "Watch through painted eyes",
+   "spell": [
+    "Wizard Eye",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "permanent"
+  }
+ ],
+ "eye_of_traldar": [
+  {
+   "name": "Detect magic",
+   "spell": [
+    "Detect Magic",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "wizard users only, 1st level+"
+  },
+  {
+   "name": "Detect evil",
+   "spell": [
+    "Detect Evil",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "wizard users only, 1st level+"
+  },
+  {
+   "name": "Detect invisibility",
+   "spell": [
+    "Detect Invisibility",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "wizard users 2nd level+"
+  },
+  {
+   "name": "ESP",
+   "spell": [
+    "ESP",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "wizard users 2nd level+"
+  },
+  {
+   "name": "Locate object",
+   "spell": [
+    "Locate Object",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "wizard users 3rd level+; range 5 miles per level"
+  }
+ ],
+ "eye_of_vecna_ii": [
+  {
+   "name": "Eyebite",
+   "spell": [
+    "Eyebite",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": null
+  },
+  {
+   "name": "Domination",
+   "spell": [
+    "Domination",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  }
+ ],
+ "eye_of_vecna_ii_magic_eye": [
+  {
+   "name": "Wish",
+   "spell": [
+    "Wish",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "once per week; 1–4% cumulative chance per use of possession"
+  },
+  {
+   "name": "Clairaudience",
+   "spell": [
+    "Clairaudience",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": null
+  },
+  {
+   "name": "Paralyzation",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "save at -3"
+  }
+ ],
+ "eye_patch_of_tenh": [
+  {
+   "name": "See invisible, ethereal and true forms",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "1 turn; also sees through illusions and polymorphs"
+  }
+ ],
+ "eyeglasses_of_true_seeing": [
+  {
+   "name": "True seeing",
+   "spell": [
+    "True Seeing",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "1 turn"
+  }
+ ],
+ "eyes_of_charming_1991_card_set": [
+  {
+   "name": "Charm person (gaze)",
+   "spell": [
+    "Charm Person",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 person per round; save -2 with both lenses, +2 with one"
+  }
+ ],
+ "face_of_xenous": [
+  {
+   "name": "Summon elementals",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "one of each type, 16 HD, no control needed; once per week"
+  },
+  {
+   "name": "Cone of cold",
+   "spell": [
+    "Cone of Cold",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "10 dice"
+  },
+  {
+   "name": "Flesh to stone",
+   "spell": [
+    "Stone to Flesh",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "as flesh to stone (reverse)"
+  },
+  {
+   "name": "Telekinetic gaze",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "1,000 lb"
+  },
+  {
+   "name": "Color spray",
+   "spell": [
+    "Color Spray",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": null
+  },
+  {
+   "name": "Darkness 15' radius",
+   "spell": [
+    "Darkness, 15' Radius",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": null
+  },
+  {
+   "name": "Web",
+   "spell": [
+    "Web",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  }
+ ],
+ "faerie_flute": [
+  {
+   "name": "Summon woodland creatures",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1d8 arrive after 1 turn; woodlands only; once per week"
+  }
+ ],
+ "faerie_s_wheel": [
+  {
+   "name": "Wheel levitation",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "arc up to 120 yd high and forward; 3 rounds up, 3 down"
+  }
+ ],
+ "familiar_protection_enhancement": [
+  {
+   "name": "See through familiar's eyes",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "10 minutes; wizard can do nothing else"
+  }
+ ],
+ "fan_of_charming": [
+  {
+   "name": "Charm monster",
+   "spell": [
+    "Charm Monster",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "one creature within 60 ft"
+  }
+ ],
+ "fan_of_fanning": [
+  {
+   "name": "Keep fanning",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "fan continues its last motion on its own"
+  }
+ ],
+ "feather_dust": [
+  {
+   "name": "Cloud of feathers",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; harmless, slightly obscures vision, settles in 6 rounds"
+  }
+ ],
+ "feather_turban": [
+  {
+   "name": "Gust of wind",
+   "spell": [
+    "Gust of Wind",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": null
+  },
+  {
+   "name": "Wind shadow form",
+   "spell": [
+    "Wind Shadow",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  },
+  {
+   "name": "Summon wind carpet",
+   "spell": [
+    "Wind Carpet",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "once per month"
+  }
+ ],
+ "featherchimes": [
+  {
+   "name": "Windsinger song",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "songs set by 1d20 roll; each song once per day"
+  }
+ ],
+ "feathertoken": [
+  {
+   "name": "Feather fall",
+   "spell": [
+    "Feather Fall",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "wearer and anyone touching the wearer"
+  }
+ ],
+ "fertilization_dust": [
+  {
+   "name": "Fertilize plant",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; a year's growth in one week; not treants/enchanted plants"
+  }
+ ],
+ "fextree_set": [
+  {
+   "name": "Summon warriors (pawn)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "10 warriors, 5 HD, fight up to 10 rounds"
+  },
+  {
+   "name": "Summon knight (knight)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "knight and war horse serve 1 month; once per year"
+  },
+  {
+   "name": "Summon champion (bishop)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "wizard/priest, up to 3 days; once every 10 days"
+  },
+  {
+   "name": "Raise the keep (rook)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "80-ft stone keep, 2 weeks; twice per month"
+  },
+  {
+   "name": "Animate queen",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "animate 2 days; once per month"
+  },
+  {
+   "name": "Globe of invulnerability (queen)",
+   "spell": [
+    "Globe of Invulnerability",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "queen animated; 1 hour per level of holder"
+  },
+  {
+   "name": "Hold portal (queen)",
+   "spell": [
+    "Hold Portal",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "queen animated; owner's level"
+  },
+  {
+   "name": "Hold person (queen)",
+   "spell": [
+    "Hold Person",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "queen animated; owner's level"
+  },
+  {
+   "name": "Hold undead (queen)",
+   "spell": [
+    "Hold Undead",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "queen animated; owner's level"
+  },
+  {
+   "name": "Hold monster (queen)",
+   "spell": [
+    "Hold Monster",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "queen animated; owner's level"
+  },
+  {
+   "name": "Mass charm (king)",
+   "spell": [
+    "Mass Charm",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "16th level; once per month"
+  },
+  {
+   "name": "Create town (king)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "4 sq mi town, 500 villagers, 2 months; once per year"
+  }
+ ],
+ "fiend_amulet": [
+  {
+   "name": "Command the owning fiend",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "about one adventure, never more than 24 hours"
+  }
+ ],
  "fiend_staff": [
   {
    "name": "Cause fear (touch)",
@@ -6365,6 +9586,394 @@
    "effect": "Holder transforms for 5 rounds"
   }
  ],
+ "fiend_talisman": [
+  {
+   "name": "Call and bind fiend",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "lesser 9 days, greater 9 hours, archfiend one service"
+  }
+ ],
+ "fiend_talisman_ii": [
+  {
+   "name": "Call and bind greater fiend",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "speak the name on the talisman"
+  }
+ ],
+ "fiery_brand_of_masauwu": [
+  {
+   "name": "Meteor swarm",
+   "spell": [
+    "Meteor Swarm",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "20th level; torch must be lit"
+  },
+  {
+   "name": "Obliterate",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "60 ft; kills 7 HD or less (save -4), others 6d10 (save half)"
+  },
+  {
+   "name": "Turn undead",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "as 20th-level priest"
+  },
+  {
+   "name": "Detect invisibility",
+   "spell": [
+    "Detect Invisibility",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "20th level"
+  },
+  {
+   "name": "Teleport",
+   "spell": [
+    "Teleport",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "20th level"
+  }
+ ],
+ "figurehead_of_wondrous_power": [
+  {
+   "name": "Animate figurehead (attacks)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "figurehead of attacks; up to 20 rounds, once per week"
+  },
+  {
+   "name": "Ship disguise illusion",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "figurehead of disguise; one fixed illusion"
+  },
+  {
+   "name": "Speed boost",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "figurehead of speed; +2 helmsman levels, 1 hour per week"
+  }
+ ],
+ "figurines_of_wondrous_power": [
+  {
+   "name": "Ebony fly",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "flying mount; 12 h per day, 3 times per week"
+  },
+  {
+   "name": "Golden lions",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "pair of lions; 1 week to reuse if slain"
+  },
+  {
+   "name": "Goat of traveling",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "mount, MV 48; 1 day per week; 3 uses total"
+  },
+  {
+   "name": "Goat of travail",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "16 HD fighter, 12 h; once per month; 3 uses total"
+  },
+  {
+   "name": "Goat of terror",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "mount with terror aura; once every 2 weeks; 3 uses total"
+  },
+  {
+   "name": "Marble elephant",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "up to 24 h, four times per month"
+  },
+  {
+   "name": "Obsidian steed",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "flies, goes ethereal/astral; 24 h, once per week"
+  },
+  {
+   "name": "Onyx dog",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "tracker dog; 6 h, once per week"
+  },
+  {
+   "name": "Serpentine owl",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "owl up to 8 h; giant form only 3 times ever"
+  }
+ ],
+ "finder_s_stone": [
+  {
+   "name": "Beacon to object",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "light shows the quickest path to any object"
+  },
+  {
+   "name": "Detect magic",
+   "spell": [
+    "Detect Magic",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Wyvernspur family only"
+  },
+  {
+   "name": "Continual light",
+   "spell": [
+    "Continual Light",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Wyvernspur family only"
+  },
+  {
+   "name": "Dispel magic",
+   "spell": [
+    "Dispel Magic",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Wyvernspur family only"
+  },
+  {
+   "name": "Fly",
+   "spell": [
+    "Fly",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Wyvernspur family only"
+  },
+  {
+   "name": "Tongues",
+   "spell": [
+    "Tongues",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "permanent; Wyvernspur family only"
+  },
+  {
+   "name": "Teleport",
+   "spell": [
+    "Teleport",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Wyvernspur family only"
+  }
+ ],
+ "finder_s_stone_magic_stone": [
+  {
+   "name": "Beacon to object",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "light shows the quickest path to any object"
+  },
+  {
+   "name": "Detect magic",
+   "spell": [
+    "Detect Magic",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Wyvernspur family only"
+  },
+  {
+   "name": "Continual light",
+   "spell": [
+    "Continual Light",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Wyvernspur family only"
+  },
+  {
+   "name": "Dispel magic",
+   "spell": [
+    "Dispel Magic",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Wyvernspur family only"
+  },
+  {
+   "name": "Fly",
+   "spell": [
+    "Fly",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Wyvernspur family only"
+  },
+  {
+   "name": "Tongues",
+   "spell": [
+    "Tongues",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "permanent; Wyvernspur family only"
+  },
+  {
+   "name": "Teleport",
+   "spell": [
+    "Teleport",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Wyvernspur family only"
+  }
+ ],
+ "finger_of_commanding": [
+  {
+   "name": "Raise zombies or skeletons",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "up to 6 HD from normal corpses, 1 hour"
+  }
+ ],
+ "fire_eye_monocle": [
+  {
+   "name": "Fireball",
+   "spell": [
+    "Fireball",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "9 HD, 45 ft range; monocle over left eye"
+  },
+  {
+   "name": "Ray of fire",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 5,
+   "effect": "60 ft; ignites non-living combustibles"
+  },
+  {
+   "name": "Ray of melting",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "45 ft; melts 4 cu ft ice (2 cu ft magical)"
+  },
+  {
+   "name": "Hypnotic suggestion",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "save -4 or hypnotized 1 turn + one suggestion; user saves +3"
+  },
+  {
+   "name": "Teleport",
+   "spell": [
+    "Teleport",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "once per week; no error; up to 1,000 lb"
+  }
+ ],
+ "fire_gem": [
+  {
+   "name": "Jet of flame",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "6d10, 50 yd; once per turn"
+  }
+ ],
+ "fire_gyregam": [
+  {
+   "name": "Lightning bolts",
+   "spell": [
+    "Lightning Bolt",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use: 6d6 bolt per round, up to 6; sent up to 140 ft"
+  }
+ ],
+ "fire_pepper_talisman": [
+  {
+   "name": "Create fire peppers",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "4d20 peppers; in drink: immobilized 2d6 rounds, 1 hp/round"
+  }
+ ],
+ "fire_seed": [
+  {
+   "name": "Fire seed missile",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 seed; thrown 40 yd, 2d8 in 10-ft burst; bag holds 1d10+20"
+  },
+  {
+   "name": "Fire seed incendiary",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 seed; placed, detonated by command within 40 yd, 2d8"
+  }
+ ],
  "fire_wand_of_suloise": [
   {
    "name": "Rain of fire",
@@ -6372,6 +9981,274 @@
    "chargeCost": 3,
    "perDay": null,
    "effect": "60' cube, range 80 yd; 5 dmg/round; min 6 rds, +1 charge/round after"
+  }
+ ],
+ "fireberries": [
+  {
+   "name": "Fireberry",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 berry; thrown 10 ft, 1d8 fire, ignites combustibles"
+  }
+ ],
+ "fish_dust": [
+  {
+   "name": "Paralyze fish",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 handful; 10-ft radius, 10 HD of fish (1 HD max each), 4d4 rounds"
+  }
+ ],
+ "fisher_s_trident_of_fish_command": [
+  {
+   "name": "Command fish",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "fish within 10 ft save vs. spell or obey simple commands"
+  }
+ ],
+ "fishing_pole_of_angling": [
+  {
+   "name": "Hook named aquatic creature",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "within 1 mile, up to 11 HD; 3+ HD save vs. spell; no undead"
+  }
+ ],
+ "fishing_pole_of_monster_fishing": [
+  {
+   "name": "Hook monster",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "once per turn; creature up to 7 HD in cast direction; no undead"
+  }
+ ],
+ "fist": [
+  {
+   "name": "Pile-driving blow",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "costs wearer 1d2 hp; 2d12, stun, knockdown; save vs. crushing -6"
+  }
+ ],
+ "flagon_of_diminution": [
+  {
+   "name": "Shrink (drink)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "drinker shrinks to 1/10 size permanently until dispelled"
+  }
+ ],
+ "flagon_of_dragons": [
+  {
+   "name": "Dragon breath (random)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "on unstoppering; random breath (d10 table), e.g. 36–64 dmg"
+  }
+ ],
+ "flame_candle": [
+  {
+   "name": "Flame strike",
+   "spell": [
+    "Flame Strike",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; round after lit, 6d8 (3d8 small) in 10-ft circle, save 1/2"
+  }
+ ],
+ "flame_egg": [
+  {
+   "name": "Fire trap (explodes on touch)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; 2d6 to all in 10-ft radius"
+  }
+ ],
+ "flaming_mirror_of_tenh": [
+  {
+   "name": "Open gate to Plane of Fire",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "1 charge per round open; 10%/round a fire elemental emerges"
+  }
+ ],
+ "flandal_steelskin_s_apron": [
+  {
+   "name": "Stoneskin",
+   "spell": [
+    "Stoneskin",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": null
+  },
+  {
+   "name": "Summon fire elementals",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "1d4 16-HD fire elementals for 6 turns"
+  }
+ ],
+ "flare_bolts": [
+  {
+   "name": "Illuminating flare",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 bolt fired up; 150-ft diameter light; Fainil -3 to attack 2 hours"
+  }
+ ],
+ "flash_pellet": [
+  {
+   "name": "Blinding flash",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; unprepared victims 90% blinded 2d4 rounds"
+  }
+ ],
+ "flash_pellet_ii": [
+  {
+   "name": "Blinding flash",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; those within 20 ft looking are blinded 2 rounds"
+  }
+ ],
+ "floor_lamp": [
+  {
+   "name": "Create iron stand",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "at will; rod up to 10 ft to the floor"
+  },
+  {
+   "name": "Create floor over pit",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "up to 400 sq ft; vanishes 1 turn after being crossed"
+  }
+ ],
+ "flute_of_courage": [
+  {
+   "name": "Courage song",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "outdoors, 60 ft; +2 saves vs. fear, +2 morale; up to 4 hours"
+  }
+ ],
+ "flute_of_danger": [
+  {
+   "name": "Summon hostile woodland beings",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "once per week; arrive in 1 turn and attack the user"
+  }
+ ],
+ "flute_of_dismissing": [
+  {
+   "name": "Dismiss summoned creature",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "unlimited; tries take 4/2/1 rounds at 25/50/100%; save vs. para."
+  }
+ ],
+ "flute_of_luck": [
+  {
+   "name": "Luck",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "once per week; play 1 turn; one die roll best result within 1 hour"
+  }
+ ],
+ "flute_of_playing": [
+  {
+   "name": "Play tune",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "plays by itself for 5 minutes"
+  }
+ ],
+ "flute_of_puppies": [
+  {
+   "name": "Polymorph into puppies",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1d4 attackers of 4th level or less (1d10 if a bard plays)"
+  }
+ ],
+ "flute_of_wind_dancing": [
+  {
+   "name": "Zephyr",
+   "spell": [
+    "Zephyr",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "after 2 rounds of playing; flute players only"
+  },
+  {
+   "name": "Gust of wind",
+   "spell": [
+    "Gust of Wind",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "after 3 rounds of playing"
+  },
+  {
+   "name": "Dust devil",
+   "spell": [
+    "Obscurement",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "after 1 turn of playing; 30-ft diameter, dissipates gas and mist"
+  }
+ ],
+ "flying_banner": [
+  {
+   "name": "Fly",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "6 turns; acts as banner of insults while flying"
+  }
+ ],
+ "flying_rockinghorse": [
+  {
+   "name": "Fly",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "as carpet of flying; MV 45, one rider"
   }
  ],
  "flynn_s_ring_of_fire": [
@@ -6383,6 +10260,291 @@
    "effect": "2d4, 60 ft, once per turn; wizards and elves only"
   }
  ],
+ "fochlucan_bandore": [
+  {
+   "name": "Faerie fire",
+   "spell": [
+    "Faerie Fire",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "50%/round when played; 10% it outlines the player instead"
+  },
+  {
+   "name": "Entangle",
+   "spell": [
+    "Entangle",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "1st-level bard: 30% works, 70% takes 2d4"
+  },
+  {
+   "name": "Shillelagh",
+   "spell": [
+    "Shillelagh",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "1st-level bard: 30% works, 70% takes 2d4"
+  },
+  {
+   "name": "Speak with animals",
+   "spell": [
+    "Speak with Animals",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "1st-level bard: 30% works, 70% takes 2d4"
+  },
+  {
+   "name": "Protection from evil (10 ft)",
+   "spell": [
+    "Protection From Evil, 10' Radius",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "level/2 turns (round up); one of 4 song powers per day"
+  },
+  {
+   "name": "Invisibility",
+   "spell": [
+    "Invisibility",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "level/2 turns (round up); music still heard; one of 4 per day"
+  },
+  {
+   "name": "Levitation",
+   "spell": [
+    "Levitate",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "level/2 turns (round up); one of 4 song powers per day"
+  },
+  {
+   "name": "Fly",
+   "spell": [
+    "Fly",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "level/2 turns (round up); one of 4 song powers per day"
+  }
+ ],
+ "fochlucan_harp": [
+  {
+   "name": "Protection from evil (10 ft)",
+   "spell": [
+    "Protection From Evil, 10' Radius",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  },
+  {
+   "name": "Shield",
+   "spell": [
+    "Shield",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  },
+  {
+   "name": "Continual light",
+   "spell": [
+    "Continual Light",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  }
+ ],
+ "fodder_dust": [
+  {
+   "name": "Create fodder",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "3d4+1 pinches; 1 pinch in 1 gal water feeds 30 horses a day"
+  }
+ ],
+ "fog_cloud_egg": [
+  {
+   "name": "Fog cloud",
+   "spell": [
+    "Fog cloud",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use (shatter); as 12th-level caster"
+  }
+ ],
+ "folding_boat": [
+  {
+   "name": "Unfold small boat",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "10x4x2 ft boat, holds 3–4 people"
+  },
+  {
+   "name": "Unfold large boat",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "24x8x6 ft decked boat, carries 15"
+  },
+  {
+   "name": "Fold into box",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": null
+  }
+ ],
+ "folding_coracle": [
+  {
+   "name": "Expand into coracle",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "8-ft diameter craft, up to 6 passengers"
+  }
+ ],
+ "folding_moat": [
+  {
+   "name": "Create moat",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "placed on ground; 30 ft wide, 10 ft deep, encloses 500x300 ft"
+  },
+  {
+   "name": "Fill moat with water",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "stays until second command word"
+  }
+ ],
+ "foot_ball": [
+  {
+   "name": "Measure distance",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "rolls after owner; up to 20,000 yards/day; reset on command"
+  }
+ ],
+ "force_cube": [
+  {
+   "name": "Force cube",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "64 cu ft field, moves 6/round; only listed attacks bring it down"
+  }
+ ],
+ "forge_of_metal_protection": [
+  {
+   "name": "Temper vs. planar heat",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "metal immune to inner-plane heat 2d10+10 days; magic suppressed"
+  }
+ ],
+ "fork_of_travel": [
+  {
+   "name": "Find route",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "points to most dangerous, safest, shortest or longest route"
+  }
+ ],
+ "fortune_telling_deck": [
+  {
+   "name": "Draw fortune",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "50 cards; shows an event 1d12 months ahead"
+  }
+ ],
+ "franklyn_s_incredible_chariot": [
+  {
+   "name": "Drive chair (gem controls)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "walk/run pace, turn, stop; silent; 200 lb plus rider"
+  }
+ ],
+ "frey_s_ship": [
+  {
+   "name": "Unfold ship",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "60 ft/round on water or air; folds to a 1-inch cube"
+  }
+ ],
+ "frog_boat": [
+  {
+   "name": "Leap",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "120 yd high, lands up to 360 yd away"
+  }
+ ],
+ "fu_hsing_s_lute": [
+  {
+   "name": "Cast wizard spell",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "any wizard spell of 1st–4th level"
+  }
+ ],
+ "full_awl": [
+  {
+   "name": "Fill container",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "fills a skin with the same nonmagical liquid"
+  }
+ ],
+ "furyondy_s_amulet": [
+  {
+   "name": "Remove curse",
+   "spell": [
+    "Remove Curse",
+    "Priest"
+   ],
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "1d6+1 charges, not rechargeable; no lycanthropy"
+  }
+ ],
  "gaff_of_docking": [
   {
    "name": "Dock ship",
@@ -6390,6 +10552,115 @@
    "chargeCost": null,
    "perDay": null,
    "effect": "Ship softly touches dock or vessel in 1 round"
+  }
+ ],
+ "galley_of_the_gods": [
+  {
+   "name": "Lightning balls",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "once per turn; 6d6 in 20-ft diameter, 400 yd, save 1/2"
+  },
+  {
+   "name": "Fly (dragon wings)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "max 1 turn at emergency speed; needs 120+ oarsmen"
+  }
+ ],
+ "gargoyle_cloak": [
+  {
+   "name": "Polymorph into gargoyle",
+   "spell": [
+    "Polymorph Self",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "on donning; after 1st turn 10%/turn cumulative mind change"
+  }
+ ],
+ "gargoyle_grappling_hook": [
+  {
+   "name": "Gargoyle grapple",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "thrown; flies to target within 100 ft, holds 1,000 lb"
+  }
+ ],
+ "gas_of_dreadful_sleep": [
+  {
+   "name": "Release sleep gas",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; 40-ft cube; save vs. poison each round or sleep 5,000 yrs"
+  }
+ ],
+ "gas_pipes": [
+  {
+   "name": "Summon creatures (as pipes of the sewers)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "once per week; save vs. poison -4 or 1d10 and creatures attack"
+  }
+ ],
+ "gateway_of_symmetry": [
+  {
+   "name": "Open gateway",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "feed magic item: 1 round per plus/dose/charge; or network command"
+  }
+ ],
+ "gateway_whistle": [
+  {
+   "name": "Open planar gateway",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "blow 1 round; one dragon and rider; random Outer Plane at first"
+  }
+ ],
+ "gavel_of_authority": [
+  {
+   "name": "Charisma 18",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Rap on hardwood; Charisma becomes 18 for 1 hour"
+  }
+ ],
+ "gavel_of_order": [
+  {
+   "name": "Charm all (30 ft)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Living creatures within 30 ft save vs. spell or charmed 1 hour"
+  }
+ ],
+ "gax_s_sphere_of_annihilation": [
+  {
+   "name": "Control sphere",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Wizards only; move 10 yds/round per point of Int (contested by Int)"
+  }
+ ],
+ "gax_s_sphere_of_annihilation_magic_sphere": [
+  {
+   "name": "Control sphere",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Wizards only; move 10 yds/round per point of Int (contested by Int)"
   }
  ],
  "geb_s_quarterstaff": [
@@ -6411,6 +10682,697 @@
    "effect": null
   }
  ],
+ "gem_of_atonement": [
+  {
+   "name": "Atonement",
+   "spell": [
+    "Atonement",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  }
+ ],
+ "gem_of_brightness_1991_card_set": [
+  {
+   "name": "Pale light (cone 10 ft)",
+   "spell": null,
+   "chargeCost": 0,
+   "perDay": null,
+   "effect": "Cone 10 ft long, 2.5 ft radius"
+  },
+  {
+   "name": "Blinding ray",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "Ray 50 ft; blinds 1d4 rounds if eyes struck"
+  },
+  {
+   "name": "Blinding flash (cone 30 ft)",
+   "spell": null,
+   "chargeCost": 5,
+   "perDay": null,
+   "effect": "Blind 1d4 rounds, then permanent -1 to -4 attack penalty"
+  }
+ ],
+ "gem_of_curing": [
+  {
+   "name": "Cure blindness",
+   "spell": [
+    "Cure Blindness",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  },
+  {
+   "name": "Cure disease",
+   "spell": [
+    "Cure Disease",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  },
+  {
+   "name": "Cure serious wounds",
+   "spell": [
+    "Cure Serious Wounds",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  }
+ ],
+ "gem_of_delusion": [
+  {
+   "name": "Delusion burst (20 ft)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Save vs. spell or stunned 1d4 rds, feebleminded 1d6 turns, then delusion"
+  }
+ ],
+ "gem_of_detection": [
+  {
+   "name": "Detect evil (120 ft)",
+   "spell": [
+    "Detect Evil",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Pale blue rhombus gem; while seated touching it"
+  },
+  {
+   "name": "Detect good (120 ft)",
+   "spell": [
+    "Detect Evil",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Scarlet & blue sphere gem; as detect good (reverse)"
+  },
+  {
+   "name": "Detect lie (30 ft)",
+   "spell": [
+    "Detect Lie",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Deep red sphere gem"
+  },
+  {
+   "name": "Detect invisibility (60 ft)",
+   "spell": [
+    "Detect Invisibility",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Pink rhomboid gem"
+  },
+  {
+   "name": "Detect enemies (60 ft)",
+   "spell": [
+    "Detect Enemies",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Pink & green sphere gem"
+  },
+  {
+   "name": "Detect life (120 ft)",
+   "spell": [
+    "Detect Life",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Pale green prism gem"
+  },
+  {
+   "name": "Detect undead (240 ft)",
+   "spell": [
+    "Detect Undead",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Clear spindle gem"
+  },
+  {
+   "name": "Detect charm (60 ft)",
+   "spell": [
+    "Detect Charm",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Pearly white spindle gem"
+  },
+  {
+   "name": "Know alignment (30 ft)",
+   "spell": [
+    "Know Alignment",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Pale lavender ellipse gem"
+  },
+  {
+   "name": "Detect psionics (240 ft)",
+   "spell": [
+    "Detect Psionics",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Vibrant purple prism gem; also psionic creatures"
+  }
+ ],
+ "gem_of_foresight": [
+  {
+   "name": "View future",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "All within 10 ft but user; cumulative 1% chance of depression per use"
+  }
+ ],
+ "gem_of_ideas": [
+  {
+   "name": "Inspire idea",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "DM gives a helpful idea; 1d4 uses, then crumbles"
+  }
+ ],
+ "gem_of_income": [
+  {
+   "name": "Plant money tree",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; grows in 1 week, yields 1d10+10 gp per week"
+  }
+ ],
+ "gem_of_life": [
+  {
+   "name": "Restore life",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Touch dead body: soul restored, 25% hp; system shock roll"
+  }
+ ],
+ "gem_of_musing": [
+  {
+   "name": "Regain spell",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "Wizards only; 1 hour contemplation; regain one cast 1st–4th lvl spell"
+  }
+ ],
+ "gem_of_projection": [
+  {
+   "name": "Project self",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Trance; as the dreamer psionic power; once per week"
+  }
+ ],
+ "gem_of_returning": [
+  {
+   "name": "Return to home world",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Gazers vanish to the gem's realm of origin; any number at once"
+  }
+ ],
+ "gem_of_seeing_1991_card_set": [
+  {
+   "name": "See hidden and invisible",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Hidden/illusory/invisible/astral/ethereal; 300 ft scan; 5% misread"
+  }
+ ],
+ "gem_of_wishes": [
+  {
+   "name": "Wish",
+   "spell": [
+    "Wish",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1d4 wishes total"
+  }
+ ],
+ "genie_prison": [
+  {
+   "name": "Release genie",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; random genie and charge (tasks, 1,001 days service, attack...)"
+  }
+ ],
+ "ghastrobe": [
+  {
+   "name": "Paralyzing touch",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "Paralysis 1d10 turns; save vs. paralyzation"
+  }
+ ],
+ "girdle_of_armida": [
+  {
+   "name": "Charm monster",
+   "spell": [
+    "Charm Monster",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "20th level"
+  },
+  {
+   "name": "Confusion",
+   "spell": [
+    "Confusion",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "20th level"
+  },
+  {
+   "name": "Change odors (30 ft)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Alter any smells within 30-ft radius"
+  }
+ ],
+ "girdle_of_de_rah": [
+  {
+   "name": "Detect lie",
+   "spell": [
+    "Detect Lie",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": null
+  },
+  {
+   "name": "ESP",
+   "spell": [
+    "ESP",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": null
+  },
+  {
+   "name": "True seeing",
+   "spell": [
+    "True Seeing",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": null
+  },
+  {
+   "name": "Cure disease",
+   "spell": [
+    "Cure Disease",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": null
+  },
+  {
+   "name": "Neutralize poison",
+   "spell": [
+    "Neutralize Poison",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": null
+  },
+  {
+   "name": "Heal",
+   "spell": [
+    "Heal",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": null
+  },
+  {
+   "name": "Mind barrier",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Second use brings doom in 3–30 days"
+  }
+ ],
+ "girdle_of_priestly_might": [
+  {
+   "name": "Word of recall",
+   "spell": [
+    "Word of Recall",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Girdle of holy might only; once per month"
+  }
+ ],
+ "girdle_of_the_lions": [
+  {
+   "name": "Speak with felines",
+   "spell": [
+    "Speak with Monsters",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Felines only"
+  }
+ ],
+ "gjaller": [
+  {
+   "name": "Sound horn",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Heard by all creatures within 1,000 miles"
+  }
+ ],
+ "glain_s_crystal": [
+  {
+   "name": "Fragmentation burst",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; 4d6 to all within 10-ft radius once moved"
+  }
+ ],
+ "glass_bead": [
+  {
+   "name": "Potion goblet",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; random potion (may be poison); drink within 1 turn"
+  }
+ ],
+ "glass_of_distant_vision": [
+  {
+   "name": "Magnify (80x–250x)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Command word; stabilized view; repeat word to end"
+  }
+ ],
+ "glass_slippers": [
+  {
+   "name": "Change appearance of gear",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Items carried and clothes worn; once per hour"
+  }
+ ],
+ "glittering_necklace": [
+  {
+   "name": "Blinding ray (30 ft)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Save vs. spell or -4 attacks for 6 rounds; once per turn"
+  }
+ ],
+ "globe_of_cirulon": [
+  {
+   "name": "Healing",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "As potion of healing; owner only"
+  }
+ ],
+ "globe_of_purification": [
+  {
+   "name": "Cloud of purification",
+   "spell": [
+    "Cloud of Purification",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use (break globe); 12th level"
+  }
+ ],
+ "globe_of_wisdom": [
+  {
+   "name": "Wisdom +3",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use (smash, inhale); +3 Wis for 1d2 rounds, one character"
+  }
+ ],
+ "glorindel_s_gates": [
+  {
+   "name": "Teleport into painting",
+   "spell": [
+    "Teleport Without Error",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "To the painted place; stare 3 rounds; Int 13+, Wis 12+"
+  }
+ ],
+ "glorindel_s_living_painting": [
+  {
+   "name": "Hypnotic pattern",
+   "spell": [
+    "Hypnotic Pattern",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Lasts until ended by second command word"
+  },
+  {
+   "name": "Blindness",
+   "spell": [
+    "Blindness",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Only on creatures captivated by the pattern"
+  },
+  {
+   "name": "Suggestion",
+   "spell": [
+    "Suggestion",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Only on creatures captivated by the pattern"
+  },
+  {
+   "name": "Geas",
+   "spell": [
+    "Geas",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Only on creatures captivated by the pattern"
+  },
+  {
+   "name": "Sleep",
+   "spell": [
+    "Sleep",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Only on creatures captivated by the pattern"
+  }
+ ],
+ "gloves_of_lightning": [
+  {
+   "name": "Lightning burst",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "8d6, auto-hit, save vs. wand half; once every 3 rounds"
+  }
+ ],
+ "gloves_of_the_feline": [
+  {
+   "name": "Jump",
+   "spell": [
+    "Jump",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  }
+ ],
+ "gloves_of_the_octopus": [
+  {
+   "name": "Tentacle fingers",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "10-ft tentacles, Str 18/50, 1d6 each; entangle (save -1/finger)"
+  }
+ ],
+ "glowing_globe": [
+  {
+   "name": "Blinding flash",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Brightness under mental control; flash effects last 1d6 rounds"
+  }
+ ],
+ "glowing_globe_ii": [
+  {
+   "name": "Blinding flash",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Brightness under mental control; flash effects last 1d6 rounds"
+  }
+ ],
+ "glowstone": [
+  {
+   "name": "Recharge item",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "1 charge per turn of contact; item uses no charges meanwhile"
+  },
+  {
+   "name": "Boost chargeless item",
+   "spell": null,
+   "chargeCost": 7,
+   "perDay": null,
+   "effect": "+1 use of an exhausted power; 5 rounds of contact"
+  },
+  {
+   "name": "Beam of power",
+   "spell": null,
+   "chargeCost": 20,
+   "perDay": null,
+   "effect": "Dwarf priests via glowglory spell; 6d6 per contact; per round"
+  },
+  {
+   "name": "Purify body",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Hold two glowstones, transfer charges; burns away poison/disease"
+  }
+ ],
+ "gnomewrecker": [
+  {
+   "name": "Stop gnomish device",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Device permanently inoperable; 60 charges"
+  }
+ ],
+ "goblet_of_glory": [
+  {
+   "name": "Drink glory draught",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": 1,
+   "effect": "heals 1d4 hp; growth + super-heroism 4d4 rds (lvl 12-); 3d4 doses"
+  }
+ ],
+ "goerl_s_portable_canoe_and_tackle_box": [
+  {
+   "name": "Unfold canoe",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "canoe and paddles for two, plus fishing tackle"
+  }
+ ],
+ "goerl_s_portable_canoe_and_tackle_box_1992_card_set": [
+  {
+   "name": "Unfold canoe",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "canoe and paddles for two, plus fishing tackle"
+  }
+ ],
+ "gold_candle": [
+  {
+   "name": "Cure wounds",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1d6 hp per turn of burning"
+  }
+ ],
+ "gold_coin": [
+  {
+   "name": "Create potion",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "one dose of a potion of user's choice from liquid"
+  }
+ ],
+ "gold_ellipsoid": [
+  {
+   "name": "Astral travel",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "user + 200 lb go astral 1 hour (2 h supercharged); 2d10 charges"
+  }
+ ],
  "gold_seal_ring_of_al_kalim": [
   {
    "name": "Confine efreet",
@@ -6418,6 +11380,130 @@
    "chargeCost": null,
    "perDay": null,
    "effect": "Efreet must enter container on command; seal with ring to trap it"
+  }
+ ],
+ "golden_bell_of_blasting": [
+  {
+   "name": "Fireball gem",
+   "spell": [
+    "Fireball",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "6d6; gem explodes 3 rounds after ringing unless covered"
+  }
+ ],
+ "golden_circlet": [
+  {
+   "name": "Command creatures",
+   "spell": [
+    "Command",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "up to 8 HD of creatures; once per turn; good priest only"
+  },
+  {
+   "name": "Control creature",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "one creature up to 4 HD while concentrating; once per turn"
+  }
+ ],
+ "golden_circlet_ii": [
+  {
+   "name": "Command creatures",
+   "spell": [
+    "Command",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "up to 8 HD, one word, 1 round; once per turn"
+  },
+  {
+   "name": "Control creature",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "one creature up to 4 HD within 60 ft while concentrating; 1/turn"
+  },
+  {
+   "name": "Heat or chill metal",
+   "spell": [
+    "Heat Metal",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "at will; drains 1 hp per use; after Hiddukel's deal"
+  },
+  {
+   "name": "Command (7 words)",
+   "spell": [
+    "Command",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "sentences of 7 words or less; at will; drains 1 hp per use"
+  }
+ ],
+ "golden_circlet_of_greyhawk": [
+  {
+   "name": "Summon thieves",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1d4 thieves by user level (one 18th-lvl at 13+); 8 hours"
+  }
+ ],
+ "golden_egg": [
+  {
+   "name": "Release fire bird guide",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; leads party 1d10x10 miles"
+  }
+ ],
+ "golden_egg_of_ghastar": [
+  {
+   "name": "Stop flood or avalanche",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "ruby-snake egg; lawful shukenja/monk 10th+"
+  },
+  {
+   "name": "Earthquake",
+   "spell": [
+    "Earthquake",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "obsidian egg; lawful shukenja/monk 10th+"
+  },
+  {
+   "name": "Mass charm",
+   "spell": [
+    "Mass Charm",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "jade-elephant egg; lawful shukenja/monk 10th+"
+  },
+  {
+   "name": "Volcanic eruption",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "silver egg; lawful shukenja/monk 10th+"
   }
  ],
  "golden_ring_of_healing": [
@@ -6436,6 +11522,159 @@
    "effect": "Heals mortal blow to 1 hp; once per wizard, then never again"
   }
  ],
+ "golden_serpent_belt": [
+  {
+   "name": "Antimagic shell",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "also dispels beings summoned by casters of 7th level or lower"
+  }
+ ],
+ "golden_sickle": [
+  {
+   "name": "Pass without trace",
+   "spell": [
+    "Pass Without Trace",
+    "Priest"
+   ],
+   "chargeCost": 0,
+   "perDay": null,
+   "effect": "requires concentration"
+  },
+  {
+   "name": "Plant door",
+   "spell": [
+    "Plant Door",
+    "Priest"
+   ],
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "1 turn, path up to 120 ft usable by anyone"
+  }
+ ],
+ "golden_water": [
+  {
+   "name": "Create fountain",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "one drop: permanent fountain; in waterskin refills it endlessly"
+  }
+ ],
+ "goldmane_s_dazzler": [
+  {
+   "name": "Dazzle",
+   "spell": [
+    "Confusion",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "light beam, 1d4 rounds (1 round on save); not vs. blind"
+  },
+  {
+   "name": "Roar",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "once per week; cone 120x30 ft, 2d10 + knockdown, deafens 20 ft"
+  }
+ ],
+ "gong_of_dispelling": [
+  {
+   "name": "Dispel evil and magic (30 ft)",
+   "spell": [
+    "Dispel Magic",
+    "Priest"
+   ],
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "also dispel evil; 30-ft radius at 15th level; 1d100 charges"
+  }
+ ],
+ "gong_of_earthquakes": [
+  {
+   "name": "Quake (60 ft)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "6 rounds; others fall, no spells; no structural damage"
+  }
+ ],
+ "gong_of_fishing": [
+  {
+   "name": "Summon fish",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "one 1-100 lb fish leaps into the vessel"
+  }
+ ],
+ "gong_of_the_whirlwind": [
+  {
+   "name": "Whirlwind",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "2d6/round, <2 HD save or die; 1 turn; moves 40 ft/round"
+  }
+ ],
+ "gourd_of_travel": [
+  {
+   "name": "Teleport",
+   "spell": [
+    "Teleport",
+    "Wizard"
+   ],
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "self + one other, known place, no planar travel; 1d10 seeds"
+  }
+ ],
+ "grains_of_discomfort": [
+  {
+   "name": "Throw grains",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 handful; target incapacitated in 1d4 rounds until undressed"
+  }
+ ],
+ "grave_key": [
+  {
+   "name": "Raise grave dead",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "one zombie or skeleton from a burial site obeys; evil act"
+  },
+  {
+   "name": "Open sealed tomb",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "coffins, crypts, tombs; not magical seals"
+  }
+ ],
+ "gray_egg": [
+  {
+   "name": "Call hkum yeng nat",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; hostile within 20 mi of a village; vanishes in 5 rounds"
+  }
+ ],
+ "green_sleeping_dust": [
+  {
+   "name": "Sleeping dust",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; inhaled, no save, sleep 5 turns"
+  }
+ ],
  "gremlin_wand": [
   {
    "name": "Frighten gremlins",
@@ -6443,6 +11682,24 @@
    "chargeCost": 1,
    "perDay": null,
    "effect": "30' radius; save vs. wand or flee 1d4 turns, avoid area 1d4+4 weeks"
+  }
+ ],
+ "griffon_s_claw": [
+  {
+   "name": "Fly to target",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "up to 200 ft, THAC0 12, grips wood; 2nd word releases"
+  }
+ ],
+ "guardian_egg": [
+  {
+   "name": "Become guardian",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "hill giant, roc or dragon turtle until dawn; once per 48 hours"
   }
  ],
  "halaster_s_teleportation_ring": [
@@ -6454,6 +11711,1190 @@
    "effect": "Command word; cursed: arrives naked, gear scattered in Undermountain"
   }
  ],
+ "halfling_pipe": [
+  {
+   "name": "Smoke illusion",
+   "spell": [
+    "Phantasmal Force",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "needs halfling pipeweed; 1 bowl; 120 ft, 20-ft cube, 1 turn"
+  }
+ ],
+ "hand_of_vecna_ii": [
+  {
+   "name": "Death touch",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "instant death, no saving throw"
+  }
+ ],
+ "hand_of_vecna_magic_hand": [
+  {
+   "name": "Sleep",
+   "spell": [
+    "Sleep",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "also affects one creature of any level"
+  },
+  {
+   "name": "Slow",
+   "spell": [
+    "Slow",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "double effect"
+  },
+  {
+   "name": "Finger of death",
+   "spell": [
+    "Finger of Death",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "-4 to save"
+  },
+  {
+   "name": "Regenerate",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "up to half of hp lost in combat"
+  },
+  {
+   "name": "Teleport",
+   "spell": [
+    "Teleport",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": null
+  },
+  {
+   "name": "Monster summoning",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "monster summoning (level not given)"
+  },
+  {
+   "name": "X-ray vision",
+   "spell": [
+    "X-Ray Vision",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "as ring of x-ray vision"
+  },
+  {
+   "name": "Spell turning",
+   "spell": [
+    "Spell Turning",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": null
+  },
+  {
+   "name": "Death spell",
+   "spell": [
+    "Death Spell",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": null
+  },
+  {
+   "name": "Locate treasure",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "one kind: metals 90 ft, gems 60 ft or magic 10 ft"
+  },
+  {
+   "name": "Levitation",
+   "spell": [
+    "Levitate",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "secondary power, at will"
+  },
+  {
+   "name": "Fly",
+   "spell": [
+    "Fly",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "secondary power, at will"
+  },
+  {
+   "name": "Infravision",
+   "spell": [
+    "Infravision",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "secondary power, at will"
+  },
+  {
+   "name": "Detect traps and secret doors",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "secondary power, at will"
+  },
+  {
+   "name": "Bone-jelly touch",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "touch turns opponent's bones to jelly"
+  }
+ ],
+ "handharp": [
+  {
+   "name": "Dancing lights",
+   "spell": [
+    "Dancing Lights",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "4 globes while playing; also wards vs. undead/charm 10 ft"
+  },
+  {
+   "name": "Dimension door",
+   "spell": [
+    "Dimension Door",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "self only, 90 ft (180 ft for bards); harp inert 1 turn"
+  }
+ ],
+ "handkerchief_of_flirting": [
+  {
+   "name": "Enamor creature",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "opposite sex within 30 ft, no save, 1d4 rds + 1/Cha point"
+  }
+ ],
+ "handkerchief_of_length": [
+  {
+   "name": "Become silk rope",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "50-ft silk rope pulled from a pocket"
+  }
+ ],
+ "hands_of_the_healing_spirit": [
+  {
+   "name": "Cure blindness or deafness",
+   "spell": [
+    "Cure Blindness or Deafness",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "system shock or exhausted 1d6 turns"
+  },
+  {
+   "name": "Cure critical wounds",
+   "spell": [
+    "Cure Critical Wounds",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "system shock or exhausted 1d6 turns"
+  },
+  {
+   "name": "Cure disease",
+   "spell": [
+    "Cure Disease",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "system shock or exhausted 1d6 turns"
+  },
+  {
+   "name": "Cure light wounds",
+   "spell": [
+    "Cure Light Wounds",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "system shock or exhausted 1d6 turns"
+  },
+  {
+   "name": "Cure serious wounds",
+   "spell": [
+    "Cure Serious Wounds",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "system shock or exhausted 1d6 turns"
+  },
+  {
+   "name": "Heal",
+   "spell": [
+    "Heal",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "system shock or exhausted 1d6 turns"
+  },
+  {
+   "name": "Neutralize poison",
+   "spell": [
+    "Neutralize Poison",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "system shock or exhausted 1d6 turns"
+  },
+  {
+   "name": "Continual light",
+   "spell": [
+    "Continual Light",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "system shock or exhausted 1d6 turns"
+  }
+ ],
+ "hangover_relief_pill": [
+  {
+   "name": "Cure hangover",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 pill dissolved in water; 2d6 pills"
+  }
+ ],
+ "hard_boiled_egg": [
+  {
+   "name": "Break for protection",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; -6 AC and +1 saves for 4 rounds"
+  }
+ ],
+ "hardwater_amulet": [
+  {
+   "name": "Harden water",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "up to 30,000 sq ft of water, any shape (walls); +3 initiative"
+  },
+  {
+   "name": "Hard water bolt",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 5,
+   "effect": "4d8 (half on save vs. breath); +3 initiative"
+  }
+ ],
+ "harness_of_seker": [
+  {
+   "name": "Detect undead (30 ft)",
+   "spell": null,
+   "chargeCost": 0,
+   "perDay": null,
+   "effect": "in the direction the arm points; good priests only"
+  },
+  {
+   "name": "Bolt vs. undead",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "40 damage to one undead, no save, 30 ft; max 5 charges"
+  }
+ ],
+ "harp_of_charming": [
+  {
+   "name": "Charming music",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "60 ft; save vs spell or charmed (person/monster); up to 1 turn"
+  }
+ ],
+ "harp_of_charming_1991_card_set": [
+  {
+   "name": "Suggestion",
+   "spell": [
+    "Suggestion",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 per turn of playing; player must be proficient"
+  }
+ ],
+ "harp_of_charming_iii": [
+  {
+   "name": "Charm monster (to escape)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "holds a monster charmed so user can escape; save applies"
+  }
+ ],
+ "harp_of_discord": [
+  {
+   "name": "Play harp",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "50% enrages all within 30 ft, 50% as harp of charming"
+  }
+ ],
+ "harp_of_discord_1991_card_set": [
+  {
+   "name": "Play harp",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "50% enrages all within 30 ft, 50% as harp of charming"
+  }
+ ],
+ "harp_of_gold": [
+  {
+   "name": "Transmute metals to gold",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1/week; 1 hour playing; silver/electrum/platinum in 30 ft; 2,000 lb"
+  }
+ ],
+ "harp_of_healing": [
+  {
+   "name": "Healing music",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 hp per hour of playing to wounded within 10 ft"
+  }
+ ],
+ "harp_of_marks": [
+  {
+   "name": "Scribe glowing mark (30 ft)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "symbol on item or surface; not creatures or carried items"
+  },
+  {
+   "name": "Shrink / enlarge harp",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "pocket-size or 6-ft harp, at will"
+  }
+ ],
+ "harp_of_spirit_restoration": [
+  {
+   "name": "Spirit restoration",
+   "spell": [
+    "Cure Critical Wounds",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "chaotic listeners; lawful ones take cause critical wounds + insanity"
+  }
+ ],
+ "harp_of_throbbing": [
+  {
+   "name": "Throbbing music",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "60 ft; no one drops below 0 hp while played; up to 1 turn"
+  }
+ ],
+ "hasp_of_locking": [
+  {
+   "name": "Wizard lock door",
+   "spell": [
+    "Wizard Lock",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "placed on a door; at user's level; unlocks on command"
+  }
+ ],
+ "hasty_barge_of_nyr_dyv": [
+  {
+   "name": "Magical propulsion",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "on command; 2x normal speed, 60 miles/day, unlimited"
+  }
+ ],
+ "hat_of_disguise": [
+  {
+   "name": "Alter appearance",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "facial features into any likeness; appearance only"
+  }
+ ],
+ "hat_of_disguise_1991_card_set": [
+  {
+   "name": "Alter appearance",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "height ±25%, weight ±50%, sex, colors, features; reusable"
+  }
+ ],
+ "hat_of_disguise_iii": [
+  {
+   "name": "Alter appearance",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "height ±25%, weight ±50%, sex, colors, features; reusable"
+  }
+ ],
+ "hat_of_disguise_magic_hat": [
+  {
+   "name": "Disguise (toss hat)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "hat blends in; next round wearer appears as someone else"
+  }
+ ],
+ "headband_of_the_corusk_mountains": [
+  {
+   "name": "White dragon control",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "as potion of white dragon control"
+  }
+ ],
+ "headband_of_the_jotens": [
+  {
+   "name": "Inspire emotion (hill giants)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "courage, fear or anger; up to 12 hill giants; 2d8 turns"
+  }
+ ],
+ "helm_bomb": [
+  {
+   "name": "Activate helm bomb",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; tears ship apart if another helm is on, else self-powered helm"
+  }
+ ],
+ "helm_of_telepathy_1991_card_set": [
+  {
+   "name": "Read thoughts (60 ft)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "must know creature's language; can communicate"
+  },
+  {
+   "name": "Suggestion",
+   "spell": [
+    "Suggestion",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "save modified by Int difference with wearer"
+  }
+ ],
+ "helm_of_teleportation_1991_card_set": [
+  {
+   "name": "Teleport",
+   "spell": [
+    "Teleport",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "self; destination must be known"
+  },
+  {
+   "name": "Repeat teleport spell (wizard)",
+   "spell": [
+    "Teleport",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "memorized teleport reused up to 3x on others, or 6x self"
+  }
+ ],
+ "helm_of_underwater_action_1991_card_set": [
+  {
+   "name": "Globe of air",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "around head until command word spoken again"
+  }
+ ],
+ "helping_hand": [
+  {
+   "name": "Grab and hold",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "grabs next thing touching palm until told to release"
+  }
+ ],
+ "helping_hand_magic_hand": [
+  {
+   "name": "Direct flying hand",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "MV 15, 600 ft; strike 1d2; sees 20 ft; concentration"
+  }
+ ],
+ "hill_seed": [
+  {
+   "name": "Throw hill seed",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use each (1d3 found); 3d10 dmg; range 5 ft per Str point"
+  }
+ ],
+ "hlidskialf": [
+  {
+   "name": "Scrying (crystal ball)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "crystal ball with clairvoyance; unlimited duration"
+  }
+ ],
+ "hold_fast_anchor": [
+  {
+   "name": "Hold fast",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "anchors ship up to 20 tons; water up to 300 ft deep"
+  }
+ ],
+ "holy_banner": [
+  {
+   "name": "Turn undead (12th-level priest)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "commands undead instead if evil-aligned banner"
+  }
+ ],
+ "holy_grail": [
+  {
+   "name": "Create food & water",
+   "spell": [
+    "Create Food & Water",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "as 20th-level caster"
+  }
+ ],
+ "holy_grail_ii": [
+  {
+   "name": "Create food & water",
+   "spell": [
+    "Create Food & Water",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "for all who can see it; worthy knight only"
+  },
+  {
+   "name": "Heal",
+   "spell": [
+    "Heal",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "worthy knight only; as needed"
+  },
+  {
+   "name": "Neutralize poison",
+   "spell": [
+    "Neutralize Poison",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "worthy knight only; as needed"
+  },
+  {
+   "name": "Remove curse",
+   "spell": [
+    "Remove Curse",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "anybody who can see it; worthy knight only"
+  },
+  {
+   "name": "Plant growth",
+   "spell": [
+    "Plant Growth",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "over barren areas it is taken into"
+  }
+ ],
+ "holy_medallion_of_almor": [
+  {
+   "name": "Nausea of violence",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "1 creature within 30 yd; save vs spell; lasts 24 hours"
+  }
+ ],
+ "holy_symbol_of_greyhawk": [
+  {
+   "name": "Bless + protection from evil",
+   "spell": [
+    "Bless",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "combined with protection from evil"
+  }
+ ],
+ "holy_symbol_of_ravenkind_ii": [
+  {
+   "name": "Sunlight flare",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1/week; vs vampires; sunlight for 1d10 rounds"
+  }
+ ],
+ "holy_symbol_of_ravenkind_ii_holy_symbol": [
+  {
+   "name": "Sunlight flare",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1/week; vs vampires; 1d10 rounds, vampires can't move/attack"
+  }
+ ],
+ "honing_stone": [
+  {
+   "name": "Hone weapon",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "Edged weapon permanently gains or loses +1 (table by current bonus)"
+  }
+ ],
+ "hood_of_servitude": [
+  {
+   "name": "Charm flying creature",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Hood placed on creature serves owner; intelligent: save vs spell"
+  }
+ ],
+ "hooded_crown": [
+  {
+   "name": "Levitate",
+   "spell": [
+    "Levitate",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "At will; usable alongside crown spells"
+  },
+  {
+   "name": "Feather fall",
+   "spell": [
+    "Feather Fall",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "At will; usable alongside crown spells"
+  },
+  {
+   "name": "Color spray",
+   "spell": [
+    "Color Spray",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "9th level; 1 crown spell/round, then 3 turns before reuse"
+  },
+  {
+   "name": "Magic missile",
+   "spell": [
+    "Magic Missile",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "9th level; 1 crown spell/round, then 3 turns before reuse"
+  },
+  {
+   "name": "Unseen servant",
+   "spell": [
+    "Unseen Servant",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "9th level; 1 crown spell/round, then 3 turns before reuse"
+  },
+  {
+   "name": "Detect invisibility",
+   "spell": [
+    "Detect Invisibility",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "9th level; 1 crown spell/round, then 3 turns before reuse"
+  },
+  {
+   "name": "ESP",
+   "spell": [
+    "ESP",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "9th level; 1 crown spell/round, then 3 turns before reuse"
+  },
+  {
+   "name": "Know alignment",
+   "spell": [
+    "Know Alignment",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "9th level; 1 crown spell/round, then 3 turns before reuse"
+  },
+  {
+   "name": "Locate object",
+   "spell": [
+    "Locate Object",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "9th level; 1 crown spell/round, then 3 turns before reuse"
+  },
+  {
+   "name": "Minute meteor",
+   "spell": [
+    "Melf's Minute Meteors",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "One meteor per use; 9th level"
+  },
+  {
+   "name": "Nondetection",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "As nondetection spell, 9th level"
+  },
+  {
+   "name": "Tongues",
+   "spell": [
+    "Tongues",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "9th level; 1 crown spell/round, then 3 turns before reuse"
+  },
+  {
+   "name": "Water breathing",
+   "spell": [
+    "Water Breathing",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "9th level; 1 crown spell/round, then 3 turns before reuse"
+  },
+  {
+   "name": "Minor creation",
+   "spell": [
+    "Minor Creation",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "9th level; 1 crown spell/round, then 3 turns before reuse"
+  },
+  {
+   "name": "Remove curse",
+   "spell": [
+    "Remove Curse",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "9th level; 1 crown spell/round, then 3 turns before reuse"
+  },
+  {
+   "name": "Wall of iron",
+   "spell": [
+    "Wall of Iron",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "9th level; 1 crown spell/round, then 3 turns before reuse"
+  },
+  {
+   "name": "Fly",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "At will; only within the mythal"
+  },
+  {
+   "name": "Repulsion",
+   "spell": [
+    "Repulsion",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "14th level; only within the mythal"
+  },
+  {
+   "name": "Delayed blast fireball",
+   "spell": [
+    "Delayed Blast Fireball",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "14th level; only within the mythal"
+  },
+  {
+   "name": "Teleport without error",
+   "spell": [
+    "Teleport Without Error",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "14th level; only within the mythal"
+  }
+ ],
+ "hook_of_adherence": [
+  {
+   "name": "Adhere to surface",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Command word; holds with wizard lock strength; \"dishere\" releases"
+  }
+ ],
+ "hoop_of_the_roller_hoopers": [
+  {
+   "name": "Spin defensive hoop",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "As protection from normal missiles, AC 2; blocks 10 hp magic missile/rd"
+  }
+ ],
+ "horn_bonnet": [
+  {
+   "name": "Giant strength",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Str 19 (+3 hit, +7 dmg) for weapon attacks, 1 turn"
+  }
+ ],
+ "horn_of_amplification": [
+  {
+   "name": "Amplify voice",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "x2 to x10 volume and range; 1% per use to fuse and lose magic"
+  },
+  {
+   "name": "Yell",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "2d10 to all within 5 ft x amplification; save vs petri half; 1/encounter"
+  }
+ ],
+ "horn_of_animal_calls": [
+  {
+   "name": "Animal call",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Mimic any animal to call or frighten it; DM adjudicates"
+  }
+ ],
+ "horn_of_baubles": [
+  {
+   "name": "Spew baubles",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "25 cu ft per level; safe once/hour, else 10% cumulative backfire"
+  }
+ ],
+ "horn_of_bubbles": [
+  {
+   "name": "Cone of bubbles",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Bard only; 30-ft cone, blind 2d10 rds, save vs breath; 5% backfire"
+  }
+ ],
+ "horn_of_command": [
+  {
+   "name": "Suggestion",
+   "spell": [
+    "Suggestion",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "All in 60 ft radius, or one target at -3 save"
+  }
+ ],
+ "horn_of_dolphins": [
+  {
+   "name": "Summon dolphins",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "All dolphins in 10-mile radius come; not controlled; 9 times/week"
+  }
+ ],
+ "horn_of_fog_1991_card_set": [
+  {
+   "name": "Fog cloud",
+   "spell": [
+    "Fog cloud",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "10 cu ft per round blown; lasts 2d4 rds after"
+  }
+ ],
+ "horn_of_fog_ii": [
+  {
+   "name": "Escape monster",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Lets the party escape from a monster"
+  }
+ ],
+ "horn_of_goodness_evil_1991_card_set": [
+  {
+   "name": "Protection from evil (10 ft)",
+   "spell": [
+    "Protection From Evil, 10' Radius",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "10 rds; evil owner gets reverse; neutral owner: no power"
+  }
+ ],
+ "horn_of_plenty": [
+  {
+   "name": "Create food",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Feeds 120 humans and 120 horses; no liquids"
+  }
+ ],
+ "horn_of_signaling": [
+  {
+   "name": "Signal",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Outdoors only; heard 8 miles (24 from a mountaintop)"
+  }
+ ],
+ "horn_of_the_azure_sea": [
+  {
+   "name": "Summon ghost ship",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Once/week, night, open sea; 10 turns; viewers save or fear"
+  }
+ ],
+ "horn_of_the_barrier_peaks": [
+  {
+   "name": "Summon giant eagles",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1d6+6 eagles in 1d4+3 rds; once/week; where eagles dwell"
+  }
+ ],
+ "horn_of_the_gray_waste": [
+  {
+   "name": "Summon tanar'ri",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1d4 lesser or 1 greater, obey 1d6 hours; once per character"
+  }
+ ],
+ "horn_of_the_inner_planes": [
+  {
+   "name": "Elemental cone",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Ethereal Plane only; 60-ft cone; energy types 7d6, save breath half"
+  }
+ ],
+ "horn_of_the_tritons": [
+  {
+   "name": "Calm waters",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "1-mile radius; dispels water elemental or weird; tritons 3/day"
+  },
+  {
+   "name": "Summon sea creatures",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Hippocampi, giant sea horses or sea lions (table); tritons 3/day"
+  },
+  {
+   "name": "Panic marine creatures",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Animal Int or lower flee, save vs spell or -5 to hit 3d6 turns"
+  }
+ ],
+ "horn_of_the_vast_swamp": [
+  {
+   "name": "Summon giant toads",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1d6+6 toads, control 2 rds/level; save or lose 3 Wis per use"
+  }
+ ],
+ "horn_of_uncontrollable_striding_and_springing": [
+  {
+   "name": "Uncontrollable springing",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "Others in 60 ft radius save vs spell or jump madly 1 round"
+  }
+ ],
+ "horn_of_valor": [
+  {
+   "name": "Sound valor",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Allies +2 morale 1d4 turns, rally; foes -1; max 3 per 12 hours"
+  }
+ ],
+ "horn_of_voices": [
+  {
+   "name": "Project voice",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Voice heard clearly up to 1 mile"
+  }
+ ],
+ "horn_of_war": [
+  {
+   "name": "Summon quaggoths",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "10d20 quaggoths in 1d6 turns; once per 3 years; 9th+ level fighter"
+  }
+ ],
  "horned_ring": [
   {
    "name": "Teleport (Undermountain)",
@@ -6463,6 +12904,168 @@
    "effect": "Only within Undermountain; wearer defines arrival area"
   }
  ],
+ "horseshoe_of_fleetness": [
+  {
+   "name": "Double speed",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Shod horse moves at double rate on rider's command"
+  }
+ ],
+ "hourglass_of_fire_and_ice": [
+  {
+   "name": "Invert hourglass",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "Switch fire/cold boost (+1/die, -1 saves) after 6 turns; 1% break"
+  }
+ ],
+ "hourglass_of_seeing": [
+  {
+   "name": "Show vision of the past",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Always the same stored vision; turning glass recharges it"
+  }
+ ],
+ "hover_chariot": [
+  {
+   "name": "Activate flame beast",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Needs control ring; beast's attacks +6d6 fire; AC -3"
+  }
+ ],
+ "hrulgin_s_rope_of_entanglement": [
+  {
+   "name": "Entangle",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Lashes 20 ft forward or 10 ft up; up to 8 man-sized creatures"
+  }
+ ],
+ "hrulgin_s_rope_of_entanglement_magic_rope": [
+  {
+   "name": "Entangle",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Lashes 20 ft forward or 10 ft up; up to 8 man-sized creatures"
+  }
+ ],
+ "hsssthak_s_mirror_of_sight_and_sound": [
+  {
+   "name": "Scry",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "As crystal ball with clairaudience"
+  }
+ ],
+ "hu_i_wing": [
+  {
+   "name": "Vision of the future",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Lit brazier shows an important event of the coming year"
+  }
+ ],
+ "hugrin_s_spice_shaker": [
+  {
+   "name": "Produce spice",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "One ounce of any named spice per shake"
+  }
+ ],
+ "humbaba_s_glaring_eye": [
+  {
+   "name": "Cause disease",
+   "spell": [
+    "Cure Disease",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "As cause disease (reverse); 20th level"
+  },
+  {
+   "name": "Fire breath",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "30x10 ft; damage = user's current hp; save applies"
+  },
+  {
+   "name": "Flesh to stone",
+   "spell": [
+    "Stone to Flesh",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "As flesh to stone (reverse); 20th level"
+  },
+  {
+   "name": "Summon weather",
+   "spell": [
+    "Weather Summoning",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "20th level"
+  }
+ ],
+ "hunting_charm": [
+  {
+   "name": "Find game",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Hunter automatically encounters a game animal"
+  }
+ ],
+ "hymir_s_steaming_cauldron": [
+  {
+   "name": "Create alcohol",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "As create poison, alcohol only, contents of kettle; 20th level"
+  },
+  {
+   "name": "Container",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "6 hours; capacity 1,000 cu ft"
+  },
+  {
+   "name": "Create water",
+   "spell": [
+    "Create Water",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Into the kettle; 20th level"
+  },
+  {
+   "name": "Change tastes",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Affects 40 meals or 20 cu ft"
+  }
+ ],
  "iberc_s_ring": [
   {
    "name": "Double flying speed",
@@ -6470,6 +13073,370 @@
    "chargeCost": null,
    "perDay": 1,
    "effect": "Needs existing flight; up to 10 turns; 3 hp/turn; AC -3 bonus"
+  }
+ ],
+ "ice_boat": [
+  {
+   "name": "Extend ice runners",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "On command over ice or snow; boat moves as if waterborne"
+  }
+ ],
+ "ice_cube": [
+  {
+   "name": "Freeze liquid",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Up to 1,000 cu ft freezes solid; ruins potions and drinks"
+  }
+ ],
+ "icon_of_chemosh": [
+  {
+   "name": "Absorb life force",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Touching a dying creature; body turns to ash; holds one essence"
+  },
+  {
+   "name": "Transfer life force",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Raises a dead body of same race/alignment, fully healed"
+  }
+ ],
+ "icon_of_halav": [
+  {
+   "name": "Animate dead",
+   "spell": [
+    "Animate Dead",
+    "Priest"
+   ],
+   "chargeCost": 50,
+   "perDay": null,
+   "effect": "Cost in power points (310, +20/turn); in shrine; 40th level"
+  },
+  {
+   "name": "Create food",
+   "spell": null,
+   "chargeCost": 35,
+   "perDay": null,
+   "effect": "Power points; in shrine; 40th level"
+  },
+  {
+   "name": "Create water",
+   "spell": [
+    "Create Water",
+    "Priest"
+   ],
+   "chargeCost": 20,
+   "perDay": null,
+   "effect": "Power points; in shrine; 40th level"
+  },
+  {
+   "name": "Cure critical wounds",
+   "spell": [
+    "Cure Critical Wounds",
+    "Priest"
+   ],
+   "chargeCost": 35,
+   "perDay": null,
+   "effect": "Power points; in shrine; 40th level"
+  },
+  {
+   "name": "Magic missile",
+   "spell": [
+    "Magic Missile",
+    "Wizard"
+   ],
+   "chargeCost": 15,
+   "perDay": null,
+   "effect": "Power points; 5 missiles of 1d6+1"
+  },
+  {
+   "name": "Meteor swarm",
+   "spell": [
+    "Meteor Swarm",
+    "Wizard"
+   ],
+   "chargeCost": 100,
+   "perDay": null,
+   "effect": "Power points; in shrine; 40th level"
+  },
+  {
+   "name": "Protection from evil (10 ft)",
+   "spell": [
+    "Protection From Evil, 10' Radius",
+    "Priest"
+   ],
+   "chargeCost": 25,
+   "perDay": null,
+   "effect": "Power points; in shrine; 40th level"
+  },
+  {
+   "name": "Dispel magic",
+   "spell": [
+    "Dispel Magic",
+    "Priest"
+   ],
+   "chargeCost": 55,
+   "perDay": null,
+   "effect": "Power points; in shrine; non-oracle 45% affects user"
+  }
+ ],
+ "icon_of_petra": [
+  {
+   "name": "Create food",
+   "spell": null,
+   "chargeCost": 35,
+   "perDay": null,
+   "effect": "Cost in power points (405, +20/turn); in shrine only"
+  },
+  {
+   "name": "Create water",
+   "spell": [
+    "Create Water",
+    "Priest"
+   ],
+   "chargeCost": 20,
+   "perDay": null,
+   "effect": "Power points; in shrine only"
+  },
+  {
+   "name": "Lightning bolt",
+   "spell": [
+    "Lightning Bolt",
+    "Wizard"
+   ],
+   "chargeCost": 60,
+   "perDay": null,
+   "effect": "Power points; in shrine; non-oracle 50% strikes user"
+  },
+  {
+   "name": "Meteor swarm",
+   "spell": [
+    "Meteor Swarm",
+    "Wizard"
+   ],
+   "chargeCost": 100,
+   "perDay": null,
+   "effect": "Power points; in shrine only"
+  },
+  {
+   "name": "Protection from evil (10 ft)",
+   "spell": [
+    "Protection From Evil, 10' Radius",
+    "Priest"
+   ],
+   "chargeCost": 25,
+   "perDay": null,
+   "effect": "Power points; in shrine only"
+  },
+  {
+   "name": "Raise dead fully",
+   "spell": null,
+   "chargeCost": 85,
+   "perDay": null,
+   "effect": "Power points; auto-raises slain oracle whose body is in shrine"
+  },
+  {
+   "name": "Weather control",
+   "spell": [
+    "Control Weather",
+    "Priest"
+   ],
+   "chargeCost": 80,
+   "perDay": null,
+   "effect": "Power points; in shrine only"
+  }
+ ],
+ "icon_of_the_raven": [
+  {
+   "name": "Cure serious wounds",
+   "spell": [
+    "Cure Serious Wounds",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  },
+  {
+   "name": "Purify food and drink",
+   "spell": [
+    "Purify Food & Drink",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  },
+  {
+   "name": "Bless",
+   "spell": [
+    "Bless",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  }
+ ],
+ "icon_of_the_raven_1993_card_set": [
+  {
+   "name": "Cure serious wounds",
+   "spell": [
+    "Cure Serious Wounds",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  },
+  {
+   "name": "Purify food and drink",
+   "spell": [
+    "Purify Food & Drink",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  },
+  {
+   "name": "Bless",
+   "spell": [
+    "Bless",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  }
+ ],
+ "icon_of_truth": [
+  {
+   "name": "Dispel illusion (30 ft)",
+   "spell": [
+    "Dispel Illusion",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "21st level, 30-ft radius at fixed spot; command word \"Tobril\""
+  }
+ ],
+ "icon_of_truth_ii": [
+  {
+   "name": "Detect lie",
+   "spell": [
+    "Detect Lie",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 6,
+   "effect": "Pulses white for truth, glows red and causes pain for a lie"
+  },
+  {
+   "name": "True seeing",
+   "spell": [
+    "True Seeing",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "Priest only"
+  },
+  {
+   "name": "Dispel illusions (30 ft)",
+   "spell": [
+    "Dispel Illusion",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Priest only; command word \"Tobril\"; 30-ft radius field"
+  }
+ ],
+ "idol_of_lolth": [
+  {
+   "name": "Web",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "As web spell, up to 40 ft from the spinnerets"
+  },
+  {
+   "name": "Frighten spiders",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Cause fear in large and huge spiders"
+  },
+  {
+   "name": "Command giant spiders",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Giant spiders obey for 3-12 rounds"
+  }
+ ],
+ "igraine_s_portrait": [
+  {
+   "name": "Establish rapport",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Telepathy with person depicted; 1 round; unwilling saves vs spell"
+  },
+  {
+   "name": "Contact the dead",
+   "spell": [
+    "Contact Other Plane",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "50% chance; as 9 planes removed; deceased subject"
+  },
+  {
+   "name": "Summon likeness",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Unfinished portrait only: anyone known; once every 2 days"
+  }
+ ],
+ "illag_s_abominable_beacon": [
+  {
+   "name": "Cone of darkness",
+   "spell": [
+    "Darkness, 15' Radius",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "20-ft cone, 20 ft wide; lasts while bearer concentrates"
+  },
+  {
+   "name": "Undead beacon",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Summons undead within 100 yds in 1d4 rds; control as evil priest"
+  }
+ ],
+ "illusory_missiles": [
+  {
+   "name": "Illusory missile",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 use; becomes a usable missile that deals no real damage"
   }
  ],
  "intier_s_ring_of_shooting_stars": [
