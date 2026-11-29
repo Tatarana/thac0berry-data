@@ -53,6 +53,15 @@
    "effect": "Sunlight 120' radius; undead within 40' take 6d6/round; 1d6 turns"
   }
  ],
+ "anything": [
+  {
+   "name": "Duplicate ring function",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Any standard ring; 1 operation or 24 h; 3 uses total, none repeated"
+  }
+ ],
  "anything_wand": [
   {
    "name": "Wand of wonder effect",
@@ -67,6 +76,15 @@
    "chargeCost": null,
    "perDay": null,
    "effect": "Any known wand, each type once; 3 commands total, then drained"
+  }
+ ],
+ "arachnid_control": [
+  {
+   "name": "Control arachnids",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 giant or 10–40 normal, no save; 1 turn, once per hour"
   }
  ],
  "arctor_s_staff_of_swarming_insects": [
@@ -318,6 +336,15 @@
    "effect": "As a dragon breath weapon"
   }
  ],
+ "balloon_of_traveling": [
+  {
+   "name": "Lift and steer balloon",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Command words; carries user +200 lb; 30 ft/rd up/down, 60 ft/rd drift"
+  }
+ ],
  "bample_s_rod_of_distortion": [
   {
    "name": "Distortion",
@@ -451,6 +478,54 @@
    "effect": "As rod of undead rulership; corrupts the user"
   }
  ],
+ "bladeturning": [
+  {
+   "name": "Deflect metal weapon",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "1 attack/round; declare before attack roll; 3d10 charges"
+  }
+ ],
+ "blink_ring": [
+  {
+   "name": "Blink",
+   "spell": [
+    "Blink",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Once per turn"
+  },
+  {
+   "name": "Invisibility",
+   "spell": [
+    "Invisibility",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Once per turn"
+  },
+  {
+   "name": "Mirror image",
+   "spell": [
+    "Mirror Image",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 or 2 images; once per turn"
+  },
+  {
+   "name": "Displacement",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "As cloak of displacement; ends if another power is used"
+  }
+ ],
  "buckler_wand": [
   {
    "name": "Spiked buckler form",
@@ -499,6 +574,102 @@
    "effect": "10' radius globe of semidarkness on staff; 1d4+1 turns"
   }
  ],
+ "corkitron_s_ring_of_human_influence": [
+  {
+   "name": "Suggestion",
+   "spell": [
+    "Suggestion",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  },
+  {
+   "name": "Charm person",
+   "spell": [
+    "Charm Person",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Up to 28 levels/HD charmed"
+  }
+ ],
+ "corkitron_s_ring_of_human_influence_1993_card_set": [
+  {
+   "name": "Suggestion",
+   "spell": [
+    "Suggestion",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  },
+  {
+   "name": "Charm person",
+   "spell": [
+    "Charm Person",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Up to 28 levels/HD charmed"
+  }
+ ],
+ "crius_s_ring": [
+  {
+   "name": "Decrease density",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "At will; as psionic body equilibrium; wearer takes double damage"
+  },
+  {
+   "name": "Missile-deflecting gravity field",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "At will; launched missiles fall short unless they save"
+  },
+  {
+   "name": "Increase density",
+   "spell": [
+    "Stoneskin",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Triple stoneskin (3 attacks); half movement"
+  },
+  {
+   "name": "Reverse gravity",
+   "spell": [
+    "Reverse Gravity",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "As 10th-level wizard"
+  },
+  {
+   "name": "Crushing gravity (40 x 40 ft)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Immobilizes all in area; save vs. spell = slowed instead"
+  }
+ ],
+ "dalamar_s_ring_of_healing": [
+  {
+   "name": "Last-defense healing",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Touch; cures a wound under 6 hp or saves from death at 1 hp; once per PC"
+  }
+ ],
  "dalamar_s_wand_of_lightning": [
   {
    "name": "Lightning bolt",
@@ -534,6 +705,27 @@
    "chargeCost": 1,
    "perDay": null,
    "effect": "Image of nearest drow/drider, 1 turn; 10 miles per charge"
+  }
+ ],
+ "dart_ring": [
+  {
+   "name": "Fire poison dart",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 dmg + poison (death in 2 days, save -4); 30 ft, THAC0 10, 1/turn"
+  }
+ ],
+ "depetrification_ring": [
+  {
+   "name": "Stone to flesh",
+   "spell": [
+    "Stone to Flesh",
+    "Wizard"
+   ],
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "Touch; only magically petrified creatures"
   }
  ],
  "diplomacy_rod_of_furyondy": [
@@ -813,6 +1005,15 @@
    "effect": "60' cube, range 80 yd; 5 dmg/round; min 6 rds, +1 charge/round after"
   }
  ],
+ "flynn_s_ring_of_fire": [
+  {
+   "name": "Fire bolt",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "2d4, 60 ft, once per turn; wizards and elves only"
+  }
+ ],
  "gaff_of_docking": [
   {
    "name": "Dock ship",
@@ -841,6 +1042,31 @@
    "effect": null
   }
  ],
+ "gold_seal_ring_of_al_kalim": [
+  {
+   "name": "Confine efreet",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Efreet must enter container on command; seal with ring to trap it"
+  }
+ ],
+ "golden_ring_of_healing": [
+  {
+   "name": "Cure wounds",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Up to 6 hp; wearer only; wizards only"
+  },
+  {
+   "name": "Save from death",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Heals mortal blow to 1 hp; once per wizard, then never again"
+  }
+ ],
  "gremlin_wand": [
   {
    "name": "Frighten gremlins",
@@ -848,6 +1074,79 @@
    "chargeCost": 1,
    "perDay": null,
    "effect": "30' radius; save vs. wand or flee 1d4 turns, avoid area 1d4+4 weeks"
+  }
+ ],
+ "halaster_s_teleportation_ring": [
+  {
+   "name": "Teleport to Halaster's throne",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Command word; cursed: arrives naked, gear scattered in Undermountain"
+  }
+ ],
+ "horned_ring": [
+  {
+   "name": "Teleport (Undermountain)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Only within Undermountain; wearer defines arrival area"
+  }
+ ],
+ "iberc_s_ring": [
+  {
+   "name": "Double flying speed",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Needs existing flight; up to 10 turns; 3 hp/turn; AC -3 bonus"
+  }
+ ],
+ "intier_s_ring_of_shooting_stars": [
+  {
+   "name": "Ball lightning",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "As ring of shooting stars; night or underground only"
+  },
+  {
+   "name": "Shooting stars",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "As ring of shooting stars; 3 per week; night or underground only"
+  },
+  {
+   "name": "Spark shower",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "As ring of shooting stars; night or underground only"
+  }
+ ],
+ "intier_s_ring_of_shooting_stars_1993_card_set": [
+  {
+   "name": "Ball lightning",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "As ring of shooting stars; night or underground only"
+  },
+  {
+   "name": "Shooting stars",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "As ring of shooting stars; 3 per week; night or underground only"
+  },
+  {
+   "name": "Spark shower",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "As ring of shooting stars; night or underground only"
   }
  ],
  "iron_rod_of_parn": [
@@ -1100,6 +1399,63 @@
    "effect": "Once a month"
   }
  ],
+ "laduguer_s_ring": [
+  {
+   "name": "Protective ring function",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Feather fall, fire res., free action, mind shield, prot. +5, regen, spell turning; 1/day each, 6 turns"
+  }
+ ],
+ "lanolin_s_ring_of_power": [
+  {
+   "name": "Etherealness",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Wearer and gear, as armor of etherealness; own 1d6 charges"
+  },
+  {
+   "name": "Strength",
+   "spell": [
+    "Strength",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "As 12th-level wizard; own 1d6 charges"
+  },
+  {
+   "name": "Charm monster",
+   "spell": [
+    "Charm Monster",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "As 12th-level wizard; own 1d6 charges"
+  }
+ ],
+ "lantern_ring": [
+  {
+   "name": "Dancing light",
+   "spell": [
+    "Dancing Lights",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Single globe, moved and dimmed by will"
+  },
+  {
+   "name": "Beacon",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Shaft of sunlight into the sky, 2 hours; outdoors only"
+  }
+ ],
  "lightning_rod": [
   {
    "name": "Lightning bolt",
@@ -1110,6 +1466,42 @@
    "chargeCost": null,
    "perDay": 3,
    "effect": "2d6 per bolt; wizards only"
+  }
+ ],
+ "lore_ring": [
+  {
+   "name": "Legend lore",
+   "spell": [
+    "Legend Lore",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Once per week; 4 turns concentration; 5% ring vanishes per use"
+  },
+  {
+   "name": "Stone tell",
+   "spell": [
+    "Stone Tell",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Once per week; touch stone; 5% ring vanishes per use"
+  },
+  {
+   "name": "Reveal runes and dweomers (10 ft)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Symbols, hidden runes, strong magic glow; 5% ring vanishes"
+  },
+  {
+   "name": "Sensitivity to psychic impressions",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Once per week; 40% chance to work; as psionic power"
   }
  ],
  "magical_quarterstaff": [
@@ -1152,6 +1544,15 @@
    "chargeCost": null,
    "perDay": null,
    "effect": "Shrinks a hostile creature to 10% of normal size"
+  }
+ ],
+ "message_ring": [
+  {
+   "name": "Record message",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "1-minute message, replayed 3 times on command word"
   }
  ],
  "mirandos_s_staff_of_insect_command": [
@@ -1451,6 +1852,88 @@
    "effect": "Within 3 mi; jungle: 2d6 elephants, 1d4 triceratops; obey 4d6 turns"
   }
  ],
+ "mud_ring": [
+  {
+   "name": "Meld into stone",
+   "spell": [
+    "Meld Into Stone",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "14th level; max 5 ring functions/day; 2% plane shift"
+  },
+  {
+   "name": "Water breathing",
+   "spell": [
+    "Water Breathing",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "14th level; max 5 ring functions/day; 2% plane shift"
+  },
+  {
+   "name": "Stone shape",
+   "spell": [
+    "Stone Shape",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "14th level; max 5 ring functions/day; 2% plane shift"
+  },
+  {
+   "name": "Earthquake",
+   "spell": [
+    "Earthquake",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Once a month, 14th level; ring dormant 2 days after"
+  },
+  {
+   "name": "Transmute rock to mud",
+   "spell": [
+    "Transmute Rock to Mud",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Or reverse; twice a week, 12th level"
+  },
+  {
+   "name": "Transmute water to dust",
+   "spell": [
+    "Transmute Water to Dust",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Or reverse; once a week, 12th level"
+  },
+  {
+   "name": "Conjure earth or water elemental",
+   "spell": [
+    "Conjure Elemental",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "8 HD earth or water elemental; once a week"
+  },
+  {
+   "name": "Airy water",
+   "spell": [
+    "Airy Water",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "12th level; max 5 ring functions/day; 2% plane shift"
+  }
+ ],
  "mystic_wand": [
   {
    "name": "Sword of light",
@@ -1491,6 +1974,24 @@
    "chargeCost": 1,
    "perDay": null,
    "effect": "15 ft cone; 1 charge per round; save vs wand (none if touched)"
+  }
+ ],
+ "noora_s_ring_of_djinn_summoning": [
+  {
+   "name": "Summon genie (Akmed)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Tasked artist genie, master weaver"
+  }
+ ],
+ "noora_s_ring_of_djinn_summoning_1993_card_set": [
+  {
+   "name": "Summon genie (Akmed)",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Tasked artist genie, master weaver"
   }
  ],
  "oberon_s_staff": [
@@ -1535,6 +2036,7 @@
    "effect": "Stores 12 spells of the user's choice"
   }
  ],
+ "onyx_ring_of_negative_plane_protection": [],
  "orgel_s_wand_of_earth_passage": [
   {
    "name": "Earth passage",
@@ -1632,6 +2134,73 @@
    "effect": "5 charges for this power; 1,000 ft, save vs petri or fear 1d10 rds"
   }
  ],
+ "poison_baloon": [
+  {
+   "name": "Poison gas burst",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Single use; 10 ft radius; save vs. poison or die (save up to -8)"
+  }
+ ],
+ "pyros_s_ring_of_spell_storing": [
+  {
+   "name": "Detect magic",
+   "spell": [
+    "Detect Magic",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Stored spell; one use until stored again"
+  },
+  {
+   "name": "Teleport",
+   "spell": [
+    "Teleport",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Stored spell; one use until stored again"
+  },
+  {
+   "name": "Stored fire spell",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Any Elemental Fire spell stored in the third slot"
+  }
+ ],
+ "pyros_s_ring_of_spell_storing_1993_card_set": [
+  {
+   "name": "Detect magic",
+   "spell": [
+    "Detect Magic",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Stored spell; one use until stored again"
+  },
+  {
+   "name": "Teleport",
+   "spell": [
+    "Teleport",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Stored spell; one use until stored again"
+  },
+  {
+   "name": "Stored fire spell",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Any Elemental Fire spell stored in the third slot"
+  }
+ ],
  "ranike": [
   {
    "name": "Ranike smoke cloud",
@@ -1701,6 +2270,1794 @@
    "chargeCost": 3,
    "perDay": null,
    "effect": "+1 charge per round after the first; up to 1,000 lb"
+  }
+ ],
+ "ring_of_animal_control": [
+  {
+   "name": "Control animals",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1d6 normal animals or 1 giant; no save; concentration; once per turn"
+  }
+ ],
+ "ring_of_animal_friendship": [
+  {
+   "name": "Animal friendship",
+   "spell": [
+    "Animal Friendship",
+    "Priest"
+   ],
+   "chargeCost": 0,
+   "perDay": null,
+   "effect": "Animals within 10 ft; 12 HD (druid 24, ranger 18); 6th level"
+  },
+  {
+   "name": "Animal guardians",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "Befriended animals guard and protect the wearer"
+  }
+ ],
+ "ring_of_animal_magnetism": [],
+ "ring_of_appearance": [
+  {
+   "name": "Slimmer appearance",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "Look 5–10% lighter; 1 hour"
+  }
+ ],
+ "ring_of_aquatic_depth_location": [
+  {
+   "name": "Sense water depth",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "In water: also reveals nearest land above the waterline"
+  }
+ ],
+ "ring_of_avian_control": [
+  {
+   "name": "Control birds",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Up to 40 HD of birds (Int 4 or less); 1 hour; concentration"
+  }
+ ],
+ "ring_of_blinking": [
+  {
+   "name": "Blink",
+   "spell": [
+    "Blink",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "6 rounds; then inactive for 1 hour"
+  }
+ ],
+ "ring_of_blinking_1991_card_set": [
+  {
+   "name": "Blink",
+   "spell": [
+    "Blink",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "6 rounds; then inactive for 6 turns"
+  }
+ ],
+ "ring_of_burbul": [
+  {
+   "name": "Fly",
+   "spell": [
+    "Fly",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "20% chance; must be fed metal; 10% risk of contrariness"
+  },
+  {
+   "name": "Invisibility",
+   "spell": [
+    "Invisibility",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "20% chance; must be fed metal; 10% risk of contrariness"
+  },
+  {
+   "name": "Levitation",
+   "spell": [
+    "Levitate",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "20% chance; must be fed metal; 10% risk of contrariness"
+  },
+  {
+   "name": "Shocking grasp",
+   "spell": [
+    "Shocking Grasp",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "20% chance; must be fed metal; 10% risk of contrariness"
+  },
+  {
+   "name": "Spell turning",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "As ring of spell turning; 20% chance; must be fed metal"
+  },
+  {
+   "name": "Strength",
+   "spell": [
+    "Strength",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "20% chance; must be fed metal; 10% risk of contrariness"
+  }
+ ],
+ "ring_of_cantrips": [
+  {
+   "name": "Cantrip",
+   "spell": [
+    "Cantrip",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1d4+4 effects per day; wizard or bard only; lasts while concentrating"
+  }
+ ],
+ "ring_of_cirulon": [
+  {
+   "name": "Healing touch",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Single use; heals wounds under 6 hp fully, or dying to 1 hp"
+  }
+ ],
+ "ring_of_clairaudience": [
+  {
+   "name": "Clairaudience",
+   "spell": [
+    "Clairaudience",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Via detached amethyst: hears 60 ft around it, 1 mile; 1 turn; recharge"
+  }
+ ],
+ "ring_of_cloaked_wizardry_and_invisibility": [
+  {
+   "name": "Invisibility",
+   "spell": [
+    "Invisibility",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "As ring of invisibility; undetectable even by detect magic"
+  }
+ ],
+ "ring_of_command": [
+  {
+   "name": "Command",
+   "spell": [
+    "Command",
+    "Priest"
+   ],
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "1 charge per round in effect"
+  },
+  {
+   "name": "Charm person",
+   "spell": [
+    "Charm Person",
+    "Wizard"
+   ],
+   "chargeCost": 2,
+   "perDay": null,
+   "effect": "+1 charge per extra day maintained"
+  },
+  {
+   "name": "Suggestion",
+   "spell": [
+    "Suggestion",
+    "Wizard"
+   ],
+   "chargeCost": 2,
+   "perDay": null,
+   "effect": "1 hour; +1 charge per extra hour"
+  }
+ ],
+ "ring_of_disguise": [
+  {
+   "name": "Alter self",
+   "spell": [
+    "Alter Self",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "Appearance only; 1 turn per change"
+  }
+ ],
+ "ring_of_distraction": [
+  {
+   "name": "Distracting flash",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 5,
+   "effect": "One foe within 60 ft: -4 to attacks this round (-2 if saves)"
+  }
+ ],
+ "ring_of_djinni_summoning_1991_card_set": [
+  {
+   "name": "Summon djinni",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Rub ring; djinni arrives next round and serves; ring dies with it"
+  }
+ ],
+ "ring_of_eelix": [
+  {
+   "name": "Boost caster level",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "+2 levels for spellcasting; 1 hour; wizard only"
+  }
+ ],
+ "ring_of_eelix_ii": [
+  {
+   "name": "Armor of light",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Weightless armor equal to chain mail; unlimited duration"
+  }
+ ],
+ "ring_of_elemental_metamorphosis": [
+  {
+   "name": "Elemental form",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Become elemental of ring's type; 1d4+1 turns; +1d12 hp on return"
+  }
+ ],
+ "ring_of_energy": [
+  {
+   "name": "Energy beam",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 4,
+   "effect": "60 ft; 4d6 (to 20 ft) down to 1d6 (41–60 ft); save negates; living only"
+  }
+ ],
+ "ring_of_esp": [
+  {
+   "name": "ESP",
+   "spell": [
+    "ESP",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "Up to 1 turn per use"
+  }
+ ],
+ "ring_of_famulus": [
+  {
+   "name": "Teleport without error",
+   "spell": [
+    "Teleport Without Error",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": null
+  },
+  {
+   "name": "Cause serious wounds",
+   "spell": [
+    "Cure Serious Wounds",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "As cause serious wounds (reverse), by touch"
+  }
+ ],
+ "ring_of_fashion": [
+  {
+   "name": "Conjure clothing",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Any clothing, AC 10 (1 in 10 rings: padded, AC 8); no metal armor"
+  }
+ ],
+ "ring_of_fire_starting": [
+  {
+   "name": "Start fire",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Touch combustible; it saves vs. spell or ignites; unlimited uses"
+  }
+ ],
+ "ring_of_flying": [
+  {
+   "name": "Fly",
+   "spell": [
+    "Fly",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Up to 2 cumulative hours per day; carries 600 lb"
+  },
+  {
+   "name": "Feather fall",
+   "spell": [
+    "Feather Fall",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Cast at 12th level"
+  }
+ ],
+ "ring_of_free_action_1991_card_set": [],
+ "ring_of_gargoyles": [
+  {
+   "name": "Summon gargoyles",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1–2 at a time, each once/day; 6 total; costs wearer 1d6+1 hp"
+  },
+  {
+   "name": "Repel gargoyles",
+   "spell": [
+    "Repulsion",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "gargoyles/margoyles only, no save, 6 rounds; costs 1d6+1 hp"
+  }
+ ],
+ "ring_of_gax": [
+  {
+   "name": "Fly",
+   "spell": [
+    "Fly",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": null
+  },
+  {
+   "name": "Wizard eye",
+   "spell": [
+    "Wizard Eye",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": null
+  },
+  {
+   "name": "Detect traps and secret doors",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": null
+  },
+  {
+   "name": "Conjure elemental or genie",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "one elemental, djinni, efreeti or invisible stalker"
+  },
+  {
+   "name": "Power word, stun",
+   "spell": [
+    "Power Word, Stun",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  },
+  {
+   "name": "Finger of death",
+   "spell": [
+    "Finger of Death",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "no saving throw"
+  }
+ ],
+ "ring_of_gaxx": [
+  {
+   "name": "Stoneskin",
+   "spell": [
+    "Stoneskin",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": null
+  },
+  {
+   "name": "Invisibility",
+   "spell": [
+    "Invisibility",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  }
+ ],
+ "ring_of_genie_summoning": [
+  {
+   "name": "Summon genie",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "rub ring; type rolled; serves until slain, then ring is nonmagical"
+  }
+ ],
+ "ring_of_glyphs": [
+  {
+   "name": "Stored glyph",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1d4+1 predetermined glyphs, each once; rechargeable; priest only"
+  }
+ ],
+ "ring_of_human_control": [
+  {
+   "name": "Human control",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "as potion of human control; lasts until canceled or dispelled"
+  }
+ ],
+ "ring_of_human_influence_1991_card_set": [
+  {
+   "name": "Suggestion",
+   "spell": [
+    "Suggestion",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "humans/humanoids; +3 initiative penalty"
+  },
+  {
+   "name": "Charm person",
+   "spell": [
+    "Charm Person",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "up to 21 levels/HD of humans/humanoids; +3 initiative"
+  }
+ ],
+ "ring_of_icebolts": [
+  {
+   "name": "Icebolt",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "2d6, 100 ft, save vs. wands for half; 3d10 charges, no recharge"
+  }
+ ],
+ "ring_of_impersonation": [
+  {
+   "name": "Disguise",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "as hat of disguise; ends if ring removed"
+  }
+ ],
+ "ring_of_invisibility_1991_card_set": [
+  {
+   "name": "Invisibility",
+   "spell": [
+    "Invisibility",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "at will; up to 24 hours; 10% of rings add inaudibility"
+  }
+ ],
+ "ring_of_invulnerability": [
+  {
+   "name": "Minor globe of invulnerability",
+   "spell": [
+    "Minor Globe of Invulnerability",
+    "Wizard"
+   ],
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "1 turn; 20 charges, rechargeable"
+  }
+ ],
+ "ring_of_izmur": [
+  {
+   "name": "Time stop",
+   "spell": [
+    "Time Stop",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "10 uses total; 15 ft radius, save vs. wand negates"
+  }
+ ],
+ "ring_of_jolting": [
+  {
+   "name": "Stunning beam",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "100 ft, stun 3d4 rds (save: 1d4); 3 uses, 1/round, rechargeable"
+  }
+ ],
+ "ring_of_jumping_1991_card_set": [
+  {
+   "name": "Jump",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 4,
+   "effect": "30 ft forward, 10 ft backward or straight up"
+  }
+ ],
+ "ring_of_kings": [
+  {
+   "name": "Stored spells",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "as ring of many spells storing; any spells placed by user"
+  },
+  {
+   "name": "Call creature rulers",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "opens gates to rulers of creatures; they assist (as rod of rulership)"
+  }
+ ],
+ "ring_of_light": [
+  {
+   "name": "Continual light",
+   "spell": [
+    "Continual Light",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "dispellable only by a priest of 9th level or higher"
+  }
+ ],
+ "ring_of_lighting": [
+  {
+   "name": "Fire-starting stone",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 10,
+   "effect": "ignites flammables on touch; 1d4/round to anyone touching it"
+  }
+ ],
+ "ring_of_limited_telepathy": [
+  {
+   "name": "Telepathy with paired ring",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "only with other ring's wearer; 2,000 miles, same plane"
+  },
+  {
+   "name": "Locate partner in distress",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 turn of concentration; only when partner in dire need"
+  }
+ ],
+ "ring_of_liquid_identification": [
+  {
+   "name": "Identify liquid",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "pass within 1 inch of 4+ oz of liquid; stone changes color"
+  }
+ ],
+ "ring_of_lolth": [
+  {
+   "name": "Spider climb",
+   "spell": [
+    "Spider Climb",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "at will"
+  },
+  {
+   "name": "Web",
+   "spell": [
+    "Web",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "double size; once per turn"
+  },
+  {
+   "name": "Stones to spiders",
+   "spell": [
+    "Sticks to Snakes",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "6 stones become venomous large spiders for 12 rounds"
+  },
+  {
+   "name": "Detect enemies",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "as wand of enemy detection"
+  },
+  {
+   "name": "Charm arachnids",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "all arachnids within 120 ft; no save if wearer is drow"
+  },
+  {
+   "name": "Phase shift",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "as phase spider; +3 to surprise"
+  }
+ ],
+ "ring_of_lycanthropy": [
+  {
+   "name": "Werecreature form",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "1 turn; separate hp; 1% cumulative chance per use of permanence"
+  }
+ ],
+ "ring_of_magic_detection": [
+  {
+   "name": "See magic",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "1d4 turns per charge; recharged by absorbing detect magic"
+  }
+ ],
+ "ring_of_mammal_control_1991_card_set": [
+  {
+   "name": "Control mammals",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "up to 30 HD of mammals Int 4 or less; full concentration"
+  }
+ ],
+ "ring_of_many_wishes": [
+  {
+   "name": "Wish",
+   "spell": [
+    "Wish",
+    "Wizard"
+   ],
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "unknown number of charges left"
+  }
+ ],
+ "ring_of_materialization": [
+  {
+   "name": "Materialize",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "from Border Ethereal/Astral color pool into nearby plane until removed"
+  }
+ ],
+ "ring_of_memory": [
+  {
+   "name": "Recall spell",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "relearn a spell cast within 1 turn; max spell level rolled"
+  }
+ ],
+ "ring_of_night": [
+  {
+   "name": "Extra hit points",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "+10 hp for 20 rounds, lost first"
+  },
+  {
+   "name": "Burning hands",
+   "spell": [
+    "Burning Hands",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "16th level"
+  },
+  {
+   "name": "Magic missile",
+   "spell": [
+    "Magic Missile",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "16th level"
+  }
+ ],
+ "ring_of_paraelemental_command": [
+  {
+   "name": "Charm paraelemental",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Instead of protection; save at -2; if it fails, protection is lost"
+  },
+  {
+   "name": "Ice storm (Ice ring)",
+   "spell": [
+    "Ice Storm",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "Ice ring only; 12th level"
+  },
+  {
+   "name": "Wall of ice (Ice ring)",
+   "spell": [
+    "Wall of Ice",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "Ice ring only; 12th level"
+  },
+  {
+   "name": "Freezing sphere (Ice ring)",
+   "spell": [
+    "Otiluke's Freezing Sphere",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Ice ring only; once per week; 12th level"
+  },
+  {
+   "name": "Burning hands (Magma ring)",
+   "spell": [
+    "Burning Hands",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Magma ring only; once per turn; 12th level"
+  },
+  {
+   "name": "Affect normal fires (Magma ring)",
+   "spell": [
+    "Affect Normal Fires",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Magma ring only; once per turn; 12th level"
+  },
+  {
+   "name": "Flaming sphere (Magma ring)",
+   "spell": [
+    "Flaming Sphere",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "Magma ring only; 12th level"
+  },
+  {
+   "name": "Grease (Ooze ring)",
+   "spell": [
+    "Grease",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Ooze ring only; once per turn; 12th level"
+  },
+  {
+   "name": "Melt (Ooze ring)",
+   "spell": [
+    "Melt",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Ooze ring only; once per hour; 12th level"
+  },
+  {
+   "name": "Rock to mud (Ooze ring)",
+   "spell": [
+    "Transmute Rock to Mud",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "Ooze ring only; 12th level"
+  },
+  {
+   "name": "Wall of fire (Smoke ring)",
+   "spell": [
+    "Wall of Fire",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Smoke ring only; once per hour; 12th level"
+  },
+  {
+   "name": "Fog cloud (Smoke ring)",
+   "spell": [
+    "Fog cloud",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "Smoke ring only; 12th level"
+  },
+  {
+   "name": "Solid fog (Smoke ring)",
+   "spell": [
+    "Solid Fog",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Smoke ring only; once per week; 12th level"
+  }
+ ],
+ "ring_of_phantom_form": [
+  {
+   "name": "Phantom form",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "At will; intangible (hit only by +1 weapons); move 15' through gaps"
+  }
+ ],
+ "ring_of_plant_control": [
+  {
+   "name": "Plant control",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "As potion of plant control; lasts while concentrating"
+  }
+ ],
+ "ring_of_plant_control_ii": [
+  {
+   "name": "Plant control",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Animate/control plants in 10'x10' area, 60 ft range; concentration"
+  }
+ ],
+ "ring_of_plant_control_iii": [
+  {
+   "name": "Plant control",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "As ring of mammal control, but plants and vegetable monsters"
+  },
+  {
+   "name": "Entangle",
+   "spell": [
+    "Entangle",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": null
+  }
+ ],
+ "ring_of_projection_i": [
+  {
+   "name": "Project image",
+   "spell": [
+    "Project Image",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Once per hour; lasts up to 5 rounds"
+  }
+ ],
+ "ring_of_projection_ii": [
+  {
+   "name": "Project image",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Illusion of wearer up to 60 yd; once per hour; up to 5 rounds"
+  }
+ ],
+ "ring_of_protection_from_the_elements": [],
+ "ring_of_protection_from_undead": [
+  {
+   "name": "Ward off undead",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "No undead can strike wearer this round; declare before attack"
+  }
+ ],
+ "ring_of_quasielemental_command": [
+  {
+   "name": "Charm quasielemental",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Instead of protection; save at -2; if it fails, protection is lost"
+  },
+  {
+   "name": "Pass without trace (Ash ring)",
+   "spell": [
+    "Pass Without Trace",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Ash ring only; once per hour; 12th level"
+  },
+  {
+   "name": "Detect invisibility (Ash ring)",
+   "spell": [
+    "Detect Invisibility",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Ash ring only; once per hour; 12th level"
+  },
+  {
+   "name": "Dust devil (Dust ring)",
+   "spell": [
+    "Dust Devil",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Dust ring only; 12th level"
+  },
+  {
+   "name": "Transmute water to dust (Dust ring)",
+   "spell": [
+    "Transmute Water to Dust",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Dust ring only; 12th level"
+  },
+  {
+   "name": "Shocking grasp (Lightning ring)",
+   "spell": [
+    "Shocking Grasp",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Lightning ring only; once per turn; 12th level"
+  },
+  {
+   "name": "Lightning bolt (Lightning ring)",
+   "spell": [
+    "Lightning Bolt",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Lightning ring only; four times a week; 12th level"
+  },
+  {
+   "name": "Transmute metal to wood (Mineral ring)",
+   "spell": [
+    "Transmute Metal to Wood",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Mineral ring only; 12th level"
+  },
+  {
+   "name": "Wall of stone (Mineral ring)",
+   "spell": [
+    "Wall of Stone",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Mineral ring only; 12th level"
+  },
+  {
+   "name": "Rainbow pattern (Radiance ring)",
+   "spell": [
+    "Rainbow Pattern",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Radiance ring only; once per hour; 12th level"
+  },
+  {
+   "name": "Sunray (Radiance ring)",
+   "spell": [
+    "Sunray",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Radiance ring only; twice a week; 12th level"
+  },
+  {
+   "name": "Irritation (Salts ring)",
+   "spell": [
+    "Irritation",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "Salts ring only; 12th level"
+  },
+  {
+   "name": "Preserve (Salts ring)",
+   "spell": [
+    "Preserve",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "Salts ring only; 12th level"
+  },
+  {
+   "name": "Melt (Steam ring)",
+   "spell": [
+    "Melt",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Steam ring only; once per turn; 12th level"
+  },
+  {
+   "name": "Fog cloud (Steam ring)",
+   "spell": [
+    "Fog cloud",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 2,
+   "effect": "Steam ring only; 12th level"
+  },
+  {
+   "name": "Unseen servant (Vacuum ring)",
+   "spell": [
+    "Unseen Servant",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Vacuum ring only; 12th level"
+  },
+  {
+   "name": "Negative plane protection (Vacuum ring)",
+   "spell": [
+    "Negative Plane Protection",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Vacuum ring only; four times a week; 12th level"
+  }
+ ],
+ "ring_of_quick_action": [
+  {
+   "name": "Gain initiative",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "Automatic initiative; mental command at start of melee round"
+  }
+ ],
+ "ring_of_quickness": [
+  {
+   "name": "Haste",
+   "spell": [
+    "Haste",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Self only; 1 turn; no aging; by command"
+  }
+ ],
+ "ring_of_randomness": [
+  {
+   "name": "Random priest power",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "Power by 1d100 table; 12th level; cursed: 50% reversed effect"
+  }
+ ],
+ "ring_of_range_extension": [
+  {
+   "name": "Extend spell range",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "+1x normal range per charge; not range 0/touch; 2d20 charges"
+  }
+ ],
+ "ring_of_readiness": [
+  {
+   "name": "Summon attached item",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Item with large ring within 10 mi appears; word before initiative"
+  }
+ ],
+ "ring_of_remedies": [
+  {
+   "name": "Cure blindness",
+   "spell": [
+    "Cure Blindness",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "One remedy per day in total (shared); touch; 25th level"
+  },
+  {
+   "name": "Cure disease",
+   "spell": [
+    "Cure Disease",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "One remedy per day in total (shared); touch; 25th level"
+  },
+  {
+   "name": "Remove curse",
+   "spell": [
+    "Remove Curse",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "One remedy per day in total (shared); touch; 25th level"
+  },
+  {
+   "name": "Neutralize poison",
+   "spell": [
+    "Neutralize Poison",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "One remedy per day in total (shared); touch; 25th level"
+  }
+ ],
+ "ring_of_reversion": [
+  {
+   "name": "Reversion",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Priest only; strike body: restore souls (<50 mi) or revert shapechanger"
+  }
+ ],
+ "ring_of_reversion_1992_card_set": [
+  {
+   "name": "Reversion",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Touch: revert shapechanger/polymorph or undo transpossession (<50 mi)"
+  }
+ ],
+ "ring_of_reversion_ii": [
+  {
+   "name": "Reversion",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Priest only; touch: revert shapechanger or undo transpossession; no save"
+  }
+ ],
+ "ring_of_reversion_iii": [
+  {
+   "name": "Reversion",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Touch: revert shapechanger/polymorph or undo transpossession (<50 mi)"
+  }
+ ],
+ "ring_of_rhyming": [
+  {
+   "name": "Rhyming speech",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Speak in rhyming couplets; up to 3 hours per day"
+  }
+ ],
+ "ring_of_safety": [
+  {
+   "name": "Change fate",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Turn a failed save into a success; 1d4 uses, then disintegrates"
+  }
+ ],
+ "ring_of_seeing": [
+  {
+   "name": "True seeing",
+   "spell": [
+    "True Seeing",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Lasts 3 turns; any class"
+  }
+ ],
+ "ring_of_shape_changing": [
+  {
+   "name": "Shape change",
+   "spell": [
+    "Shape Change",
+    "Wizard"
+   ],
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "Revert free; 2% per shape of becoming permanent"
+  }
+ ],
+ "ring_of_shapechanging": [
+  {
+   "name": "Animal form",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "One specific animal form; gear abandoned; Wis checks if prolonged"
+  }
+ ],
+ "ring_of_shocking_grasp_1991_card_set": [
+  {
+   "name": "Shocking grasp",
+   "spell": [
+    "Shocking Grasp",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Touch attack 1d8+6; after 3 discharges inert for 1 turn"
+  }
+ ],
+ "ring_of_silence": [
+  {
+   "name": "Silent movement",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "As boots of elvenkind; voice heard only within 10 ft; up to 1 hour"
+  },
+  {
+   "name": "Sound protection",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "No sound reaches wearer (immune to sonic magic); up to 1 hour"
+  }
+ ],
+ "ring_of_silence_ii": [
+  {
+   "name": "Silence 15' radius",
+   "spell": [
+    "Silence, 15' Radius",
+    "Priest"
+   ],
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "Centered on wearer; 1d4 rounds per charge"
+  }
+ ],
+ "ring_of_spellbattle": [
+  {
+   "name": "Dispel or redirect spell",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "1 cast spell/round within 120'; new target saves at -2"
+  }
+ ],
+ "ring_of_stone": [
+  {
+   "name": "Flesh to stone",
+   "spell": [
+    "Stone to Flesh",
+    "Wizard"
+   ],
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "As flesh to stone (reverse); touch; first 3 uses only"
+  },
+  {
+   "name": "Stone shape",
+   "spell": [
+    "Stone Shape",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "15 cubic ft; after the 3 charges; -50 gp ring value per use"
+  }
+ ],
+ "ring_of_survival": [
+  {
+   "name": "No food or drink",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "No food or drink needed for 24 hours"
+  },
+  {
+   "name": "No air",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "Survive without air; 1 charge per hour"
+  }
+ ],
+ "ring_of_teleportation": [
+  {
+   "name": "Teleport to gem",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "To within 5' of the spindle gem; no safe spot: 4 charges, no effect"
+  }
+ ],
+ "ring_of_the_comet": [
+  {
+   "name": "Summon comet steed",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "Charge spent even on failure; steed saves vs. magic; one mission"
+  }
+ ],
+ "ring_of_the_eagle": [
+  {
+   "name": "Giant eagle form",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "At will; unlimited duration; fails below half hp; fly 12 h"
+  }
+ ],
+ "ring_of_the_ear": [
+  {
+   "name": "Clairaudience",
+   "spell": [
+    "Clairaudience",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "Ring placed on a surface: hear within 60'; listener up to 120 yds"
+  }
+ ],
+ "ring_of_the_grasshopper": [
+  {
+   "name": "Jump",
+   "spell": [
+    "Jump",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Once per turn; uses/day = Strength score; wearer up to 250 lb"
+  }
+ ],
+ "ring_of_the_hierophant": [
+  {
+   "name": "Elemental form",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Once a week; 12 HD elemental of ring's plane, up to 6 turns; druid"
+  },
+  {
+   "name": "Stone shape",
+   "spell": [
+    "Stone Shape",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Earth hierophant ring only; 17th level"
+  },
+  {
+   "name": "Flame walk",
+   "spell": [
+    "Flame Walk",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Fire hierophant ring only; 18th level"
+  },
+  {
+   "name": "Water walk",
+   "spell": [
+    "Water Walk",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Water hierophant ring only; 19th level"
+  },
+  {
+   "name": "Air walk",
+   "spell": [
+    "Air Walk",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Air hierophant ring only; 20th level"
+  }
+ ],
+ "ring_of_the_holy_slayer": [
+  {
+   "name": "Suicide toxin",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Command word; wearer saves at -4 or dies, can't be raised; single use"
+  }
+ ],
+ "ring_of_the_little_people": [
+  {
+   "name": "Reduce",
+   "spell": [
+    "Enlarge",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "As reduce (reverse), to 6–24 in; cast with improved invisibility, 6 turns"
+  },
+  {
+   "name": "Improved invisibility",
+   "spell": [
+    "Improved Invisibility",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Cast with reduce in the same round (same daily use); 6 turns"
+  }
+ ],
+ "ring_of_the_necromancer": [
+  {
+   "name": "Protection from undead",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Once a week; as scroll of protection from undead; worn 1 week first"
+  },
+  {
+   "name": "Undead control",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "As potion of undead control, no save; neutral/evil wizard or priest"
+  },
+  {
+   "name": "Animate dead",
+   "spell": [
+    "Animate Dead",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Once a week; neutral/evil wizard or priest only"
+  },
+  {
+   "name": "Summon undead",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Once a month; any one undead (not lich) for 1 day; needs sacrifice"
+  }
+ ],
+ "ring_of_the_phoenix": [
+  {
+   "name": "Affect normal fires",
+   "spell": [
+    "Affect Normal Fires",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": "Only after phoenix rebirth; 12th level"
+  },
+  {
+   "name": "Fireball",
+   "spell": [
+    "Fireball",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Only after phoenix rebirth; 12th level"
+  },
+  {
+   "name": "Pyrotechnics",
+   "spell": [
+    "Pyrotechnics",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Only after phoenix rebirth; 12th level"
+  },
+  {
+   "name": "Wall of fire",
+   "spell": [
+    "Wall of Fire",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Once a week; only after phoenix rebirth; 12th level"
+  }
+ ],
+ "ring_of_the_pomarj": [
+  {
+   "name": "Gather humanoid horde",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "3 times a year; evil only; goblins/ogres/orcs by XP; Wild Coast"
+  }
+ ],
+ "ring_of_the_valiant": [
+  {
+   "name": "Form weapon",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Any proficient melee weapon +2; holy avenger for a paladin"
+  }
+ ],
+ "ring_of_the_vizier": [
+  {
+   "name": "Recorded message",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Command word; creator's face speaks a fixed 1-minute message"
+  },
+  {
+   "name": "Stored spell",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "One spell of 5th level or less, 10 uses; cast at level 1d6+14"
+  }
+ ],
+ "ring_of_thunder": [
+  {
+   "name": "Lightning burst",
+   "spell": null,
+   "chargeCost": 1,
+   "perDay": null,
+   "effect": "10d6/round (save half) to all in 10' radius; 1 charge lasts 1 turn"
+  }
+ ],
+ "ring_of_trobriand": [
+  {
+   "name": "Command scaladar",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Mental contact and command within 100' (master ring 500')"
+  }
+ ],
+ "ring_of_truth_ii": [
+  {
+   "name": "True seeing",
+   "spell": [
+    "True Seeing",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 3,
+   "effect": null
+  }
+ ],
+ "ring_of_vapors": [
+  {
+   "name": "Fly",
+   "spell": [
+    "Fly",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "At will (120 yds); 16th level"
+  },
+  {
+   "name": "Stinking cloud",
+   "spell": [
+    "Stinking Cloud",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "16th level"
+  },
+  {
+   "name": "Obscurement",
+   "spell": [
+    "Obscurement",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "16th level"
+  },
+  {
+   "name": "Wind walk",
+   "spell": [
+    "Wind Walk",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "3 times a week; 16th level"
+  },
+  {
+   "name": "Wind wall",
+   "spell": [
+    "Wind Wall",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "3 times a week; 16th level"
+  },
+  {
+   "name": "Aerial servant",
+   "spell": [
+    "Aerial Servant",
+    "Priest"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Twice a week; 16th level"
+  },
+  {
+   "name": "Cloudkill",
+   "spell": [
+    "Cloudkill",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Once a week; 16th level"
+  },
+  {
+   "name": "Summon air aid",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Once a month; djinni/8 HD air elemental/mihstu by alignment, 4d4 rds"
+  }
+ ],
+ "ring_of_weakness": [
+  {
+   "name": "Invisibility",
+   "spell": [
+    "Invisibility",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "At will; doubles the Str/Con drain while used"
+  }
+ ],
+ "ring_of_x_ray_vision": [
+  {
+   "name": "X-ray vision",
+   "spell": [
+    "X-Ray Vision",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "20 ft; more than once per 6 turns drains 1 Con"
   }
  ],
  "robin_goodfellow_s_wand": [
@@ -2432,6 +4789,15 @@
    "effect": "2 random wand of wonder effects at once (10%: 3)"
   }
  ],
+ "saurian_ring": [
+  {
+   "name": "Invisibility",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "On wearing; ends on attack or spell; can resume next turn"
+  }
+ ],
  "scant_wand_of_storms": [
   {
    "name": "Wall of fog",
@@ -2500,6 +4866,18 @@
    "effect": "Touch rod to stone; golem serves for the whole day"
   }
  ],
+ "serten_s_spell_immunity_ring": [
+  {
+   "name": "Serten's spell immunity",
+   "spell": [
+    "Serten's Spell Immunity",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": 1,
+   "effect": "Duration 18 turns; can be shared as per the spell"
+  }
+ ],
  "shadowstaff": [
   {
    "name": "Shield",
@@ -2520,6 +4898,30 @@
    "chargeCost": null,
    "perDay": 1,
    "effect": null
+  }
+ ],
+ "sherry_s_ring_of_animal_friendship": [
+  {
+   "name": "Animal friendship",
+   "spell": [
+    "Animal Friendship",
+    "Priest"
+   ],
+   "chargeCost": 0,
+   "perDay": null,
+   "effect": "Animals within 10 ft; 24 HD (druid); befriended animals can be spoken to"
+  }
+ ],
+ "sherry_s_ring_of_animal_friendship_1992_card_set": [
+  {
+   "name": "Animal friendship",
+   "spell": [
+    "Animal Friendship",
+    "Priest"
+   ],
+   "chargeCost": 0,
+   "perDay": null,
+   "effect": "Animals within 10 ft; 24 HD (druid); befriended animals can be spoken to"
   }
  ],
  "shou_hsing_s_walking_stick": [
@@ -2556,6 +4958,15 @@
    "chargeCost": null,
    "perDay": null,
    "effect": "On command after a hit; save vs spell; man-size or smaller, 1d4 turns"
+  }
+ ],
+ "soap_balloon": [
+  {
+   "name": "Blinding spray",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Burst: 10' range, save vs. wands or blinded 1 turn; single use"
   }
  ],
  "staff_of_an_element": [
@@ -6341,6 +8752,15 @@
    "effect": "break staff: 8 dmg per remaining charge, 30 ft, save half"
   }
  ],
+ "tasslehoff_s_magic_mouse_ring": [
+  {
+   "name": "Mouse form",
+   "spell": null,
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Putting it on turns wearer into a white mouse; revert at will"
+  }
+ ],
  "the_lion_wand": [
   {
    "name": "Command great cats",
@@ -6636,6 +9056,30 @@
    "chargeCost": null,
    "perDay": null,
    "effect": "100 ft, always hits, 4d8; save vs. paralysis or blind 1d10 rounds"
+  }
+ ],
+ "varlo_s_ring_of_feather_falling": [
+  {
+   "name": "Feather fall",
+   "spell": [
+    "Feather Fall",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Twist ring: 10' cube, all within 5'; can stay aloft 5 rounds"
+  }
+ ],
+ "varlo_s_ring_of_feather_falling_1992_card_set": [
+  {
+   "name": "Feather fall",
+   "spell": [
+    "Feather Fall",
+    "Wizard"
+   ],
+   "chargeCost": null,
+   "perDay": null,
+   "effect": "Twist ring: 10' cube, all within 5'; can stay aloft 5 rounds"
   }
  ],
  "wand_of_a_wonder": [
