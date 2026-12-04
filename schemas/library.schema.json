@@ -2199,6 +2199,21 @@
             "$ref": "#/$defs/PsionicUse"
           },
           "description": "Registro de usos (PSPs gastos), para o XP sugerido do relatório da sessão."
+        },
+        "edition": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "original",
+                "revised"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Versão dos poderes: original (CPsiH / Deck of Psionic Powers) ou revised (Skills & Powers); ausente = original."
         }
       }
     },
