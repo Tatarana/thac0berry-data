@@ -2772,6 +2772,32 @@
         "psionicStrengthPoints": {
           "type": "integer",
           "description": "PSP do wild talent — bem menor que um Psionicist de verdade (CPsiH: \"the minimum number of PSPs necessary to use the power once\" + 4x o custo de manutenção se o poder puder ser mantido; +4 PSP a cada nível novo depois)."
+        },
+        "pspCurrent": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "PSPs atuais do wild talent; ausente/null = cheio — feito primeiro na web."
+        },
+        "edition": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "original",
+                "revised"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Versão dos poderes: original (CPsiH / Deck) ou revised (Skills & Powers); ausente = original — feito primeiro na web."
         }
       }
     },
