@@ -949,6 +949,206 @@
   ]
  },
  {
+  "id": "bear",
+  "name": "Bear",
+  "aliases": [
+   "Bear, Black",
+   "Bear, Brown",
+   "Bear, Cave",
+   "Bear, Polar",
+   "Black Bear",
+   "Brown Bear",
+   "Cave Bear",
+   "Polar Bear"
+  ],
+  "collection": "Monstrous Manual Core",
+  "sources": [
+   {
+    "book": "Monstrous Manual (2140)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Black",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {
+     "climateTerrain": "Temperate land",
+     "frequency": "Common",
+     "organization": "Family",
+     "activityCycle": "Day",
+     "diet": "Omnivore",
+     "intelligence": "Semi- (2-4)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-3",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "3+3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "3",
+     "damage": "1-3/1-3/1-6",
+     "specialAttacks": "Hug",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M (6'+ tall)",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "175",
+      "value": 175
+     }
+    }
+   },
+   {
+    "name": "Brown",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {
+     "climateTerrain": "Temperate land",
+     "frequency": "Uncommon",
+     "organization": "Family",
+     "activityCycle": "Day",
+     "diet": "Omnivore",
+     "intelligence": "Semi- (2-4)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-6",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "5+5",
+      "value": 5
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "3",
+     "damage": "1-6/1-6/1-8",
+     "specialAttacks": "Hug",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "L (9'+ tall)",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "420",
+      "value": 420
+     }
+    }
+   },
+   {
+    "name": "Cave",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {
+     "climateTerrain": "Any land",
+     "frequency": "Uncommon",
+     "organization": "Family",
+     "activityCycle": "Day",
+     "diet": "Omnivore",
+     "intelligence": "Semi- (2-4)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "6+6",
+      "value": 6
+     },
+     "thac0": {
+      "text": "13",
+      "value": 13
+     },
+     "attacks": "3",
+     "damage": "1- 8/1-8/1-12",
+     "specialAttacks": "Hug",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "H (12'+ tall)",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "650",
+      "value": 650
+     }
+    }
+   },
+   {
+    "name": "Polar",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {
+     "climateTerrain": "Any cold",
+     "frequency": "Rare",
+     "organization": "Family",
+     "activityCycle": "Day",
+     "diet": "Omnivore",
+     "intelligence": "Semi- (2-4)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-6",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "12, Sw 9",
+     "hitDice": {
+      "text": "8+8",
+      "value": 8
+     },
+     "thac0": {
+      "text": "11",
+      "value": 11
+     },
+     "attacks": "3",
+     "damage": "1-10/1-10/2-12",
+     "specialAttacks": "Hug",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "H (14'+ tall)",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "1,400",
+      "value": 1400
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "Bears are, in general, large and powerful animals which are found throughout the world's temperate and cooler climates.",
+   "sections": {
+    "combat": "Although black bears are usually not aggressive, they are able fighters when pressed. If a black bear scores a paw hit with an 18 or better it also hugs for 2-8 (2d4) points of additional damage.",
+    "habitatSociety": "All bears have excellent senses of hearing and smell but rather poor eyesight. The size shown is an average for the variety and larger individuals will, of course, be correspondingly more powerful.\n\nOne common misconception people hold about bears is that they hibernate during the winter. In fact, they sleep most of the time, but their metabolism does not slow down, and they often wake up and leave their lairs during warm spells.\n\nBears live in small family groups. Female bears are very protective of their young, and more than one individual has been badly injured when taunting or playing with seemingly harmless bear cubs.",
+    "ecology": "All of these ursoids are omnivorous, although the gigantic cave bear tends towards a diet of meat.\n\nBears are fairly intelligent animals that can be trained to perform in a variety of ways, particularly if captured as cubs. Bears can thus be found dancing in circuses or accompanying mountain men in the wilderness."
+   },
+   "fullText": "A rather common omnivorous mammal, bears tend to avoid humans unless provoked. Exceptions to this rule can be a most unfortunate occurrence.\n\nBears are, in general, large and powerful animals which are found throughout the world's temperate and cooler climates. With dense fur protecting them from the elements and powerful claws protecting them from other animals, bears are the true rulers of the animal kingdom in the areas where they live.\n\nThe so-called black bear actually ranges in color from black to light brown. It is smaller than the brown bear and the most widespread species by far.\n\n## Combat\n\nAlthough black bears are usually not aggressive, they are able fighters when pressed. If a black bear scores a paw hit with an 18 or better it also hugs for 2-8 (2d4) points of additional damage.\n\n## Habitat/Society\n\nAll bears have excellent senses of hearing and smell but rather poor eyesight. The size shown is an average for the variety and larger individuals will, of course, be correspondingly more powerful.\n\nOne common misconception people hold about bears is that they hibernate during the winter. In fact, they sleep most of the time, but their metabolism does not slow down, and they often wake up and leave their lairs during warm spells.\n\nBears live in small family groups. Female bears are very protective of their young, and more than one individual has been badly injured when taunting or playing with seemingly harmless bear cubs.\n\n## Ecology\n\nAll of these ursoids are omnivorous, although the gigantic cave bear tends towards a diet of meat.\n\nBears are fairly intelligent animals that can be trained to perform in a variety of ways, particularly if captured as cubs. Bears can thus be found dancing in circuses or accompanying mountain men in the wilderness.\n\n## Brown Bear\n\nThe brown bear, of which the infamous grizzly is the most well known variety, is a bear of very aggressive disposition. Brown bears are more carnivorous than their smaller cousins, the black bears. The grizzly in particular will often bring down large game such as deer and elk.\n\nBrown bears are aggressive hunters. If a brown bear scores a paw hit with a roll of 18 or better it will also hug for 2-12 (2d6) points of additional damage. Brown bears will continue to fight for 1-4 melee rounds after reaching 0 to -8 hit points. At -9 or fewer hit points, they are killed immediately.\n\n## Cave Bear\n\nCave bears are quite aggressive, willing to attack well-armed parties without provocation. If a cave bear scores a paw hit with an 18 or better it also hugs for 2-16 (2d8) points of additional damage. Cave bears will continue to fight for 1-4 melee rounds after reaching 0 to -8 hit points. At -9 or fewer hit points, they are killed immediately.\n\n## Polar Bear\n\nThese powerful swimmers feed mostly on marine animals. A paw hit of 18 or better indicates a \"hug\", which inflicts 3-18 (3d6) points of additional damage. These aggressive animals will fight for 2-5 rounds after being brought to 0 to -12 hit points, but beyond that they will die instantly."
+  },
+  "categories": [
+   "Creatures",
+   "Monstrous Manual Creatures"
+  ]
+ },
+ {
   "id": "behir",
   "name": "Behir",
   "aliases": [],
@@ -4505,6 +4705,210 @@
   ]
  },
  {
+  "id": "elephant",
+  "name": "Elephant",
+  "aliases": [
+   "Elephant, African",
+   "Elephant, Mammoth",
+   "Elephant, Mastadon",
+   "Elephant, Oliphant",
+   "Mammoth",
+   "Mastodon",
+   "Oliphant"
+  ],
+  "collection": "Monstrous Manual Core",
+  "sources": [
+   {
+    "book": "Monstrous Manual (2140)",
+    "page": null
+   },
+   {
+    "book": "MC2 Monstrous Compendium Volume One (2102)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Elephant (African)",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume One (2102)",
+    "ecology": {
+     "climateTerrain": "Subtropical to tropical jungle and plains",
+     "frequency": "Common",
+     "organization": "Herd",
+     "activityCycle": "Dawn, dusk, early morning and evening",
+     "diet": "Herbivore",
+     "intelligence": "Semi- (2-4)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-12",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "11",
+      "value": 11
+     },
+     "thac0": {
+      "text": "9",
+      "value": 9
+     },
+     "attacks": "5",
+     "damage": "2-16/2-16/\n2-12/2-12/2-12",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "L (11' tall)",
+     "morale": "Unsteady (7)",
+     "xp": {
+      "text": "4,000",
+      "value": 4000
+     }
+    }
+   },
+   {
+    "name": "Mammoth",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume One (2102)",
+    "ecology": {
+     "climateTerrain": "Subarctic plains",
+     "frequency": "Very rare (Common)",
+     "organization": "Herd",
+     "activityCycle": "Day",
+     "diet": "Herbivore",
+     "intelligence": "Semi- (2-4)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-12",
+     "armorClass": {
+      "text": "5",
+      "value": 5
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "13",
+      "value": 13
+     },
+     "thac0": {
+      "text": "7",
+      "value": 7
+     },
+     "attacks": "5",
+     "damage": "3-18/3-18/\n2-16/2-12/2-12",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "L to H (10-14' tall)",
+     "morale": "Unsteady (7)",
+     "xp": {
+      "text": "6,000",
+      "value": 6000
+     }
+    }
+   },
+   {
+    "name": "Mastodon",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume One (2102)",
+    "ecology": {
+     "climateTerrain": "Subarctic plains",
+     "frequency": "Very rare (Common)",
+     "organization": "Herd",
+     "activityCycle": "Any",
+     "diet": "Herbivore",
+     "intelligence": "Semi- (2-4)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-12",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "12",
+      "value": 12
+     },
+     "thac0": {
+      "text": "9",
+      "value": 9
+     },
+     "attacks": "5",
+     "damage": "2-16/2-16/\n2-12/2-12/2-12",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "L (10' tall)",
+     "morale": "Unsteady (7)",
+     "xp": {
+      "text": "5,000",
+      "value": 5000
+     }
+    }
+   },
+   {
+    "name": "Oliphant",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume One (2102)",
+    "ecology": {
+     "climateTerrain": "Temperate to subartic plains and tundra",
+     "frequency": "Rare",
+     "organization": "Herd",
+     "activityCycle": "Day",
+     "diet": "Herbivore",
+     "intelligence": "Low (5-7)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-8",
+     "armorClass": {
+      "text": "4",
+      "value": 4
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "8+4 (10+5)",
+      "value": 8
+     },
+     "thac0": {
+      "text": "8+4 HD: 1110+5 HD: 9",
+      "value": null
+     },
+     "attacks": "4",
+     "damage": "3-12/3-12/\n3-12/3-12",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "L (8-10' tall)",
+     "morale": "8+4 HD: Unsteady (7)\n10+5 HD: Average (10)",
+     "xp": {
+      "text": "8+4 HD: 2,000\n10+5 HD: 4,000",
+      "value": null
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "An elephant can make up to five attacks at one time in a battle.",
+   "sections": {
+    "combat": "An elephant can make up to five attacks at one time in a battle. It can do stabbing damage of 2-16 points (2d8) with each of its two tusks; constricting damage of 2-12 points with its trunk; and 2-12 points of trampling damage with each of its front feet. No single opponent can be subject to more than two of these attacks at any one time. However, the elephant can battle up to six man-sized opponents at one time.\n\nCreatures larger than ogre-sized are not subject to the elephant's trunk attack. Also, an elephant will never attempt to grasp anything that might harm its trunk – like an object covered with sharp spikes. Elephants greatly fear fire.",
+    "habitatSociety": "Elephants are peaceful herbivores that travel in a herd. The herd is made up of both male and female elephants, as well as their young. If a herd of 10 or more elephants is encountered, there will be 1-4 young, from 20% to 70% mature, with the group. In the herd, a clear hierarchy exists, with the older males in a clear position of dominance.\n\nOccasionally, an older male elephant will be beaten by a rival in the herd. The defeated elephant must then leave the group, at which point it becomes a violent “rogue”. Rogue elephants encountered alone are 90% likely to attack, and will have no fewer than 6 hit points per hit die.",
+    "ecology": "Elephants are commonly captured when young and trained. They make good beasts of burden, but are often used in warfare as mounts and living battering rams, as well.\n\nElephant tusks are worth 100 to 600 hundred gold pieces each, or about 4 gp per pound. In areas heavily populated by elephants, a substantial trade in this ivory will be common."
+   },
+   "fullText": "Elephants have thick, baggy hides, covered with sparse and very coarse tufts of gray hair. The elephant's most renowned feature is its trunk, which it uses as a grasping limb.\n\n## Combat\n\nAn elephant can make up to five attacks at one time in a battle. It can do stabbing damage of 2-16 points (2d8) with each of its two tusks; constricting damage of 2-12 points with its trunk; and 2-12 points of trampling damage with each of its front feet. No single opponent can be subject to more than two of these attacks at any one time. However, the elephant can battle up to six man-sized opponents at one time.\n\nCreatures larger than ogre-sized are not subject to the elephant's trunk attack. Also, an elephant will never attempt to grasp anything that might harm its trunk – like an object covered with sharp spikes. Elephants greatly fear fire.\n\n## Habitat/Society\n\nElephants are peaceful herbivores that travel in a herd. The herd is made up of both male and female elephants, as well as their young. If a herd of 10 or more elephants is encountered, there will be 1-4 young, from 20% to 70% mature, with the group. In the herd, a clear hierarchy exists, with the older males in a clear position of dominance.\n\nOccasionally, an older male elephant will be beaten by a rival in the herd. The defeated elephant must then leave the group, at which point it becomes a violent “rogue”. Rogue elephants encountered alone are 90% likely to attack, and will have no fewer than 6 hit points per hit die.\n\n## Ecology\n\nElephants are commonly captured when young and trained. They make good beasts of burden, but are often used in warfare as mounts and living battering rams, as well.\n\nElephant tusks are worth 100 to 600 hundred gold pieces each, or about 4 gp per pound. In areas heavily populated by elephants, a substantial trade in this ivory will be common.\n\n## Mammoth\n\nThis ancestor of the elephant was common during the Pleistocene era. Mammoths are covered with thicker, woolier hair than the modern elephant, and they are considerably larger.\n\nMammoths are much more aggressive than elephants and will attack with less provocation. Because they are heavier, a mammoth's tusks are worth 50% more than an elephant's. Mammoths are rare when encountered outside of a Pleistocene campaign, and will only be found in subarctic plains.\n\n## Mastodon\n\nLike the mammoth, the mastodon is an ancestor of the elephant that was common in the Pleistocene era, when they roamed from subarctic to tropical plains. They are larger than the modern elephant, hairier, and somewhat greater in length. Encountered outside of a Pleistocene campaign, mastodons are rare, and found only in subarctic plains.\n\n## Oliphant\n\nThe oliphant is a modern-day mastadon, with shaggy hair and tusks that curve down. The oliphant's trunk is too short to be used in combat. This limits the number of man-sized opponents an oliphant can attack at one time to four. Oliphants are more intelligent than elephants and do not share its cousins' unreasoning fear of fire. They are also very aggressive, and when properly trained and fed, oliphants grow to greater bulk (10+5 Hit Dice) than their wild counterparts. These trained oliphants are excellent for combat duty and have a morale of 10. An oliphant's tusks are worth 100 to 400 gold pieces each, or about 4 gp per pound, but are smaller than an elephant's."
+  },
+  "categories": [
+   "Creatures",
+   "Monstrous Manual Creatures",
+   "Compendium Volume One Creatures"
+  ]
+ },
+ {
   "id": "elf",
   "name": "Elf",
   "aliases": [
@@ -6503,6 +6907,321 @@
   ]
  },
  {
+  "id": "giant_mammal",
+  "name": "Giant Mammal",
+  "aliases": [
+   "Giant Badger",
+   "Giant Beaver",
+   "Giant Boar",
+   "Giant Hyena",
+   "Giant Otter",
+   "Giant Porcupine",
+   "Giant badger",
+   "Giant, Badger",
+   "Giant, Beaver",
+   "Giant, Boar",
+   "Giant, Hyena",
+   "Giant, Otter",
+   "Giant, Porcupine",
+   "Giant, Skunk",
+   "Giant, Weasel",
+   "Giant, Wolverine",
+   "Hyenodon",
+   "Large Badger",
+   "Mammal, Giant",
+   "Mammal, Giant, Badger",
+   "Mammal, Giant, Beaver",
+   "Mammal, Giant, Boar",
+   "Mammal, Giant, Hyena",
+   "Mammal, Giant, Otter",
+   "Mammal, Giant, Porcupine",
+   "Mammal, Giant, Skunk",
+   "Mammal, Giant, Weasel",
+   "Mammal, Giant, Wolverine",
+   "Mammal, Small, Otter, Giant",
+   "Otter, Giant"
+  ],
+  "collection": "Monstrous Manual Core",
+  "sources": [
+   {
+    "book": "Monstrous Manual (2140)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Badger, giant",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "2-5",
+     "armorClass": {
+      "text": "4",
+      "value": 4
+     },
+     "movement": "6, Br 3",
+     "hitDice": {
+      "text": "3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "3",
+     "damage": "1d3/1d3/1d6",
+     "specialAttacks": "Nil",
+     "morale": "Steady (11-12)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    }
+   },
+   {
+    "name": "Beaver, giant",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "4-40",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "6, Sw 12",
+     "hitDice": {
+      "text": "4",
+      "value": 4
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1",
+     "damage": "4d4",
+     "specialAttacks": "Nil",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "120",
+      "value": 120
+     }
+    }
+   },
+   {
+    "name": "Boar, giant",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "2-8",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "7",
+      "value": 7
+     },
+     "thac0": {
+      "text": "13",
+      "value": 13
+     },
+     "attacks": "1",
+     "damage": "3d6",
+     "specialAttacks": "Special",
+     "morale": "Steady (11-12)",
+     "xp": {
+      "text": "650",
+      "value": 650
+     }
+    }
+   },
+   {
+    "name": "Hyena (hyenodon)",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "2-8",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "5",
+      "value": 5
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "1",
+     "damage": "3d4",
+     "specialAttacks": "Nil",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "175",
+      "value": 175
+     }
+    }
+   },
+   {
+    "name": "Porcupine, giant",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "5",
+      "value": 5
+     },
+     "movement": "6",
+     "hitDice": {
+      "text": "6",
+      "value": 6
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "1",
+     "damage": "3d6",
+     "specialAttacks": "Nil",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "650",
+      "value": 650
+     }
+    }
+   },
+   {
+    "name": "Otter, giant",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "2-5",
+     "armorClass": {
+      "text": "5",
+      "value": 5
+     },
+     "movement": "9, Sw 18",
+     "hitDice": {
+      "text": "5",
+      "value": 5
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "1",
+     "damage": "2d4",
+     "specialAttacks": "Shoot quills",
+     "morale": "Unsteady (5-7)",
+     "xp": {
+      "text": "175",
+      "value": 175
+     }
+    }
+   },
+   {
+    "name": "Skunk, giant",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "9",
+     "hitDice": {
+      "text": "5",
+      "value": 5
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "1",
+     "damage": "1d6",
+     "specialAttacks": "Musk",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "420",
+      "value": 420
+     }
+    }
+   },
+   {
+    "name": "Weasel, giant",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "14",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "3+3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1",
+     "damage": "2d6",
+     "specialAttacks": "Drain blood",
+     "morale": "Elite (13-14)",
+     "xp": {
+      "text": "175",
+      "value": 175
+     }
+    }
+   },
+   {
+    "name": "Wolverine, giant",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "4",
+      "value": 4
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "4+4",
+      "value": 4
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "3",
+     "damage": "1d4+1/1d4+1/2d4",
+     "specialAttacks": "+4 to hit, musk, intelligence",
+     "morale": "Elite (13-14)",
+     "xp": {
+      "text": "975",
+      "value": 975
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "These semi-intelligent, burrowing mammals are typical solitary. Their speed accounts for their high armor class rating.",
+   "sections": {},
+   "fullText": "## Badger, Giant\n\nThese semi-intelligent, burrowing mammals are typical solitary. Their speed accounts for their high armor class rating. They are fierce fighters and will staunchly defend their territory. If more than one is encountered, it will be a mated pair (and young). Giant badgers are sometimes found as guard animals in gnomes' lairs (20% chance for 3 to 12 giant badgers in a lair). Giant badgers grow to twice the size of their smaller cousins (to size M).\n\n## Beaver, Giant\n\nThese docile animals, of low to average Intelligence, are about 6 feet long when fully grown (size M). They normally flee any attack, but will fight fiercely if cornerad or if their huge lodge is attacked. They live in a lake created by their vast dam, and in its center is their lodge, a veritable castle of mud and logs with walls not less than 5 feet thick. The entire community live in this single dwelling, and when the alarm is sounded (a tail slap in the water), all beavers rush to this place to defend it and the young. For every adult, there will be a young one. Giant beavers sometimes trade, and if coins or other valuables are offered, they can sometimes be persuaded to undertake the building of dam-like constructions if there is water near the building site for them to work from. They prize highly certain bark and tender twigs, notably birch, aspen, and willow.\n\n## Boar, Giant\n\nThis large prehistoric forerunner of the wild boar has animal intelligence and is very aggressive. An adult stands about 5 feet at the shoulder. If three or more are encountered, there is a 25% chance for 1 to 4 young (2 to 6 HD, Dmg 1d4,1d4+1,1d6+1,2d4, or 3d4). Boars and sows fight equally, and will fight for 1 to 4 rounds after reaching 0 to -10 hit points, dying immediately at -11 or less hit points.\n\n## Hyena, Giant (Hyenodon)\n\nThese prehistoric pack animals dwell on warm plains. They are large hunter/scavengers with very strong jaws and are aggressive if hungry. They have animal intelligence. Gnolls sometimes use giant hyenas as guard animals (20% chance for 2 to 12 hyenadons in a lair).\n\n## Otter, Giant\n\nThese large creatures dwell in lakes and rivers. They are semi-intelligent and basically non-aggressive, but if threatened or cornered they can fight fiercely. Giant otters love to play – sliding and tag are favorite pastimes. If such play is in progress when they are encountered, these creatures might panic horses, overturn wagons, accidently break carts, etc. In water, similar danger exists with regard to boats and other small craft.\n\nIf discovered in their lair (10% chance), there will always be 5 others – 2 adults and 3 young (40%-70% grown). The parent animals will always attack in this case. The young will defend themselves.\n\n## Porcupine, Giant\n\nGiant porcupines are found primarily in wooded areas. They are stupid (even for animal intelllgence) and non-aggressive, but if threatened, they are able to defend themselves with ease. These large creatures view any approach within 30 feet as a threat. The creature's main defense is its ability to shoot 1 to 8 quills from its tail, up to 30 feet, each inflicting 1d4 points of damage. Also, as the quills are 3 feet long, any attacker coming within 6 feet of the creature will suffer damage from 1 to 4 quills as a result of the giant porcupine's defensive movements. There is no practical limit to the number of quills available to the porcupine. The mature can also bite with some effect, but only in the most desperate defense (10% chance per round of biting when the creature is more than 50% damaged).\n\n## Skunk, Giant\n\nGiant skunks are forest-dwelling omnivores, not adverse to raiding human camps for food. These man-sized creatures will react to any serious threat by backing towards the foe, and if the other creature does not quickly get beyond 60 feet distant, the giant skunk will release a spray of vile musk in a cloud 20 feet wide by 20 feet high by 60 feet long. Any creature in the area failing a saving throw vs. poison will be blinded for 1 to 8 hours. In any event, the musk causes the creature to retreat a full move and lose 50% of both Strength and Dexterity due to nausea for 2 to 8 turns. Further, any creature touched by the skunk's musk will have a disgusting stench. Other creatures will shun it. All cloth material will rot and become useless, including magical garb that fails a saving throw vs. acid. Creatures and non-cloth garments and equipment must be washed and aired for several days to be completely free of the stench. Giant skunks have animal intelligence.\n\n## Weasel, Giant\n\nGiant weasels hunt prey aggressively, and will attack until destroyed. They favor woodlands, but also roam subterranean places. They have animal intelligence and are man-sized. In addition to its bite, the giant weasel drains blood, for on the melee round after it successfully bites, it does not release its prey, but instead sucks the blood from the victim at a rate of 2d6 points of damage per round.\n\nIf taken before half-grown, and carefully trained, giant weasels can sometimes (25%) be used as hunting animals and guards. When encountered in the lair (15%), there will be 4 or more giant weasels – 2 parents and the rest young from 10% to 80% mature. The young also attack, inflicting damage appropriate to their development.\n\n## Wolverine, Giant\n\nGiant wolverines inhabit only colder regions. They are vicious, destructive carnivores that kill wantonly. Bears and wolves respect these creatures' ferocity. Their speed is partially responsible for their high armor class, and their ferocity gives their attack rolls a +4 bonus. An opponent to the rear can be squirted with its disgusting musk, which acts like that of a giant skunk (see above).\n\nA giant wolverine will purposefully destroy food or human goods of any sort by spraying musk upon the unwanted items. Although only semi-intelligent in most things, the giant wolverine is exceptionally intelligent with regard to hunting and combat."
+  },
+  "categories": [
+   "Creatures",
+   "Monstrous Manual Creatures"
+  ]
+ },
+ {
   "id": "giant_slug",
   "name": "Giant Slug",
   "aliases": [
@@ -7347,6 +8066,425 @@
    "Creatures",
    "Monstrous Manual Creatures",
    "Compendium Volume Two Creatures"
+  ]
+ },
+ {
+  "id": "great_cat",
+  "name": "Great Cat",
+  "aliases": [
+   "Cat, Great",
+   "Cat, Great, Cheetah",
+   "Cat, Great, Giant Lynx",
+   "Cat, Great, Jaguar",
+   "Cat, Great, Leopard",
+   "Cat, Great, Lion",
+   "Cat, Great, Lion, Mountain",
+   "Cat, Great, Lion, Spotted",
+   "Cat, Great, Smilodon",
+   "Cat, Great, Tiger, Wild",
+   "Cheetah",
+   "Giant Lynx",
+   "Jaguar",
+   "Leopard",
+   "Lion",
+   "Lion, Mountain",
+   "Lion, Spotted",
+   "Mountain Lion",
+   "Panther",
+   "Sabre-Toothed Tiger",
+   "Smilodon",
+   "Spotted Lion",
+   "Tiger",
+   "Tiger, Wild",
+   "Wild Tiger"
+  ],
+  "collection": "Monstrous Manual Core",
+  "sources": [
+   {
+    "book": "Monstrous Manual (2140)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Cheetah",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {
+     "climateTerrain": "Warm plains and grasslands",
+     "frequency": "Uncommon",
+     "organization": "Family group",
+     "activityCycle": "Day",
+     "diet": "Carnivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-4",
+     "armorClass": {
+      "text": "5",
+      "value": 5
+     },
+     "movement": "15, sprint 45",
+     "hitDice": {
+      "text": "3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "3",
+     "damage": "1-2/1-2/1-8",
+     "specialAttacks": "Rear claws\n1-2 each",
+     "specialDefenses": "Surprised\nonly on a 1",
+     "magicResistance": "Nil",
+     "size": "M (4-4½' long)",
+     "morale": "Average\n(8-10)",
+     "xp": {
+      "text": "175",
+      "value": 175
+     }
+    }
+   },
+   {
+    "name": "Jaguar",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {
+     "climateTerrain": "Tropical jungle",
+     "frequency": "Uncommon",
+     "organization": "Solitary",
+     "activityCycle": "Any",
+     "diet": "Carnivore",
+     "intelligence": "Semi- (2-4)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "4+1",
+      "value": 4
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "3",
+     "damage": "1-3/1-3/1-8",
+     "specialAttacks": "Rear claws\n2-5 (1d4+1) each",
+     "specialDefenses": "Surprised\nonly on a 1",
+     "magicResistance": "Nil",
+     "size": "L (5-6' long)",
+     "morale": "Average\n(8-10)",
+     "xp": {
+      "text": "420",
+      "value": 420
+     }
+    }
+   },
+   {
+    "name": "Leopard",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {
+     "climateTerrain": "Tropical jungle or forest",
+     "frequency": "Uncommon",
+     "organization": "Solitary",
+     "activityCycle": "Any",
+     "diet": "Carnivore",
+     "intelligence": "Semi- (2-4)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "3+2",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "3",
+     "damage": "1-3/1-3/1-6",
+     "specialAttacks": "Rear claws\n1-4 each",
+     "specialDefenses": "Surprised\nonly on a 1",
+     "magicResistance": "Nil",
+     "size": "M (4-4½' long)",
+     "morale": "Average\n(8-10)",
+     "xp": {
+      "text": "270",
+      "value": 270
+     }
+    }
+   },
+   {
+    "name": "Common Lion",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {
+     "climateTerrain": "Warm plains and grasslands",
+     "frequency": "Uncommon",
+     "organization": "Pride",
+     "activityCycle": "Day",
+     "diet": "Carnivore",
+     "intelligence": "Semi- (2-4)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "2-12 (2d6)",
+     "armorClass": {
+      "text": "5/6",
+      "value": null
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "5+2",
+      "value": 5
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "3",
+     "damage": "1-4/1-4/1-10",
+     "specialAttacks": "Rear claws\n2-7 (1d6+1) each",
+     "specialDefenses": "Surprised\nonly on a 1",
+     "magicResistance": "Nil",
+     "size": "M (4½-6½' long)",
+     "morale": "Average\n(8-10)",
+     "xp": {
+      "text": "650",
+      "value": 650
+     }
+    }
+   },
+   {
+    "name": "Mountain Lion",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {
+     "climateTerrain": "Any warm or temperate",
+     "frequency": "Uncommon",
+     "organization": "Solitary",
+     "activityCycle": "Dawn or dusk",
+     "diet": "Carnivore",
+     "intelligence": "Semi- (2-4)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "3+1",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "3",
+     "damage": "1-3/1-3/1-6",
+     "specialAttacks": "Rear claws\n1-4 each",
+     "specialDefenses": "Surprised\nonly on a 1",
+     "magicResistance": "Nil",
+     "size": "M (4-5' long)",
+     "morale": "Average\n(8-10)",
+     "xp": {
+      "text": "270",
+      "value": 270
+     }
+    }
+   },
+   {
+    "name": "Spotted Lion",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {
+     "climateTerrain": "Warm plains and desert",
+     "frequency": "Rare",
+     "organization": "Pride",
+     "activityCycle": "Day",
+     "diet": "Carnivore",
+     "intelligence": "Semi- (2-4)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "2-8 (2d4)",
+     "armorClass": {
+      "text": "5/6",
+      "value": null
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "6+2",
+      "value": 6
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "3",
+     "damage": "1-4/1-4/1-12",
+     "specialAttacks": "Rear claws\n2-8 (2d4) each",
+     "specialDefenses": "Surprised\nonly on a 1",
+     "magicResistance": "Nil",
+     "size": "L (4½-6½' long)",
+     "morale": "Average\n(8-10)",
+     "xp": {
+      "text": "975",
+      "value": 975
+     }
+    }
+   },
+   {
+    "name": "Giant Lynx",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {
+     "climateTerrain": "Subarctic forest",
+     "frequency": "Rare",
+     "organization": "Solitary",
+     "activityCycle": "Night",
+     "diet": "Carnivore",
+     "intelligence": "Very (11-12)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-4",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "2+2",
+      "value": 2
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "3",
+     "damage": "1-2/1-2/1-2",
+     "specialAttacks": "Rear claws\n1-3 each",
+     "specialDefenses": "See below",
+     "magicResistance": "Nil",
+     "size": "M (4½' long)",
+     "morale": "Average\n(8-10)",
+     "xp": {
+      "text": "175",
+      "value": 175
+     }
+    }
+   },
+   {
+    "name": "Wild Tiger",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {
+     "climateTerrain": "Subarctic to tropical forest",
+     "frequency": "Uncommon",
+     "organization": "Solitary",
+     "activityCycle": "Night",
+     "diet": "Carnivore",
+     "intelligence": "Semi- (2-4)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-4",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "5+5",
+      "value": 5
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "3",
+     "damage": "2-5 (1d4+1)/2-5 (1d4+1)/1-10",
+     "specialAttacks": "Rear claws\n2-8 (2d4)",
+     "specialDefenses": "Surprised\nonly on a 1",
+     "magicResistance": "Nil",
+     "size": "L (6-9' long)",
+     "morale": "Average\n(8-10)",
+     "xp": {
+      "text": "650",
+      "value": 650
+     }
+    }
+   },
+   {
+    "name": "Smilodon",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {
+     "climateTerrain": "Subarctic to tropical forest",
+     "frequency": "Uncommon",
+     "organization": "Solitary",
+     "activityCycle": "Night",
+     "diet": "Carnivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "7+2",
+      "value": 7
+     },
+     "thac0": {
+      "text": "11(13)",
+      "value": null
+     },
+     "attacks": "3",
+     "damage": "2-5 (1d4+1)/2-5 (1d4+1)/\n2-12 (2d6)",
+     "specialAttacks": "Rear claws\n2-8 (2d4)",
+     "specialDefenses": "Surprised\nonly on a 1",
+     "magicResistance": "Nil",
+     "size": "L (8-12' long)",
+     "morale": "Steady\n(11-12)",
+     "xp": {
+      "text": "1,400",
+      "value": 1400
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "The cheetah is a medium-sized, lightly built cat. Its fur is sand colored and it is covered with dark spots.",
+   "sections": {},
+   "fullText": "The great cats are among the most efficient of all predators.\n\n## Cheetah\n\nThe cheetah is a medium-sized, lightly built cat. Its fur is sand colored and it is covered with dark spots. The cheetah is unique among cats because of its non-retractable claws.\n\nA skilled hunter endowed with natural camouflage, victims of a cheetah attack suffer a -3 on their surprise roll. They are famed for their tremendous bursts of speed, and can run at triple speed (45 feet per round) for three rounds. The cat must rest 3 turns before sprinting again. Cheetahs can spring 10 feet upward or 20 feet forward. If both forepaws hit during an attack the cheetah is able to rake for 1-2 points of damage with each of its rear claws. If defending their young, cheetahs receive a +2 on their attack and damage rolls and will fight to the death.\n\nCheetahs inhabit warm plains and grasslands, often sharing their range with lions. Their favorite prey are the antelope that inhabit the plains, and they rarely attack men. Cheetahs are territorial, but may live alone, in pairs and in groups. The female raises a litter of 2-4 young alone. The young, who stay with their mother for as long as 2 years, can be completely trained and domesticated.\n\nThe fortunes of the cheetah rise and fall with those of its prey; when the population of antelope and other game declines, so does that of the cheetah.\n\n## Jaguar\n\nThe jaguar is a powerful cat with a deep chest and muscular limbs. Its color ranges from light yellow to brownish red, and it is covered with dark spots.\n\nThe jaguar will attack anything that it perceives as a threat. It relies on stealth to close with its prey, often pouncing from above. The jaguar can leap 30' to attack. If both of its forepaws strike it will rake with its two rear claws for 2-5 (1d4+1) points of damage each.\n\nThe jaguar inhabits jungles, spending a great deal of time in tree tops. It climbs, swims, and stalks superbly. Jaguars are solitary and territorial, meeting only to mate. If found in a lair, there is a 75% chance there will be 1-3 cubs. Cubs do not fight effectively.\n\nTheir strength and ferocity make jaguars one of the most feared predators of the jungle.\n\n## Leopard\n\nThe leopard is a graceful cat with a long body and relatively short legs. Its color varies from buff to tawny, and its spots are rosette shaped.\n\nLeopards prefer to leap on their prey, imposing a -3 on the surprise rolls of their victims. Leopards can spring upward 20 feet or ahead 25 feet. If they strike successfully with both forepaws, they rake with their rear claws for 1-4 points each.\n\nLeopards are solitary, inhabiting warm deserts, forest, plains, and mountains. They hunt both day and night preying on animals up to the size of large antelopes. They swim and climb well, and will often sit in treetops sunning themselves. Leopards will also drag their prey to safety in the treetops to devour in peace. The female bears 1-3 young, and cares for them for up to two years. If found in the lair, there is a 25% chance that there will be cubs there. The young have no effective attack.\n\nA skilled predator, the leopard is often threatened by human incursions. In areas where it is hunted, it is nocturnal.\n\n## Lion\n\nAmong the largest and most powerful of the great cats, lions have yellow or golden brown fur. The males are distinguished by their flowing manes.\n\nBoth male and female lions are fierce fighters. Lions hunt in prides, with females doing most of the actual hunting. Since their senses are so keen, lions can only be surprised on a 1. All lions can leap as far as 30 feet. Males have an Armor Class of 5 in their forequarters and 6 in their hindquarters while females are Armor Class 6 in all areas. If a lion hits with both forepaws, it can rake with its rear claws doing 2-7 points damage each.\n\nLions prefer warmer climates, thriving in deserts, jungles, grasslands, and swamps. They live and hunt in prides, and are extremely territorial. A pride usually consists of 1-3 males and 1-10 females. Lions frequently kill animals the size of zebras or giraffes. Lionesses will cooperate when hunting, driving their prey into an ambush. They have been known to attack domestic livestock, but will almost never attack men. A lair will contain from 1-10 cubs which are 30%-60% grown. Cubs are unable to fight. Lions are poor climbers and dislike swimming.\n\nLions flourish only when the supply of game is adequate. Their size and strength have made them a favorite target of human hunters.\n\n## Mountain Lion\n\nNot a true lion, this brownish cat is lankier than its large cousins. Except for their size, males and females are difficult to tell apart.\n\nThe mountain lion is more cautious and less aggressive than its larger relatives. They can spring upward 15 feet or ahead 20 feet to attack or retreat. If they score hits with both of their forepaws, they will rake with their back ones for 1-4 points of damage each. It will not attack men unless threatened.\n\nMountain lions range in warm and temperate mountains, forests, swamps, and plains. They are solitary, with males and females each maintaining separate territories. Their favorite prey are deer. The female rears 2-4 cubs alone, which remain with her for 1–2 years.\n\nThe mountain lion is flexible and elusive. It is adept at surviving on the fringes of human civilization.\n\n## Spotted Lion\n\nSpotted lions are large, fierce, dappled versions of the lion. They are generally found in the plains of the Pleistocene epoch, and rarely occur elsewhere.\n\n## Giant Lynx\n\nThe giant lynx is distinguished by its tufted ears and cheeks, short bobbed tail, and dappled coloring. It has a compact muscular body, with heavy legs and unusually large paws.\n\nThe giant lynx is the most intelligent of the great cats and uses its wits in combat. When hiding, a giant lynx will avoid detection 90% of the time. The lynx can leap up to 15 feet and imposes a -6 on the surprise rolls of its prey. It has a 75% chance of detecting traps. If a giant lynx strikes with both forepaws, it attempts a rear claw rake, causing 1-3 points of damage per claw. The giant lynx almost never attacks men.\n\nThe giant lynx prefers cold coniferous and scrub forests. They can communicate in their own language with others of its kind, which greatly increases its chances of survival. The nocturnal lynx stalks or ambushes its prey, catching rodents, young deer, grouse, and other small game. The cubs remain with their mother for 6 months.\n\nThe giant lynx has all the advantages of the great cats plus the added bonus of a high intelligence which makes it even more adaptable.\n\n## Tiger\n\nThe tiger is the largest and most feared of the great cats. Tigers have reddish-orange fur and dark vertical stripes.\n\nA tiger is a redoubtable foe in battle and is surprised only on a 1. They are experts in stalking and often hunt in pairs or groups. They can leap 10 feet upward, and spring forward 30 feet to 50 feet to attack. If they strike successfully with both forepaws, their rear claws rake for 2-8 (2d4) points of damage per claw.\n\nThis species ranges from the subarctic to the tropics, generally inhabiting wooded or covered terrain. Tigers are nocturnal, solitary, graceful climbers and swimmers who are capable of sustained high speed. These animals rarely fight among themselves, but will protect their territories ferociously. They are also the most unpredictable and dangerous of the great cats, not hesitating to attack men. Their favorite prey includes cattle, wild pigs and deer. Females raise their 1-3 cubs alone. The cubs remain with their mother for several years. If encountered in the lair, there is a 25% chance that the cubs will be present.\n\nFeared by men, tigers are hunted aggressively, and are threatened by the destruction of forests. In the untamed wilderness, however, the tiger occupies the top predatory niche.\n\n## Smilodon\n\nAlthough not truly a member of the cat family, the so-called sabre-toothed tiger is similar to them in many ways. Smilodons are known for their 6 inches long fangs which are capable of inflicting terrible wounds. Their powerful jaws and large teeth give them a +2 on their attack rolls. They are similar to normal tigers but are found only during the Pleistocene epoch."
+  },
+  "categories": [
+   "Creatures",
+   "Monstrous Manual Creatures",
+   "Felines"
   ]
  },
  {
@@ -8669,6 +9807,253 @@
   ]
  },
  {
+  "id": "herd_mammal",
+  "name": "Herd Mammal",
+  "aliases": [
+   "Antelope",
+   "Buffalo",
+   "Cattle",
+   "Cow",
+   "Herd Animal",
+   "Herd Mammals",
+   "Mammal, Herd",
+   "Mammal, Herd I",
+   "Mammal, Herd, Antelope",
+   "Mammal, Herd, Buffalo",
+   "Mammal, Herd, Cattle",
+   "Mammal, Herd, Sheep",
+   "Sheep",
+   "Wild Cattle"
+  ],
+  "collection": "Monstrous Manual Core",
+  "sources": [
+   {
+    "book": "Monstrous Manual (2140)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Camel",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {
+     "climateTerrain": "Any land",
+     "frequency": "Common",
+     "organization": "Herd",
+     "activityCycle": "Day",
+     "diet": "Herbivore",
+     "intelligence": "Animal to semi- (1-4)",
+     "treasure": "Nil",
+     "alignment": "Nil"
+    },
+    "combat": {
+     "numberAppearing": "1-12",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "21",
+     "hitDice": {
+      "text": "3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1",
+     "damage": "1-4",
+     "specialAttacks": "Spitting",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "L (80' tall)",
+     "morale": "Unreliable (3)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    }
+   },
+   {
+    "name": "Cattle",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {
+     "climateTerrain": "Any land",
+     "frequency": "Common",
+     "organization": "Herd",
+     "activityCycle": "Day",
+     "diet": "Herbivore",
+     "intelligence": "Semi- (2-4)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "20-200",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "1-4",
+      "value": 1
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1",
+     "damage": "1-4",
+     "specialAttacks": "Stampede",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "L (8' long)",
+     "morale": "Unreliable (4)",
+     "xp": {
+      "text": "15-120",
+      "value": null
+     }
+    }
+   },
+   {
+    "name": "Buffalo",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {
+     "climateTerrain": "Tropical and temperate plains",
+     "frequency": "Uncommon",
+     "organization": "Herd",
+     "activityCycle": "Day",
+     "diet": "Herbivore",
+     "intelligence": "Semi- (2-4)",
+     "treasure": "Nil",
+     "alignment": "Nil"
+    },
+    "combat": {
+     "numberAppearing": "4-24 (4d6)",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "5",
+      "value": 5
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "2",
+     "damage": "1-8/1-8",
+     "specialAttacks": "Charge",
+     "specialDefenses": "Head is AC 3",
+     "magicResistance": "Nil",
+     "size": "L (5' at shoulder)",
+     "morale": "Average (10)",
+     "xp": {
+      "text": "175",
+      "value": 175
+     }
+    }
+   },
+   {
+    "name": "Antelope",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {
+     "climateTerrain": "Tropical and temperate plains",
+     "frequency": "Common",
+     "organization": "Herd",
+     "activityCycle": "Day",
+     "diet": "Herbivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Nil"
+    },
+    "combat": {
+     "numberAppearing": "4-24 (4d6)",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "24",
+     "hitDice": {
+      "text": "2",
+      "value": 2
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "1-4",
+     "specialAttacks": "Stampede",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M (5' tall)",
+     "morale": "Unreliable (3)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   },
+   {
+    "name": "Sheep",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {
+     "climateTerrain": "Any land",
+     "frequency": "Common",
+     "organization": "Herd",
+     "activityCycle": "Day",
+     "diet": "Herbivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Nil"
+    },
+    "combat": {
+     "numberAppearing": "10-100",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "2",
+      "value": 2
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "1-4",
+     "specialAttacks": "Charge",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M (5' long)",
+     "morale": "Unreliable (3)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "Herd animals are four-legged hoofed mammals covered with hair – thick fur for buffalo, curly wool for sheep, and short, coarse hair for camels, antelope, and cattle. Male cattle, buffalo, antelope, and sheep have sharp horns.",
+   "sections": {
+    "combat": "Most herd animals attack by biting. Buffalo defend themselves with their horns, usually attacking if approached too closely (6' or less); if charging from a distance of at least 40', a buffalo does 3-18 hp of impaling damage plus 1-4 hp of trampling damage. Nasty-tempered camels have a 50% chance of spitting at persons attempting to ride them or use them for pack animals; the victim of a spit attack has a 25% chance of being blinded for 1-3 rounds. Cattle, antelope, and sheep generally flee from danger, but will attack if cornered or threatened. A male antelope or sheep defending his herd will charge, inflicting 1-4 hp of butting damage if charging from at least 40'. Male cattle are 75% likely to attack if intruders approach before the herd has a chance to escape.\n\nIf frightened by intruders, there is a 25% that the entire herd will stampede. If a herd stampedes, roll 2d4 for each creature in the path of the stampede who does not take cover (such as by hiding in a tree or behind a rock pile or wall). This is the number of herd animals trampling the exposed creature.\n\nTrampling causes either 1-4 of damage (camel, cattle, antelope, and sheep) or 1-6 hp of damage (buffalo) per herd animal trampling.",
+    "habitatSociety": "Herd animals graze on open terrain, migrating to a new territory when the food supply of the old has been depleted. Herd size varies from a family of four buffalo to a commercial flock of 1,000 sheep. The largest and oldest male usually serves as the leader, directing the movement his herd and watching for predators. Herd animals do not collect treasure.",
+    "ecology": "Herd animals eat grass, grains, and shrubbery. They are the favored prey of carnivores, including lions, tigers, and dragons. Man often domesticates herd animals for their meat, milk, fur (blankets and clothing), and skin (shoes and tents). Dried droppings of herd animals can be burned for fuel."
+   },
+   "fullText": "Herd animals live in all climates and terrain, from freezing tundra (bactrian camel) to temperate hills (wild cattle) to tropical plains (antelope). Though normally passive, herd animals can be dangerous when angered or frightened.\n\nHerd animals are four-legged hoofed mammals covered with hair – thick fur for buffalo, curly wool for sheep, and short, coarse hair for camels, antelope, and cattle. Male cattle, buffalo, antelope, and sheep have sharp horns. A camel's humps (one hum for dromedaries, two for bactrian) enable it to go without food or water for up to two weeks.\n\n## Combat\n\nMost herd animals attack by biting. Buffalo defend themselves with their horns, usually attacking if approached too closely (6' or less); if charging from a distance of at least 40', a buffalo does 3-18 hp of impaling damage plus 1-4 hp of trampling damage. Nasty-tempered camels have a 50% chance of spitting at persons attempting to ride them or use them for pack animals; the victim of a spit attack has a 25% chance of being blinded for 1-3 rounds. Cattle, antelope, and sheep generally flee from danger, but will attack if cornered or threatened. A male antelope or sheep defending his herd will charge, inflicting 1-4 hp of butting damage if charging from at least 40'. Male cattle are 75% likely to attack if intruders approach before the herd has a chance to escape.\n\nIf frightened by intruders, there is a 25% that the entire herd will stampede. If a herd stampedes, roll 2d4 for each creature in the path of the stampede who does not take cover (such as by hiding in a tree or behind a rock pile or wall). This is the number of herd animals trampling the exposed creature.\n\nTrampling causes either 1-4 of damage (camel, cattle, antelope, and sheep) or 1-6 hp of damage (buffalo) per herd animal trampling.\n\n## Habitat/Society\n\nHerd animals graze on open terrain, migrating to a new territory when the food supply of the old has been depleted. Herd size varies from a family of four buffalo to a commercial flock of 1,000 sheep. The largest and oldest male usually serves as the leader, directing the movement his herd and watching for predators. Herd animals do not collect treasure.\n\n## Ecology\n\nHerd animals eat grass, grains, and shrubbery. They are the favored prey of carnivores, including lions, tigers, and dragons. Man often domesticates herd animals for their meat, milk, fur (blankets and clothing), and skin (shoes and tents). Dried droppings of herd animals can be burned for fuel."
+  },
+  "categories": [
+   "Creatures",
+   "Monstrous Manual Creatures"
+  ]
+ },
+ {
   "id": "heucuva",
   "name": "Heucuva",
   "aliases": [],
@@ -9174,6 +10559,383 @@
     "ecology": "Homunculi are nothing more than tools. They have no place in the natural world and are not part of any ecological system. They provide the wizard who created them with a variety of useful services. Commonly, a homunculus is called upon to act as a spy, scout, messenger, or emissary. Because of the potential harm which the death of a homonculous inflicts on its master, they are seldom employed as body guards or living weapons.\n\nAlthough they are magical creations, homunculi possess the same biological functions as non-magical creatures. They must rest and require food and drink in order to survive. When eating, they share the tastes of their masters and generally consume about as much as a typical cat.\n\nThere are rumors of magical means by which non-wizards can acquire their own form of homunculus. Although these are not widely believed to be valid, there are those who report having seen the process or its results first hand. If such a procedure exists, it would be quite valuable to its discoverer."
    },
    "fullText": "Homunculi are small mystical beings created by magicians for spying and other special tasks.\n\nThe average homunculus is vaguely humanoid in form. It is 18 inches tall and its greenish, reptilian skin may have spots or warts. They have leathery, bat-like wings with a span of 24 inches and a mouth filled with long, pointed teeth that can inject a potent sleeping venom.\n\n## Combat\n\nThe homonculous is a quick and agile flyer which uses this ability to great advantage in combat. It can dart to and fro so quickly that any attempt to capture it short of a net or web spell is almost impossible.\n\nIn combat, the homunculus will land on its chosen victim and bite with its needle-like fangs. In addition to doing 1-3 points of damage, the creature injects a powerful venom. Anyone bitten by the homunculus must save vs. poison or fall into a comatose sleep for 5-30 (5d6) minutes.\n\nThe creature's saving throws are the same as those of its creator. While most attacks against either the homonculous or creator do not affect the other, there is one exception. Any attack which destroys the homonculous causes its creator to suffer 2-20 (2d10) points of damage. Conversely, if the creator is slain, the homonculous also dies and its body swiftly melts away into a pool of ichor.\n\n## Habitat/Society\n\nHomonculi are artificial creatures created by wizards as living tools. The process by which one is created is long, complicated, and expensive. Any wizard who desires a homunculus servant must first locate and hire an alchemist. The wizard must provide one pint of his own blood and 500–2,000 (1d4×500) gold pieces. The blood becomes the basis for the creature's body while the money pays for a variety of other supplies and the alchemist's time. The alchemist requires 1–4 weeks to transform the blood into the necessary magical base. The wizard is then sent for and required to cast mending, mirror image, and wizard eye spells upon the fluids. As the last of these spells is worked, the fluids spontaneously coagulate and form the body of the homonculous.\n\nThe homunculus is telepathically linked to its creator. It knows everything that its master knows and transmits everything it sees and hears to him. The creator can telepathically control the actions of the homunculus at a range of up to 480 yards. The homonculous will never willingly travel beyond the limits of contact with its master, though it can be removed from that region by force. As soon as it loses contact with its master, the creature panics and will do anything to regain contact. Contact between the two cannot be maintained across planar or dimensional barriers. If either the creator or homunculus is on another plane, the homunculus will remain near the point where it was last in contact with its master. Homunculi are a reflection of their creator. They have the creator's alignment, basic intelligence, and even physical mannerisms. They are mute but can write if the creator is literate. They may assist their creator in a variety of tasks including magical endeavors, although they cannot themselves cast spells.\n\nHomunculi lairs are in the homes of their creators. Indulgent wizards may provide a specially built bed, nest, or living chamber. Otherwise, the homonculous simply perches wherever it can.\n\n## Ecology\n\nHomunculi are nothing more than tools. They have no place in the natural world and are not part of any ecological system. They provide the wizard who created them with a variety of useful services. Commonly, a homunculus is called upon to act as a spy, scout, messenger, or emissary. Because of the potential harm which the death of a homonculous inflicts on its master, they are seldom employed as body guards or living weapons.\n\nAlthough they are magical creations, homunculi possess the same biological functions as non-magical creatures. They must rest and require food and drink in order to survive. When eating, they share the tastes of their masters and generally consume about as much as a typical cat.\n\nThere are rumors of magical means by which non-wizards can acquire their own form of homunculus. Although these are not widely believed to be valid, there are those who report having seen the process or its results first hand. If such a procedure exists, it would be quite valuable to its discoverer."
+  },
+  "categories": [
+   "Creatures",
+   "Monstrous Manual Creatures",
+   "Compendium Volume One Creatures"
+  ]
+ },
+ {
+  "id": "horse",
+  "name": "Horse",
+  "aliases": [
+   "Donkey",
+   "Horse, Draft",
+   "Horse, Heavy",
+   "Horse, Light",
+   "Horse, Medium",
+   "Horse, Mule",
+   "Horse, Pony",
+   "Horse, Riding",
+   "Horse, Wild",
+   "Light Horse",
+   "Mule",
+   "Pony",
+   "Riding Horse",
+   "Steed",
+   "Warhorse",
+   "Wild Horse"
+  ],
+  "collection": "Monstrous Manual Core",
+  "sources": [
+   {
+    "book": "Monstrous Manual (2140)",
+    "page": null
+   },
+   {
+    "book": "MC2 Monstrous Compendium Volume One (2102)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Draft",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume One (2102)",
+    "ecology": {
+     "climateTerrain": "Any non-mountainous",
+     "frequency": "Common",
+     "organization": "Herd",
+     "activityCycle": "Day",
+     "diet": "Herbivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1",
+     "damage": "1-3",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "L",
+     "morale": "Unsteady (5-7)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    }
+   },
+   {
+    "name": "Heavy",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume One (2102)",
+    "ecology": {
+     "climateTerrain": "Any non-mountainous",
+     "frequency": "Uncommon",
+     "organization": "Herd",
+     "activityCycle": "Day",
+     "diet": "Herbivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "3+3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "2",
+     "damage": "1-8/1-8",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "L",
+     "morale": "Unsteady (5-7)",
+     "xp": {
+      "text": "120",
+      "value": 120
+     }
+    }
+   },
+   {
+    "name": "Medium",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume One (2102)",
+    "ecology": {
+     "climateTerrain": "Any non-mountainous",
+     "frequency": "Uncommon",
+     "organization": "Herd",
+     "activityCycle": "Day",
+     "diet": "Herbivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "18",
+     "hitDice": {
+      "text": "2+2",
+      "value": 2
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "2",
+     "damage": "1-6/1-6",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "L",
+     "morale": "Unsteady (5-7)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    }
+   },
+   {
+    "name": "Light",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume One (2102)",
+    "ecology": {
+     "climateTerrain": "Any non-mountainous",
+     "frequency": "Uncommon",
+     "organization": "Herd",
+     "activityCycle": "Day",
+     "diet": "Herbivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "24",
+     "hitDice": {
+      "text": "2",
+      "value": 2
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "2",
+     "damage": "1-4/1-4",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "L",
+     "morale": "Unsteady (5-7)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   },
+   {
+    "name": "Pony",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume One (2102)",
+    "ecology": {
+     "climateTerrain": "Any non-mountainous",
+     "frequency": "Uncommon",
+     "organization": "Herd",
+     "activityCycle": "Day",
+     "diet": "Herbivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "1+1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "1-2",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M",
+     "morale": "Unsteady (5-7)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   },
+   {
+    "name": "Wild",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume One (2102)",
+    "ecology": {
+     "climateTerrain": "Any non-mountainous",
+     "frequency": "Uncommon",
+     "organization": "Herd",
+     "activityCycle": "Day",
+     "diet": "Herbivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "5-30 (5d6)",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "24",
+     "hitDice": {
+      "text": "2",
+      "value": 2
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "1-3",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "L",
+     "morale": "Unsteady (5-7)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   },
+   {
+    "name": "Riding",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume One (2102)",
+    "ecology": {
+     "climateTerrain": "Any non-mountainous",
+     "frequency": "Common",
+     "organization": "Herd",
+     "activityCycle": "Day",
+     "diet": "Herbivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "5-50(5d6)",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "24",
+     "hitDice": {
+      "text": "3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "2",
+     "damage": "1-2/1-2",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "L",
+     "morale": "Unsteady (5-7)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    }
+   },
+   {
+    "name": "Mule",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume One (2102)",
+    "ecology": {
+     "climateTerrain": "Any non-mountainous",
+     "frequency": "Common",
+     "organization": "Herd",
+     "activityCycle": "Day",
+     "diet": "Herbivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1 or 2",
+     "damage": "1-2/1-6",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M",
+     "morale": "Unsteady (5-7)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "A horse can be solid white, gray, chestnut, brown, black, or various reddish tones; its hide can instead show a variation or combination of these colors.",
+   "sections": {
+    "combat": "War horses will fight independently of the rider on the second and succeeding rounds of a melee. Other breeds fight only if cornered. Most attack twice per round by kicking with their front hooves.\n\nUnless specially trained, horses can be panicked by loud noises, strange smells, fire, or sudden movements 90% of the time. Horses trained and accustomed to such things (usually warhorses) panic only 10% of the time.\n\n## Habitat/Society\n\nThe horse's gestation period is about 11 months. Mares (female horses) usually give birth to a single foal (young horse). Twins do occur, but only about 10% of the time (or less). Even triplets are possible, but are extremely rare. The foal is weaned after six months. It is mature after two to three years, and is considered adult at age five. The usual life span of a horse is 30–35 years, though rare exceptions have lived to age 50, and hard-worked horses rarely live past age 12.\n\nOnly 10% of ponies and wild horses can be trained to serve as warhorses. Of all the breeds and varieties listed here, only mules are agile enough for use in mountainous or subterranean environments.",
+    "habitatSociety": "The horse's gestation period is about 11 months. Mares (female horses) usually give birth to a single foal (young horse). Twins do occur, but only about 10% of the time (or less). Even triplets are possible, but are extremely rare. The foal is weaned after six months. It is mature after two to three years, and is considered adult at age five. The usual life span of a horse is 30–35 years, though rare exceptions have lived to age 50, and hard-worked horses rarely live past age 12.\n\nOnly 10% of ponies and wild horses can be trained to serve as warhorses. Of all the breeds and varieties listed here, only mules are agile enough for use in mountainous or subterranean environments.",
+    "ecology": "Modern horses evolved in temperate plains and grasslands. Domestic breeds can be found anywhere people live (even in the high mountains, if the local roads are good).\n\nHorses can carry great weights for long periods of time, but not without tiring. The table below shows the maximum weight a horse can carry; as illustrated, greater weights cause the horse to move at slower movement rates.\n\n**Horse Table 1. Maximum weight in pounds at**\n| Type of Horse | Full speed | Half speed | One-third speed |\n| --- | --- | --- | --- |\n| Draft | 260 | 390 | 520 |\n| Heavy war horse | 260 | 390 | 520 |\n| Medium war horse | 220 | 330 | 440 |\n| Light war horse | 170 | 255 | 340 |\n| Pony | 160 | 240 | 320 |\n| Wild | 170 | 255 | 340 |\n| Riding | 180 | 270 | 360 |\n| Mule | 250 | 375 | 500 |\n\nA horse can also move at speeds higher than those given as their base movement rates, as shown on the table below. The horse's normal movement rate is considered a trot.\n| Type of Horse | Walk | Trot | Canter | Gallop |\n| --- | --- | --- | --- | --- |\n| Draft | 6 | 12 | 18 | 24 |\n| Heavy war horse | 6 | 15 | 21 | 27 |\n| Medium war horse | 9 | 18 | 27 | 36 |\n| Light war horse | 12 | 24 | 36 | 48 |\n| Pony | 6 | 12 | 18 | 24 |\n| Wild | 12 | 24 | 36 | 48 |\n| Riding | 12 | 24 | 36 | 48 |\n| Mule | 6 | 12 | 18 | 24 |\n\nAs noted in Chapter 14 of the Player's Handbook, in a day of travel over good terrain, a creature can travel a number of miles equal to twice its normal movement rate. A horse's overland movement rate can be improved by pushing it to a canter or gallop. A canter can be safely maintained for two hours, or a gallop for one hour, but the horse must be walked for an hour before its speed can again be increased. For the effects of increasing a horse's speed enough to affect its overland movement rate, see Chapter 14 of the DMG.\n\nA horse will not gallop when loaded with enough material to reduce its normal movement rate by half; nor will it canter or gallop if carrying a load which will reduce its normal movement rate to one-third normal (see Horse Table 1)."
+   },
+   "fullText": "Horses are large quadrupeds often used for transportation, or as pack and draft animals, by human and demihuman races. They are frequently bred for their speed and for their beauty.\n\nA horse can be solid white, gray, chestnut, brown, black, or various reddish tones; its hide can instead show a variation or combination of these colors. Some of the more interesting variations include the piebald, which has a coat of large, irregular patches of black and white; the palomino, with its rich yellow-gold coat and white mane and tail; and the dapple gray, which is dark gray with flecks of lighter color on the chest, belly, and hindquarters.\n\nIn addition to the coat's color, the horse may have markings of various sorts. The long hairs of the mane and tail can be lighter, darker, or of the same color as the body of the horse. Possible markings include socks (meaning the leg from the hoof, halfway to the knee, or hock, is white); a white muzzle; a blaze (a wide band of white from the top of the horse's head to the tip of its nose); and a star (a white, diamond-shaped patch set on the horse's forehead, right between its eyes).\n\nHorses are measured in “hands”. One hand equals 4 inches.\n\n## Combat\n\nWar horses will fight independently of the rider on the second and succeeding rounds of a melee. Other breeds fight only if cornered. Most attack twice per round by kicking with their front hooves.\n\nUnless specially trained, horses can be panicked by loud noises, strange smells, fire, or sudden movements 90% of the time. Horses trained and accustomed to such things (usually warhorses) panic only 10% of the time.\n\n## Habitat/Society\n\nThe horse's gestation period is about 11 months. Mares (female horses) usually give birth to a single foal (young horse). Twins do occur, but only about 10% of the time (or less). Even triplets are possible, but are extremely rare. The foal is weaned after six months. It is mature after two to three years, and is considered adult at age five. The usual life span of a horse is 30–35 years, though rare exceptions have lived to age 50, and hard-worked horses rarely live past age 12.\n\nOnly 10% of ponies and wild horses can be trained to serve as warhorses. Of all the breeds and varieties listed here, only mules are agile enough for use in mountainous or subterranean environments.\n\n## Ecology\n\nModern horses evolved in temperate plains and grasslands. Domestic breeds can be found anywhere people live (even in the high mountains, if the local roads are good).\n\nHorses can carry great weights for long periods of time, but not without tiring. The table below shows the maximum weight a horse can carry; as illustrated, greater weights cause the horse to move at slower movement rates.\n\n**Horse Table 1. Maximum weight in pounds at**\n| Type of Horse | Full speed | Half speed | One-third speed |\n| --- | --- | --- | --- |\n| Draft | 260 | 390 | 520 |\n| Heavy war horse | 260 | 390 | 520 |\n| Medium war horse | 220 | 330 | 440 |\n| Light war horse | 170 | 255 | 340 |\n| Pony | 160 | 240 | 320 |\n| Wild | 170 | 255 | 340 |\n| Riding | 180 | 270 | 360 |\n| Mule | 250 | 375 | 500 |\n\nA horse can also move at speeds higher than those given as their base movement rates, as shown on the table below. The horse's normal movement rate is considered a trot.\n| Type of Horse | Walk | Trot | Canter | Gallop |\n| --- | --- | --- | --- | --- |\n| Draft | 6 | 12 | 18 | 24 |\n| Heavy war horse | 6 | 15 | 21 | 27 |\n| Medium war horse | 9 | 18 | 27 | 36 |\n| Light war horse | 12 | 24 | 36 | 48 |\n| Pony | 6 | 12 | 18 | 24 |\n| Wild | 12 | 24 | 36 | 48 |\n| Riding | 12 | 24 | 36 | 48 |\n| Mule | 6 | 12 | 18 | 24 |\n\nAs noted in Chapter 14 of the Player's Handbook, in a day of travel over good terrain, a creature can travel a number of miles equal to twice its normal movement rate. A horse's overland movement rate can be improved by pushing it to a canter or gallop. A canter can be safely maintained for two hours, or a gallop for one hour, but the horse must be walked for an hour before its speed can again be increased. For the effects of increasing a horse's speed enough to affect its overland movement rate, see Chapter 14 of the DMG.\n\nA horse will not gallop when loaded with enough material to reduce its normal movement rate by half; nor will it canter or gallop if carrying a load which will reduce its normal movement rate to one-third normal (see Horse Table 1).\n\n## Draft Horse\n\nDraft horses are large animals bred to haul very heavy loads, and are usually trained to be part of a dray team. Muscular but slow, these ponderous animals haul freight over long distances without complaint, and are frequently used by traders.\n\n## War Horse\n\nWarhorses are bred and trained to the lance, the spear, and the sword. They have higher morale than other horses, and are not as skittish about sudden movements and loud noises. The choice of knights and cavalry, these are the pinnacle of military horses. There are three varieties; heavy, medium and light.\n\nHeavy war horses are similar to draft animals. Large and muscular, they are relatively slow. Their size and powerful legs allow them to be armored in plate, and to carry a warrior in plate, as easily as a pony carries saddle bags. A good heavy war horse, fully trained, costs 400 or more gold pieces.\n\nMedium war horses are lighter and smaller than their heavy cousins. They can be encumbered with leather or light plate armor and carry a rider wearing leather or light plate. The advantage of the medium war horse is its increased speed. The price of a medium war horse is 200 gp or more.\n\nLight war horses are the fastest of the breed. They can carry warriors in leather armor, but are rarely armored themselves. They make excellent mounts for raiding parties, light cavalry, and thieves. Light war horses cost 150 gp or more.\n\n## Pony\n\nSmall horses used primarily for transportation and occasionally farm work, ponies are a lively breed. They are more excitable than the larger horses, but frequently more gentle, as well. They are sometimes trained and used as war horses by several of the smaller demihuman races. Prices vary depending on training and size, but most cost around 500 gp.\n\n## Wild Horse\n\nWild horses can be captured and trained to serve as mounts or work ponies. Training usually takes twice as long as training a domestic horse. Wild horses are hardy but jittery, and difficult to catch in the wild. They are sometimes hunted for food by human and demihuman tribes.\n\n## Riding Horse\n\nRiding horses are bred to the saddle. Perhaps the most common of all horses, they are ridden, worked, and raced by humans and demihumans alike. The price of a riding horse will vary, depending on its bloodlines, training, and appearance. Fast and agile, this breed is a good choice for personal transportation and general use.\n\n## Mule\n\nSterile hybrids of horses and donkeys, mules are very sure-footed and exceptionally stubborn. They can be ridden by patient handlers who know how to control them, but are best used as pack animals in difficult or mountainous terrain. They are sometimes used by adventurers, for they are the only breed that can be taken into subterranean regions. The price of mules depends on how much grief they have given their current owners.\n\n## Steppe Pony\n\nA steppe pony is not attractive, graceful, or large, but its homely, ungainly appearance disguises an animal of great endurance, speed, and strength. A steppe pony looks like a cross between a horse and a pony, but is a breed unto itself. They are small, averaging 13 hands (4'4”) at the withers, and they have short necks, large heads, and heavily boned bodies. Their winter coat is shaggy and gives them the appearance of being “half-wild”. They are most commonly colored copper or bronze, with a light yellow stripe running down their backs.\n\nThese horses are tough, hard to kill, and aggressive in battle. They have most of the same characteristics as a light war horse, with a few exceptions. It attacks three times per round, its third attack being a bite which causes 1-3 points of damage. The steppe pony's thick, shaggy coat and tough hide gives it an AC of 6. Its short legs are powerful and can carry horse and rider swiftly, over long distances; its small back is also very strong and it can carry as much as a medium war horse (220/330/440). The steppe pony is even-tempered and steady in battle; its morale is average (8-10), and it panics very rarely (5% chance) due to such things as fire and loud noises.\n\nThe steppe pony has remarkable endurance. It can survive by grazing alone and does not require feeding and handling by its rider, so separate supplies of grain are not needed. It can be ridden for long distances without tiring or faltering. A +3 modifier is applied to the pony's saving throws for lameness and exhaustion checks when travelling overland.\n\nIn spite of all its qualities, the steppe pony is not sought after or considered valuable. It is most commonly ridden by nomadic tribes. Outside the steppes, the animal is almost completely unknown and does not command high prices at auction. Only breeders who know the steppe pony's qualities, and who seek strength and stamina in their own horses' bloodlines, are likely to consider the steppe pony as valuable."
   },
   "categories": [
    "Creatures",
@@ -11502,6 +13264,850 @@
     "ecology": "Lurkers are opportunistic feeders that make do with whatever wanders by. The lurker flies by means of gases generated into sacs. These gases may be used in the preparation of a potion of levitation. Lurker eggs or hatchlings may be sold as living defenses for those who want them. Lurker, trapper, and miner eggs can all be sold for 900 gp, hatchlings for 1,100 gp."
    },
    "fullText": "The lurker is a carnivorous scavenger found only in subterranean settings. It resembles a large manta ray; its grayish belly is textured like stone. The lurker typically attaches itself to a ceiling, where it is very difficult to detect (only 10% chance) unless actually prodded.\n\n## Combat\n\nLurkers are slow-moving creatures that must wait for their prey to come into range. Lurkers wait on the ceiling, then drop and wrap themselves around their prey. Lurkers cause a -4 penalty to opponents' surprise rolls. The constriction causes 1d6 points of damage per round and suffocation within 1d4+1 rounds, regardless of the damage suffered by the victim. This damage is automatic each round unless the victim breaks free or the lurker dies. Lurkers do not stop attacking until dead. Prey can only fight with short weapons that were in hand when the lurker attacked.\n\n## Habitat/Society\n\nLurkers are solitary creatures. The females lays eggs in a glutinous clutch near the ceiling. The hatchlings fall to the ground and feed on vermin until they become large enough to fly. Young resemble rectangular patches of moss.\n\n## Ecology\n\nLurkers are opportunistic feeders that make do with whatever wanders by. The lurker flies by means of gases generated into sacs. These gases may be used in the preparation of a potion of levitation. Lurker eggs or hatchlings may be sold as living defenses for those who want them. Lurker, trapper, and miner eggs can all be sold for 900 gp, hatchlings for 1,100 gp.\n\n## Trapper\n\nThe subterranean trapper is found only in caves and other dark places. It can alter its shape and color to resemble the local floor and to form a protuberance in the center that resembles a box. A trapper is difficult to detect (95%) once it has settled into a disguise. When prey wanders into the trapper's center, the creature's edges rise up and wrap around the victim. The victim suffers damage per round equal to 4 points plus his Armor Class (a victim with AC 2 suffers 6 points of damage per round). The constriction prevents breathing; victims smother in six rounds regardless of the damage suffered. A trapper does not release a victim unless the trapper is reduced to 1 hit point or killed.\n\nTrappers are immune to heat- or cold-based attacks. Trappers remain wrapped in a ball for 1d8 hours while digesting a victim. The remains of their victims are excreted below and form the trappers' treasure troves. A typical trapper can cover about 400 square feet, while large ones can cover up to 600 square feet.\n\nEggs are laid in a pebble-like mass. Hatchlings resemble flat rocks. Trapper skin may be used to make nonmagical +1 leather armor.\n\n## Forest Trapper (Miner)\n\nThe forest trapper, or miner, resembles a tailless manta ray mottled brown or green-brown. Its frontal and dorsal ridges are hard bone.\n\nIt preys primarily on small forest animals but traps larger creatures by burrowing beneath paths or roads, then extending the 1d20+5 poisonous, twig-like barbs on its back through the surface. Passers-by have a 25% chance (75% if surprised) of unknowingly stepping on one. If not surprised, druids or rangers have a 5% chance per level of spotting and identifying the barbs. Victims must roll successful saving throws vs. poison or be paralyzed for 2d20 turns. A miner will not surface until all surface movement stops. Then it attacks in the same manner as a subterranean trapper.\n\nMiners travel slowly on the surface by rippling like a snake. Burrowing is faster but travel is limited to soil, sand, and gravel.\n\nBecause a miner is always underground unless attacking, it is rarely attacked. The miner's toxin is located in sacs at the base of the barbs. The toxic barbs can be used in a blowgun or as a hand weapon by small creatures, provided the grip is wrapped.\n\nEggs are laid in a clutch several feet below the surface. The young feed on burrowing animals for their first year."
+  },
+  "categories": [
+   "Creatures",
+   "Monstrous Manual Creatures"
+  ]
+ },
+ {
+  "id": "mammal",
+  "name": "Mammal",
+  "aliases": [
+   "Dakon",
+   "Goat",
+   "Gorilla",
+   "Mammal, Dakon",
+   "Mammal, Goat",
+   "Mammal, Gorilla",
+   "Mammal, Stench Kow",
+   "Stench Kow"
+  ],
+  "collection": "Monstrous Manual Core",
+  "sources": [
+   {
+    "book": "Monstrous Manual (2140)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Ape, Carnivorous",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "2-8",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "12, 9 in trees",
+     "hitDice": {
+      "text": "5",
+      "value": 5
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "3",
+     "damage": "1-4/1-4/1-8",
+     "morale": "Steady (11-12)",
+     "xp": {
+      "text": "175",
+      "value": 175
+     }
+    }
+   },
+   {
+    "name": "Baboon, Wild",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "10-40",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "12, 12 in trees",
+     "hitDice": {
+      "text": "1+1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "1-4",
+     "morale": "Unsteady (5-7)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   },
+   {
+    "name": "Badger",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "2-5",
+     "armorClass": {
+      "text": "4",
+      "value": 4
+     },
+     "movement": "6, Br 3",
+     "hitDice": {
+      "text": "1+2",
+      "value": 1
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "3",
+     "damage": "1-2/1-2/1-3",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   },
+   {
+    "name": "Banderlog",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "4-24",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "6, 12 in trees",
+     "hitDice": {
+      "text": "4",
+      "value": 4
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "1",
+     "damage": "2-5",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "120",
+      "value": 120
+     }
+    }
+   },
+   {
+    "name": "Bhaergala",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "4+4",
+      "value": 4
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "3",
+     "damage": "1-6/1-6/1-8",
+     "morale": "Elite (13-14)",
+     "xp": {
+      "text": "650",
+      "value": 650
+     }
+    }
+   },
+   {
+    "name": "Boar, Wild",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "1-12",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "3+3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1",
+     "damage": "3-12",
+     "morale": "Average (8-12)",
+     "xp": {
+      "text": "175",
+      "value": 175
+     }
+    }
+   },
+   {
+    "name": "Chattur",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "2-24",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "1-1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "1-4 (or weapon)",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    }
+   },
+   {
+    "name": "Cooshee",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "1-8",
+     "armorClass": {
+      "text": "5",
+      "value": 5
+     },
+     "movement": "15, sprint 24",
+     "hitDice": {
+      "text": "3+3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "3",
+     "damage": "1-4/1-4/2-8",
+     "morale": "Steady (11-12)",
+     "xp": {
+      "text": "270",
+      "value": 270
+     }
+    }
+   },
+   {
+    "name": "Dakon",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "6-60",
+     "armorClass": {
+      "text": "5",
+      "value": 5
+     },
+     "movement": "6",
+     "hitDice": {
+      "text": "1+1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "2",
+     "damage": "1-10/1-10",
+     "morale": "Champion (15-16)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    }
+   },
+   {
+    "name": "Debbi",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "1-8",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "15, climb 6",
+     "hitDice": {
+      "text": "1+1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "1-4",
+     "morale": "Unsteady (5-7)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    }
+   },
+   {
+    "name": "Goat",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "5-20",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "1+2",
+      "value": 1
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "1-3",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   },
+   {
+    "name": "Gorilla",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "1-4",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "4+1",
+      "value": 4
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "3",
+     "damage": "1-3/1-3/1-6",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "175",
+      "value": 175
+     }
+    }
+   },
+   {
+    "name": "Hsing-sing",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "2-20",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "6, Sw 9",
+     "hitDice": {
+      "text": "2+1",
+      "value": 2
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "1-6 (or weapon)",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    }
+   },
+   {
+    "name": "Hyena",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "2-12",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1",
+     "damage": "2-8",
+     "morale": "Unsteady (5-7)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    }
+   },
+   {
+    "name": "Jackal",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "1-6",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "½",
+      "value": 0
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "1-2",
+     "morale": "Unreliable (2-4)",
+     "xp": {
+      "text": "7",
+      "value": 7
+     }
+    }
+   },
+   {
+    "name": "Losel",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "3-30",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "6, 9 in trees",
+     "hitDice": {
+      "text": "2",
+      "value": 2
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "3",
+     "damage": "1-3/1-3/1-4",
+     "morale": "Unsteady (5-7)",
+     "xp": {
+      "text": "120",
+      "value": 120
+     }
+    }
+   },
+   {
+    "name": "Spider Monkey",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "20-60",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "18, climb 18",
+     "hitDice": {
+      "text": "1 hp",
+      "value": 0
+     },
+     "thac0": {
+      "text": "18",
+      "value": 18
+     },
+     "attacks": "1",
+     "damage": "1",
+     "morale": "Fanatic (17-18)",
+     "xp": {
+      "text": "1",
+      "value": 1
+     }
+    }
+   },
+   {
+    "name": "Porcupine, Black",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "9, climb 2",
+     "hitDice": {
+      "text": "½",
+      "value": 0
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "1-3",
+     "morale": "Unreliable (2-4)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    }
+   },
+   {
+    "name": "Porcupine, Brown",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "9, climb 2",
+     "hitDice": {
+      "text": "½",
+      "value": 0
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "1-4",
+     "morale": "Unreliable (2-4)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    }
+   },
+   {
+    "name": "Rothé",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "2-20",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "9",
+     "hitDice": {
+      "text": "2",
+      "value": 2
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "3",
+     "damage": "1-3/1-3/1-8",
+     "morale": "Elite (13-14)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   },
+   {
+    "name": "Skunk",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "1-6",
+     "armorClass": {
+      "text": "8",
+      "value": 8
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "¼",
+      "value": null
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "1",
+     "morale": "Unsteady (57)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   },
+   {
+    "name": "Sleek",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "1-10",
+     "armorClass": {
+      "text": "3",
+      "value": 3
+     },
+     "movement": "36",
+     "hitDice": {
+      "text": "2+1",
+      "value": 2
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "3",
+     "damage": "1-4/1-4/2-12",
+     "morale": "Steady (11-12)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    }
+   },
+   {
+    "name": "Stag, Wild",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "1-4",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "24",
+     "hitDice": {
+      "text": "3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1 or 2",
+     "damage": "1-3/1-3 or 2-8",
+     "morale": "Unsteady (5-7)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    }
+   },
+   {
+    "name": "Stench Kow",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "15-60",
+     "armorClass": {
+      "text": "2",
+      "value": 2
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "3+3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1",
+     "damage": "2-8",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "175",
+      "value": 175
+     }
+    }
+   },
+   {
+    "name": "Taer",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "10-40",
+     "armorClass": {
+      "text": "4",
+      "value": 4
+     },
+     "movement": "18",
+     "hitDice": {
+      "text": "3+6",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "3",
+     "damage": "1-6/1-4/1-4",
+     "morale": "Steady (11-12)",
+     "xp": {
+      "text": "270",
+      "value": 270
+     }
+    }
+   },
+   {
+    "name": "Tyrg",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "1-10",
+     "armorClass": {
+      "text": "5",
+      "value": 5
+     },
+     "movement": "18",
+     "hitDice": {
+      "text": "5-8",
+      "value": 5
+     },
+     "thac0": {
+      "text": "5-6 HD: 15\n7-8 HD: 13",
+      "value": null
+     },
+     "attacks": "1",
+     "damage": "1-12",
+     "morale": "Elite (13-14)",
+     "xp": {
+      "text": "5 HD: 270\n6 HD: 420\n7 HD: 650\n8 HD: 975",
+      "value": null
+     }
+    }
+   },
+   {
+    "name": "Warthog",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "1-6",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "2",
+     "damage": "2-8/1-8",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "120",
+      "value": 120
+     }
+    }
+   },
+   {
+    "name": "Weasel",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "¼",
+      "value": null
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "1",
+     "morale": "Steady (11-12)",
+     "xp": {
+      "text": "7",
+      "value": 7
+     }
+    }
+   },
+   {
+    "name": "Wolverine",
+    "source": "Monstrous Manual (2140)",
+    "ecology": {},
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "5",
+      "value": 5
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "3",
+     "damage": "1-4/1-4/2-5",
+     "morale": "Steady (11-12)",
+     "xp": {
+      "text": "120",
+      "value": 120
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "Warm-blooded, mammals maintain a single body temperature, regulated by an internal thermostat. Most mammals are harmless to humanoids and they are often trained to perform a specific function.",
+   "sections": {},
+   "fullText": "Mammals are the most common of the vertebrate. Generally born alive, mammals possess hair.\n\nWarm-blooded, mammals maintain a single body temperature, regulated by an internal thermostat. Most mammals are harmless to humanoids and they are often trained to perform a specific function.\n\nApe, Carnivorous: Carnivorous apes gain a +2 to their surprise rolls. They eat anything they can kill.\n\nBaboon, Wild: Wild baboons are large, herbivorous primates that are characterized by long arms and legs, large dog-like muzzles, and sharp canine teeth.\n\nBadger: Badgers are vicious little creatures that prefer to run from danger than fight. If cornered, the badger will fight, attempting to bite the tender throat of its opponent.\n\nBanderlog: Banderlogs resemble baboons with green skin and brown fur. They throw retch plant fruit or coconuts at enemies. Coconuts cause 1d4+1 points damage while retch plant fruit splash a 5-foot radius area with nauseating fluids. Those caught in the splash, retch for three rounds and their Strength is reduced by half for the next hour (no saving throw allowed).\n\nBhaergala: This predator jumps its prey from great heights. It can drop from as high as 60 feet, causing maximum damage plus 1d6 for every 10 feet dropped. This beast heals 2 hit points every day and gains a +3 to all saving throws vs. poison. Four times a day, the bhaergala can turn spells as the ring of spell turning.\n\nBoar, Wild: Wild boar continue to attack until they are reduced to -7 hit points. The giant boar is often called an alothere.\n\nChattur: Chatturs, called space bandits, are small mammals that exhibit traits of both primates and rodents. Not very combative, they fight in defense of their nests, kin, or friends.\n\nCooshee: Known as elven dogs, they only bark to warn their elven masters of danger. They can strike bipedal opponents with front paws to knock man-sized or smaller creatures down.\n\nDakon: Dakons are intelligent apes with a reasonable grasp of the common tongue. When attacking it gains a +2 bonus.\n\nDebbi: This desert scavenger, a baboon-hyena crossbreed, can cause fear by stamping its feet in a slow, rhythm and calling forth magical power that makes its fur crackle and spark. This fear lasts for two rounds.\n\nGoat: When a goat charges, it gains a +2 attack bonus and does an additional 1-2 points damage.\n\nGorilla: The gorilla is non-aggressive and shy, but fights fiercely when threatened or cornered.\n\nHsing-sing: The hsing-sing are a recluse ape-like race believed to personify the principles of pacifism and harmony with nature. However, once a year, for 2d6+4 days, the males gather into raiding bands and complete the “war season”. Their bands attack humanoid settlements on the edge of their territory. Such attacks are impartial; pillaging good and evil creatures alike. To maximize the advantage of surprise, the hsing-sing rarely attack the same settlement two years in a row.\n\nHyena: Often confused as a canine, the hyena taunts enemies with its nervous, high-pitched howl.\n\nJackal: Jackals are timid scavengers that run from the threat of other predators. When attacking, the jackal darts in to bite its victim and quickly retreats to a safe distance. If more than one jackal is trying to down an animal, they attack in a haphazard fashion with little or no coordination of effort.\n\nLosel: An arboreal orc/baboon cross, losel resemble primitive humans in many respects. They can throw stones up to 20 yards for 1d4 points damage.\n\nMonkey Spider: Measuring 1-inch in length, monkey spiders fight creatures their own size, avoiding combat with larger creatures. If forced to battle such creatures, the monkeys jump and bite at an eye. The bite causes extreme pain and the victim must hold his eye and take no other action for a round, giving the monkey a chance to run away. Monkey spiders can jump 10 feet down or 5 feet forward and can climb anything a typical spider can.\n\nPorcupine: Porcupines are covered with long barbed quills. The creature is unable to throw its quills. Generally, a predator who chases the fleeing creature gets a mouthful of quills which causes the damage cited above.\n\nRothé: The rothé (pronounced \"roth-AY\") is a musk ox-like creature with an aversion to light. It prefers to live underground near lichen and moss.\n\nSkunk: Anyone within a skunk's 10x10x10-foot cloud of musk must save vs. poison or be nauseated for 1-4 rounds, losing 50% of Strength and Dexterity.\n\nSleek: This ermine-like mammal surprises opponents on 1-5 on 1d6. On an attack roll of 19 or 20, the sleek opens a major vein, causing 2d6 points of damage. Every round thereafter, the victim suffers 1d6 more points damage until the wound is wrapped with a tourniquet, direct pressure, or magical healing.\n\nStag, Wild: Wild stags are the aggressive males of the deer herds. Normally docile and passive, they defend their herds against all but the most fearsome opponents.\n\nStench Kow: Stench Kine are the cattle of the lower planes. They are immune to all forms of cold, fire, and poison. In close quarters, their breath and bodies are so foul, a save vs. poison must be made or the character is affected as if struck by a stinking cloud spell. The save must be made every three rounds of exposure.\n\nTaer: These vile primates live in cold mountain caves. They throw spears before closing in for hand-to-hand.\n\nTyrg: When in melee, tyrgs emit fierce howls that mildly stun their victims (+2 penalty to initiative and -2 penalty to attack rolls) for the next three rounds (no saving throw allowed). These are tiger-dog crossbreeds that move silently 75% of the time and have a +2 bonus to avoid surprise.\n\nWarthog: The warthog is so aggressive, it continues to attack until it reduced to -7 hit points.\n\nWeasel: Weasels, related to minks and stoats, are common predators, though they are hunted for their pelts, or for pets.\n\nWolverine: When engaged in battle, the wolverine becomes a most fearsome adversary, giving it a +4 bonus to its attack roll.\n\nMinimal Mammals: Minimals are half-sized breeds of otherwise normal animals. They have the same physical and behavioral traits of their full-sized relatives, although most are not dangerous. Minimals generally have one-half the number of Hit Dice with a corresponding drop in THAC0, a +2 Armor Class penalty, and a  Morale penalty. The damage caused by a minimal is one-half that of the full-sized relative.\n\nGiant Mammals: Giant mammals are double-sized breeds of otherwise normal animals. They have the same physical and behavioral traits of their full-sized relatives. These giants generally have double the number of Hit Dice, a corresponding rise in THAC0, a -2 AC bonus, and a +2 Morale bonus. The damage caused by the attacks of a giant mammal is twice that of the full-sized relative."
   },
   "categories": [
    "Creatures",
@@ -16613,6 +19219,785 @@
    "Creatures",
    "Monstrous Manual Creatures",
    "Felines"
+  ]
+ },
+ {
+  "id": "small_mammal",
+  "name": "Small Mammal",
+  "aliases": [
+   "Beaver",
+   "Chipmunk",
+   "Domestic Pig",
+   "Ermine",
+   "Ferret",
+   "Flying Squirrel",
+   "Fox",
+   "Giant Pig",
+   "Gopher",
+   "Hedgehog",
+   "Mammal, Small",
+   "Mammal, Small, Beaver",
+   "Mammal, Small, Chipmunk",
+   "Mammal, Small, Ermine",
+   "Mammal, Small, Ferret",
+   "Mammal, Small, Fox",
+   "Mammal, Small, Gopher",
+   "Mammal, Small, Hedgehog",
+   "Mammal, Small, Mink",
+   "Mammal, Small, Mole",
+   "Mammal, Small, Monkey",
+   "Mammal, Small, Mouse",
+   "Mammal, Small, Muskrat",
+   "Mammal, Small, Opposum",
+   "Mammal, Small, Otter",
+   "Mammal, Small, Otter, Sea",
+   "Mammal, Small, Pig, Domestic",
+   "Mammal, Small, Pig, Wild",
+   "Mammal, Small, Rabbit",
+   "Mammal, Small, Racoon",
+   "Mammal, Small, Squirrel",
+   "Mammal, Small, Squirrel, Flying",
+   "Mammal, Small, Squirrel, Giant Black",
+   "Mammal, Small, Woodchuck",
+   "Mink",
+   "Mole",
+   "Monkey",
+   "Mouse",
+   "Muskrat",
+   "Opposum",
+   "Otter",
+   "Otter, Sea",
+   "Pig",
+   "Pig, Domestic",
+   "Pig, Wild",
+   "Rabbit",
+   "Racoon",
+   "Sea Otter",
+   "Squirrel",
+   "Squirrel, Flying",
+   "Squirrel, Giant Black",
+   "Wild Pig",
+   "Woodchuck"
+  ],
+  "collection": "Monstrous Manual Core",
+  "sources": [
+   {
+    "book": "Monstrous Manual (2140)",
+    "page": null
+   },
+   {
+    "book": "MC2 Monstrous Compendium Volume Two (2103)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Beaver",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "10-40",
+     "armorClass": {
+      "text": "9",
+      "value": 9
+     },
+     "movement": "4, Sw 12",
+     "hitDice": {
+      "text": "1-4 hp",
+      "value": 0
+     },
+     "attacks": "1",
+     "damage": "1",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "7",
+      "value": 7
+     }
+    }
+   },
+   {
+    "name": "Chipmunk",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "1-6",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "12, Br 1",
+     "hitDice": {
+      "text": "1 hp",
+      "value": 0
+     },
+     "attacks": "1",
+     "damage": "1",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "0",
+      "value": 0
+     }
+    }
+   },
+   {
+    "name": "Ermine",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "1",
+      "value": 1
+     },
+     "attacks": "1",
+     "damage": "1",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    }
+   },
+   {
+    "name": "Ferret",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "1",
+      "value": 1
+     },
+     "attacks": "1",
+     "damage": "1",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    }
+   },
+   {
+    "name": "Fox",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "1",
+      "value": 1
+     },
+     "attacks": "1",
+     "damage": "1-3",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    }
+   },
+   {
+    "name": "Gopher",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "1-20",
+     "armorClass": {
+      "text": "8",
+      "value": 8
+     },
+     "movement": "12, Br 2",
+     "hitDice": {
+      "text": "1-3 hp",
+      "value": 0
+     },
+     "attacks": "1",
+     "damage": "1",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "27",
+      "value": 27
+     }
+    }
+   },
+   {
+    "name": "Hedgehog",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "8",
+      "value": 8
+     },
+     "movement": "4",
+     "hitDice": {
+      "text": "1-2 hp",
+      "value": 0
+     },
+     "attacks": "nil",
+     "damage": "nil",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "7",
+      "value": 7
+     }
+    }
+   },
+   {
+    "name": "Mink",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "15, Br 1",
+     "hitDice": {
+      "text": "1",
+      "value": 1
+     },
+     "attacks": "1",
+     "damage": "1",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    }
+   },
+   {
+    "name": "Mole",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "10",
+      "value": 10
+     },
+     "movement": "1, Br ½",
+     "hitDice": {
+      "text": "1 hp",
+      "value": 0
+     },
+     "attacks": "nil",
+     "damage": "nil",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "0",
+      "value": 0
+     }
+    }
+   },
+   {
+    "name": "Monkey",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "1-50",
+     "armorClass": {
+      "text": "8",
+      "value": 8
+     },
+     "movement": "9",
+     "hitDice": {
+      "text": "1+1",
+      "value": 1
+     },
+     "attacks": "1",
+     "damage": "1",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   },
+   {
+    "name": "Mouse",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "1-100",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "15, Br ½",
+     "hitDice": {
+      "text": "1 hp",
+      "value": 0
+     },
+     "attacks": "nil",
+     "damage": "nil",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "0",
+      "value": 0
+     }
+    }
+   },
+   {
+    "name": "Muskrat",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "10",
+      "value": 10
+     },
+     "movement": "4",
+     "hitDice": {
+      "text": "1-3 hp",
+      "value": 0
+     },
+     "attacks": "1",
+     "damage": "1",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "7",
+      "value": 7
+     }
+    }
+   },
+   {
+    "name": "Opossum",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "1-8",
+     "armorClass": {
+      "text": "10",
+      "value": 10
+     },
+     "movement": "4",
+     "hitDice": {
+      "text": "1-3 hp",
+      "value": 0
+     },
+     "attacks": "1",
+     "damage": "1",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "7",
+      "value": 7
+     }
+    }
+   },
+   {
+    "name": "Otter",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "1-4",
+     "armorClass": {
+      "text": "5",
+      "value": 5
+     },
+     "movement": "12, Sw 18",
+     "hitDice": {
+      "text": "1-1",
+      "value": 1
+     },
+     "attacks": "1",
+     "damage": "1-2",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "7",
+      "value": 7
+     }
+    }
+   },
+   {
+    "name": "Otter, Sea",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "1-4",
+     "armorClass": {
+      "text": "5",
+      "value": 5
+     },
+     "movement": "12, Sw 18",
+     "hitDice": {
+      "text": "1+1",
+      "value": 1
+     },
+     "attacks": "1",
+     "damage": "1-3",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   },
+   {
+    "name": "Otter, Giant",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "2-5",
+     "armorClass": {
+      "text": "5",
+      "value": 5
+     },
+     "movement": "9, Sw 18",
+     "hitDice": {
+      "text": "5",
+      "value": 5
+     },
+     "attacks": "1",
+     "damage": "3-18",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "175",
+      "value": 175
+     }
+    }
+   },
+   {
+    "name": "Pig, Domestic",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "1-20",
+     "armorClass": {
+      "text": "10",
+      "value": 10
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "2",
+      "value": 2
+     },
+     "attacks": "1",
+     "damage": "1-4",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   },
+   {
+    "name": "Pig, Wild",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "1-8",
+     "armorClass": {
+      "text": "9",
+      "value": 9
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "2",
+      "value": 2
+     },
+     "attacks": "1",
+     "damage": "1-4",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   },
+   {
+    "name": "Rabbit",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "1-12",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "18",
+     "hitDice": {
+      "text": "1-3 hp",
+      "value": 0
+     },
+     "attacks": "1",
+     "damage": "1",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "7",
+      "value": 7
+     }
+    }
+   },
+   {
+    "name": "Raccoon",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "1-4",
+     "armorClass": {
+      "text": "9",
+      "value": 9
+     },
+     "movement": "5",
+     "hitDice": {
+      "text": "1-6 hp",
+      "value": 0
+     },
+     "attacks": "1",
+     "damage": "1-2",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "7",
+      "value": 7
+     }
+    }
+   },
+   {
+    "name": "Squirrel",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "1-6",
+     "armorClass": {
+      "text": "8",
+      "value": 8
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "1 hp",
+      "value": 0
+     },
+     "attacks": "1",
+     "damage": "1",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "0",
+      "value": 0
+     }
+    }
+   },
+   {
+    "name": "Squirrel, Flying",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "7",
+     "armorClass": {
+      "text": "8",
+      "value": 8
+     },
+     "movement": "12, Fl 15 (E)",
+     "hitDice": {
+      "text": "1 hp",
+      "value": 0
+     },
+     "attacks": "1",
+     "damage": "1",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "0",
+      "value": 0
+     }
+    },
+    "note": "Gliding"
+   },
+   {
+    "name": "Squirrel, Giant black",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "1-12",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "1+1",
+      "value": 1
+     },
+     "attacks": "1",
+     "damage": "1+3",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   },
+   {
+    "name": "Woodchuck",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume Two (2103)",
+    "ecology": {
+     "climateTerrain": "Varies",
+     "frequency": "Common",
+     "organization": "Animal (1)"
+    },
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "9",
+      "value": 9
+     },
+     "movement": "5, Br 2",
+     "hitDice": {
+      "text": "1-6 hp",
+      "value": 0
+     },
+     "attacks": "1",
+     "damage": "1",
+     "magicResistance": "Nil",
+     "morale": "Unreliable to Average (2-9)",
+     "xp": {
+      "text": "7",
+      "value": 7
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "Beavers quickly chew trees and construct homes in ponds. Adult pelts are worth two gp.",
+   "sections": {},
+   "fullText": "Most small mammals are harmless to humans. Some have useful traits or abilities. Most animals have only rudimentary languages that humanoids cannot use except with the aid of magical spells. All have THAC0 20, except where noted below.\n\nBeavers quickly chew trees and construct homes in ponds. Adult pelts are worth two gp.\n\nChipmunks have excellent hearing and eyesight.\n\nErmines are related to weasels. The white, spotted pelt is worth four gp.\n\nFerrets are related to weasels. If captured as cubs or raised domestically, ferrets may be trained to perform simple tricks, retrieve objects, or hunt small burrowing game.\n\nFoxes gave superb vision, hearing, and noses. Their pelts are worth three to five gp.\n\nGophers Live in large colonies burrowed into the soil of the plains. They have acute senses of hearing and smell. For each gopher encountered, another 1d10 are hiding in the burrows nearby.\n\nHedgehogs are covered with sharp but harmless quills.\n\nMoles have an excellent ability to detect tastes and vibrations, but very poor vision.\n\nMonkey refers to a variety of small, non-hostile species (rhesus, spider, tamarind, lemurs, and others). THAC0 19.\n\nMice infest virtually any human structure.\n\nMinks are related to weasels. The pelt is worth three gp.\n\nMuskrats have a moderately valuable pelt worth five sp.\n\nOpossum are woodland marsupials with good hearing.\n\nOtters are fast runners (12) and swimmers (18). They are friendly and only attack if cornered or if their young are threatened. Pelts are worth two to three gp. Giant otters are identical except for their size (10-15' long). Pelts are worth 1,000-4,000 gp. THAC0 19 (sea and giant otters).\n\nPigs may bite or attempt to stun, then crush a victim by butting. Domestic pigs are normally harmless unless angered or magically controlled. Wild pigs are domestic pigs that have escaped to the wild. They are smaller (2 feet long) and nonaggressive unless provoked. THAC0 19.\n\nRabbits are difficult to surprise or catch due to their sensitive eyesight, hearing, nose, and natural paranoia.\n\nRaccoons only attack if cornered or rabid (10% chance). The pelts are worth one gp.\n\nSquirrels have good vision and hearing.\n\nFlying squirrels have furry membranes that enable them to glide five feet for each one foot they drop.\n\nGiant black squirrels are 2-foot-long residents of evil-dominated forests. They steal loose, small valuables (rings, gems, vials) to decorate their nests. THAC0 19.\n\nWoodchucks are capable of quickly gnawing through trees or wood. The pelts are worth 1 gp."
+  },
+  "categories": [
+   "Creatures",
+   "Monstrous Manual Creatures",
+   "Compendium Volume Two Creatures"
   ]
  },
  {

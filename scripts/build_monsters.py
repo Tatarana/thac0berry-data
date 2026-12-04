@@ -11,6 +11,9 @@ direto do texto original. Análise e decisões: 2026-10-07, com o usuário.
   da página (`<tabber>`) vira uma variante.
 - Cada estatística guarda o texto completo e, quando é um número simples,
   também o valor (para filtrar e ordenar): "11,000" -> 11000; "19 to 15" só texto.
+- Páginas de animais com os valores numa tabela comparativa (`tableStats`, do
+  extract_table_monsters.py): cada coluna (Bear: Black, Brown...) ou cada linha
+  (Small Mammal: Beaver... Fox) vira uma variante (2026-12-04).
 - Páginas sem `{{Creature}}` (cartas colecionáveis de 1992, "See also")
   ficam de fora (decisão do usuário).
 - Erros da própria wiki corrigidos: campos de ecologia deslocados (a wiki
@@ -476,6 +479,74 @@ def variant(col, page_name, single, mid=None, index=0):
     return out
 
 
+# Rótulo da tabela comparativa (só letras e dígitos, minúsculo) -> chave do infobox.
+TABLE_LABELS = {
+    "climateterrain": "terrain", "frequency": "frequency", "organization": "organization",
+    "activitycycle": "activitycycle", "diet": "diet", "intelligence": "intelligence",
+    "treasure": "treasure", "alignment": "alignment", "noappearing": "numberappearing",
+    "app": "numberappearing", "ap": "numberappearing", "armorclass": "armorclass", "ac": "armorclass",
+    "movement": "movement", "mv": "movement", "hitdice": "hitdice", "hd": "hitdice", "thac0": "thac0",
+    "noofattacks": "noofattacks", "att": "noofattacks", "at": "noofattacks",
+    "damageattack": "damageattack", "dmgatt": "damageattack", "dmgat": "damageattack", "dmg": "damageattack",
+    "specialattacks": "specialattack", "sa": "specialattack", "specialdefenses": "specialdefenses",
+    "magicresistance": "magicalresistance", "size": "size", "morale": "morale", "ml": "morale",
+    "xpvalue": "xp", "xp": "xp", "notes": "note",
+}
+# A wiki passou pela planilha: "1-1" virou data.
+CELL_TYPOS = {"1-Jan": "1-1"}
+
+
+def table_rows(table):
+    """Linhas de uma wikitable: listas de células já limpas."""
+    rows = []
+    for chunk in re.split(r"\n\|-[^\n]*", table[: table.rfind("|}")]):
+        cells = []
+        for line in chunk.split("\n"):
+            line = line.strip()
+            if line.startswith(("{|", "|+")):
+                continue
+            if line.startswith(("!", "|")):
+                cells.append(line[1:])
+            elif line and cells:
+                cells[-1] += "\n" + line
+        if cells:
+            rows.append([CELL_TYPOS.get(c, c) for c in map(clean, cells)])
+    return rows
+
+
+def table_label(text):
+    return TABLE_LABELS.get(re.sub(r"[^a-z0-9]", "", text.lower()))
+
+
+def table_columns(raw, shared):
+    """Variantes da primeira tabela de valores: em colunas (um rótulo por linha)
+    ou em linhas (um bicho por linha, rótulos no cabeçalho)."""
+    for table in re.findall(r"\{\|.*?\n\|\}", raw, re.S):
+        head, *body = table_rows(table)
+        keys = [table_label(c) for c in head[1:]]
+        if "hitdice" in keys:  # um bicho por linha
+            return [{**shared, **{k: v for k, v in zip(keys, row[1:]) if k and v}, "name": row[0]} for row in body]
+        if any(table_label(row[0]) == "hitdice" for row in body):  # um bicho por coluna
+            cols = [{**shared, "name": name} for name in head[1:]]
+            for row in body:
+                key = table_label(row[0])
+                if not key:
+                    raise ValueError(f"rótulo desconhecido na tabela: {row[0]!r}")
+                for col, value in zip(cols, row[1:]):
+                    if value:
+                        col[key] = value
+            return cols
+    raise ValueError("página sem tabela de valores")
+
+
+def drop_stat_table(text):
+    """Tira da descrição a 1ª tabela de valores (já são as variantes); as outras ficam (carga do cavalo)."""
+    for block in re.findall(r"(?:^\|.*(?:\n|$))+", text, re.M):
+        if re.search(r"\|\s*(Hit Dice:?|HD)\s*\|", block):
+            return re.sub(r"\n{3,}", "\n\n", text.replace(block, "", 1)).strip()
+    return text
+
+
 def convert(m):
     raw = (m.get("description") or {}).get("rawWikitext") or ""
     blocks = creature_blocks(raw)
@@ -487,6 +558,8 @@ def convert(m):
         c, u = parse_block(b)
         cols.extend(c)
         unknown += u
+    if m.get("tableStats"):
+        cols = table_columns(raw, {k: v for k, v in cols[0].items() if k != "name"})
     single = len(cols) == 1
     variants = [variant(c, m["name"], single, m["id"], i) for i, c in enumerate(cols)]
     d = m.get("description") or {}
@@ -496,6 +569,9 @@ def convert(m):
     # Resumo que é só referência ("From Dragon Magazine #261", "See Grell..."): o 1º parágrafo.
     if not summary or re.match(r"Player's Option|From |See ", summary) or len(summary) < 40:
         summary = first_paragraph(full) or summary
+    if m.get("tableStats"):
+        full = drop_stat_table(full or "") or None
+        sections = {k: v for k, v in ((k, drop_stat_table(v)) for k, v in sections.items()) if v}
     return {
         "id": m["id"],
         "name": m["name"],

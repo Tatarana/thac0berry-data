@@ -2730,6 +2730,21 @@
   "file": "monsters_other_campaigns_magazines.json"
  },
  {
+  "id": "bear",
+  "name": "Bear",
+  "collection": "Monstrous Manual Core",
+  "variants": 4,
+  "climateTerrain": "Temperate land",
+  "frequency": "Common",
+  "hitDice": "3+3",
+  "hitDiceMin": 3,
+  "hitDiceMax": 8,
+  "xpMin": 175,
+  "xpMax": 1400,
+  "summary": "Bears are, in general, large and powerful animals which are found throughout the world's temperate and cooler climates.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
   "id": "beast_of_chaos",
   "name": "Beast of Chaos",
   "collection": "MC Annuals",
@@ -4648,6 +4663,21 @@
   "xpMax": 6000,
   "summary": "In the event that a tanar'ri mates with a human female, the resulting offspring is a cambion. The type sired depends on its parentage: a lesser or greater tanar'ri fathers a major cambion, whereas a true tanar'ri fathers a Baron/marquis.",
   "file": "monsters_planescape.json"
+ },
+ {
+  "id": "camel",
+  "name": "Camel",
+  "collection": "Forgotten Realms & Continents",
+  "variants": 4,
+  "climateTerrain": "Any land",
+  "frequency": "Common",
+  "hitDice": "3",
+  "hitDiceMin": 2,
+  "hitDiceMax": 3,
+  "xpMin": 65,
+  "xpMax": 95,
+  "summary": "Camels are tall, spindly mounts, with padded feet and awkward saddles perched before their humps. Their fur varies from white to pale tan to deep brown and from short, desert hair to shaggy mountain camel fur.",
+  "file": "monsters_forgotten_realms_continents.json"
  },
  {
   "id": "camel_of_the_pearl",
@@ -9585,6 +9615,21 @@
   "file": "monsters_monstrous_manual_core.json"
  },
  {
+  "id": "elephant",
+  "name": "Elephant",
+  "collection": "Monstrous Manual Core",
+  "variants": 4,
+  "climateTerrain": "Subtropical to tropical jungle and plains",
+  "frequency": "Common",
+  "hitDice": "11",
+  "hitDiceMin": 8,
+  "hitDiceMax": 13,
+  "xpMin": 4000,
+  "xpMax": 6000,
+  "summary": "An elephant can make up to five attacks at one time in a battle.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
   "id": "elephant_bird",
   "name": "Elephant Bird",
   "collection": "Forgotten Realms & Continents",
@@ -12630,6 +12675,21 @@
   "file": "monsters_mystara_savage_coast.json"
  },
  {
+  "id": "giant_mammal",
+  "name": "Giant Mammal",
+  "collection": "Monstrous Manual Core",
+  "variants": 9,
+  "climateTerrain": null,
+  "frequency": null,
+  "hitDice": "3",
+  "hitDiceMin": 3,
+  "hitDiceMax": 7,
+  "xpMin": 65,
+  "xpMax": 975,
+  "summary": "These semi-intelligent, burrowing mammals are typical solitary. Their speed accounts for their high armor class rating.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
   "id": "giant_ogre",
   "name": "Giant Ogre",
   "collection": "Other Campaigns / Magazines",
@@ -13828,6 +13888,21 @@
   "xpMax": 27000,
   "summary": "Belial is an old schemer whose good looks and glib tongue continue to serve him well in the machinations of Hell. An ally of Baalzebul's during the Reckoning Belial.",
   "file": "monsters_other_campaigns_magazines.json"
+ },
+ {
+  "id": "great_cat",
+  "name": "Great Cat",
+  "collection": "Monstrous Manual Core",
+  "variants": 9,
+  "climateTerrain": "Warm plains and grasslands",
+  "frequency": "Uncommon",
+  "hitDice": "3",
+  "hitDiceMin": 2,
+  "hitDiceMax": 7,
+  "xpMin": 175,
+  "xpMax": 1400,
+  "summary": "The cheetah is a medium-sized, lightly built cat. Its fur is sand colored and it is covered with dark spots.",
+  "file": "monsters_monstrous_manual_core.json"
  },
  {
   "id": "great_dreamer",
@@ -15435,6 +15510,36 @@
   "file": "monsters_mystara_savage_coast.json"
  },
  {
+  "id": "herd_mammal",
+  "name": "Herd Mammal",
+  "collection": "Monstrous Manual Core",
+  "variants": 5,
+  "climateTerrain": "Any land",
+  "frequency": "Common",
+  "hitDice": "3",
+  "hitDiceMin": 1,
+  "hitDiceMax": 5,
+  "xpMin": 35,
+  "xpMax": 175,
+  "summary": "Herd animals are four-legged hoofed mammals covered with hair – thick fur for buffalo, curly wool for sheep, and short, coarse hair for camels, antelope, and cattle. Male cattle, buffalo, antelope, and sheep have sharp horns.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
+  "id": "herd_mammal_ii",
+  "name": "Herd Mammal II",
+  "collection": "MC Annuals",
+  "variants": 10,
+  "climateTerrain": null,
+  "frequency": null,
+  "hitDice": "4",
+  "hitDiceMin": 2,
+  "hitDiceMax": 9,
+  "xpMin": 65,
+  "xpMax": 1400,
+  "summary": "Caribou: These herbivores inhabit subarctic steppes and tundra. They are generally similar to stags, except as noted.",
+  "file": "monsters_mc_annuals.json"
+ },
+ {
   "id": "herdsman_tasked_genie",
   "name": "Herdsman Tasked Genie",
   "collection": "Forgotten Realms & Continents",
@@ -15882,6 +15987,36 @@
   "xpMin": 420,
   "xpMax": 650,
   "summary": "Giant hornets are nothing more than fantastically enlarged versions of normal insects. Unlike their more common cousins, they are often hostile and aggressive.",
+  "file": "monsters_other_campaigns_magazines.json"
+ },
+ {
+  "id": "horse",
+  "name": "Horse",
+  "collection": "Monstrous Manual Core",
+  "variants": 8,
+  "climateTerrain": "Any non-mountainous",
+  "frequency": "Common",
+  "hitDice": "3",
+  "hitDiceMin": 1,
+  "hitDiceMax": 3,
+  "xpMin": 35,
+  "xpMax": 120,
+  "summary": "A horse can be solid white, gray, chestnut, brown, black, or various reddish tones; its hide can instead show a variation or combination of these colors.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
+  "id": "horse_endless_waste",
+  "name": "Horse (Endless Waste)",
+  "collection": "Other Campaigns / Magazines",
+  "variants": 5,
+  "climateTerrain": "Temperate",
+  "frequency": "Uncommon",
+  "hitDice": "3+3",
+  "hitDiceMin": 2,
+  "hitDiceMax": 4,
+  "xpMin": 65,
+  "xpMax": 175,
+  "summary": "The different breeds of horse described here are the most notable types found in and around the lands of the Endless Waste.",
   "file": "monsters_other_campaigns_magazines.json"
  },
  {
@@ -19648,6 +19783,21 @@
   "xpMax": 6000,
   "summary": "The malfera is a foul creature summoned from the Dimension of Nightmares, where many bad dreams are bred and released into the minds of sleeping people. A malfera appears only through acts of powerful mortal magic or through the will of an Immortal.",
   "file": "monsters_mystara_savage_coast.json"
+ },
+ {
+  "id": "mammal",
+  "name": "Mammal",
+  "collection": "Monstrous Manual Core",
+  "variants": 29,
+  "climateTerrain": null,
+  "frequency": null,
+  "hitDice": "5",
+  "hitDiceMin": 0,
+  "hitDiceMax": 5,
+  "xpMin": 1,
+  "xpMax": 650,
+  "summary": "Warm-blooded, mammals maintain a single body temperature, regulated by an internal thermostat. Most mammals are harmless to humanoids and they are often trained to perform a specific function.",
+  "file": "monsters_monstrous_manual_core.json"
  },
  {
   "id": "man_drake",
@@ -28395,6 +28545,21 @@
   "file": "monsters_monstrous_manual_core.json"
  },
  {
+  "id": "small_mammal",
+  "name": "Small Mammal",
+  "collection": "Monstrous Manual Core",
+  "variants": 24,
+  "climateTerrain": "Varies",
+  "frequency": "Common",
+  "hitDice": "1-4 hp",
+  "hitDiceMin": 0,
+  "hitDiceMax": 5,
+  "xpMin": 0,
+  "xpMax": 175,
+  "summary": "Beavers quickly chew trees and construct homes in ponds. Adult pelts are worth two gp.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
   "id": "smoke_elemental",
   "name": "Smoke Elemental",
   "collection": "Other Campaigns / Magazines",
@@ -31872,6 +32037,21 @@
   "xpMin": null,
   "xpMax": null,
   "summary": "A trollhound looks like a large, ugly worg or dire wolf with black pits for eyes. Most trollhounds stand between 4' and 6' at the shoulder and bulge with thick muscles and tendons.",
+  "file": "monsters_other_campaigns_magazines.json"
+ },
+ {
+  "id": "tropical_mammal",
+  "name": "Tropical Mammal",
+  "collection": "Other Campaigns / Magazines",
+  "variants": 4,
+  "climateTerrain": "Jungle",
+  "frequency": "Uncommon",
+  "hitDice": "2",
+  "hitDiceMin": 2,
+  "hitDiceMax": 10,
+  "xpMin": 65,
+  "xpMax": 1600,
+  "summary": "These are small apes that live in troops dominated by the largest male (15-16 hp). They look comical, but adults are irritable and aggressive.",
   "file": "monsters_other_campaigns_magazines.json"
  },
  {
