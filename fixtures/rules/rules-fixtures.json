@@ -622,7 +622,7 @@
       "25" : "0%"
     }
   },
-  "about" : "Gerado por thac0berry-ipad/Scripts/rules_fixtures/main.swift a partir do código Swift do app. Não edite à mão. Correções explícitas por cima do gerado: thac0berry-data/scripts/fix_rules_fixtures.py.",
+  "about" : "Gerado por thac0berry-ipad/Scripts/rules_fixtures/main.swift a partir do código Swift do app. Não edite à mão.",
   "byClassLevel" : {
     "Bard" : {
       "0" : {
@@ -70818,6 +70818,16 @@
         "Move Silently" : 5,
         "Open Locks" : -5,
         "Pick Pockets" : 5,
+        "Read Languages" : 0
+      },
+      "Half-Elf" : {
+        "Climb Walls" : 0,
+        "Detect Noise" : 0,
+        "Find/Remove Traps" : 0,
+        "Hide in Shadows" : 5,
+        "Move Silently" : 0,
+        "Open Locks" : 0,
+        "Pick Pockets" : 10,
         "Read Languages" : 0
       },
       "Halfling" : {

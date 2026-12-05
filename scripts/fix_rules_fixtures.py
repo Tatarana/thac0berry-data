@@ -19,6 +19,9 @@ Correções:
 O arquivo é regravado no formato do JSONEncoder do Swift (o mesmo que o
 gerador produz: indentação de 2, " : ", array vazio em três linhas).
 
+Corrigido no Swift na v1.103 do iPad (2026-12-05): o gerado já sai certo e este
+script não tem mais o que mudar.
+
 Uso:  python scripts/fix_rules_fixtures.py [--dry-run]
 """
 import json
