@@ -1553,6 +1553,202 @@
   ]
  },
  {
+  "id": "carnivorous_plant_athas",
+  "name": "Carnivorous Plant (Athas)",
+  "aliases": [
+   "Blossomkiller",
+   "Dew Fronds",
+   "Plant, Carnivorous, Blossomkiller",
+   "Plant, Carnivorous, Dew Fronds",
+   "Plant, Carnivorous, Poisonweed",
+   "Plant, Carnivorous, Strangling Vines",
+   "Poisonweed",
+   "Strangling Vines"
+  ],
+  "collection": "Dark Sun",
+  "sources": [
+   {
+    "book": "MC12 Monstrous Compendium Dark Sun Appendix I: Terrors of the Desert (2405)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Blossomkiller",
+    "source": "MC12 Monstrous Compendium Dark Sun Appendix I: Terrors of the Desert (2405)",
+    "ecology": {
+     "climateTerrain": "Forest/Jungles",
+     "frequency": "Rare",
+     "organization": "Solitary",
+     "activityCycle": "Day",
+     "diet": "Carnivore",
+     "intelligence": "Non (0)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "9",
+      "value": 9
+     },
+     "movement": "Nil",
+     "hitDice": {
+      "text": "9",
+      "value": 9
+     },
+     "thac0": {
+      "text": "11",
+      "value": 11
+     },
+     "attacks": "1",
+     "damage": "1d6",
+     "specialAttacks": "Paralysis",
+     "specialDefenses": "See below",
+     "magicResistance": "Nil",
+     "size": "H (45' area)",
+     "morale": "Nil",
+     "xp": {
+      "text": "2,000",
+      "value": 2000
+     }
+    }
+   },
+   {
+    "name": "Dew Frond",
+    "source": "MC12 Monstrous Compendium Dark Sun Appendix I: Terrors of the Desert (2405)",
+    "ecology": {
+     "climateTerrain": "Jungles",
+     "frequency": "Rare",
+     "organization": "Solitary",
+     "activityCycle": "Day",
+     "diet": "Carnivore",
+     "intelligence": "Non (0)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "See below",
+      "value": null
+     },
+     "movement": "Nil",
+     "hitDice": {
+      "text": "3 or more (see below)",
+      "value": null
+     },
+     "thac0": {
+      "text": "15 or less",
+      "value": null
+     },
+     "attacks": "1",
+     "damage": "1d6",
+     "specialAttacks": "Blood drain",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M-H (3-15')",
+     "morale": "Nil",
+     "xp": {
+      "text": "3-4 Hit Dice: 1755-6 Hit Dice: 420\n7-8 Hit Dice: 975\n9-10 Hit Dice: 2,000",
+      "value": null
+     }
+    }
+   },
+   {
+    "name": "Poisonweed",
+    "source": "MC12 Monstrous Compendium Dark Sun Appendix I: Terrors of the Desert (2405)",
+    "ecology": {
+     "climateTerrain": "Forests",
+     "frequency": "Rare",
+     "organization": "Solitary",
+     "activityCycle": "Day",
+     "diet": "Carnivore",
+     "intelligence": "Non (0)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "8",
+      "value": 8
+     },
+     "movement": "Nil",
+     "hitDice": {
+      "text": "10 (see below)",
+      "value": 10
+     },
+     "thac0": {
+      "text": "Nil (see below)",
+      "value": null
+     },
+     "attacks": "1",
+     "damage": "1d6",
+     "specialAttacks": "Poison",
+     "specialDefenses": "See below",
+     "magicResistance": "Nil",
+     "size": "S (2' area)",
+     "morale": "Nil",
+     "xp": {
+      "text": "2,000",
+      "value": 2000
+     }
+    }
+   },
+   {
+    "name": "Strangling Vine",
+    "source": "MC12 Monstrous Compendium Dark Sun Appendix I: Terrors of the Desert (2405)",
+    "ecology": {
+     "climateTerrain": "Jungles",
+     "frequency": "Rare",
+     "organization": "Solitary",
+     "activityCycle": "Day",
+     "diet": "Carnivore",
+     "intelligence": "Non (0)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "5",
+      "value": 5
+     },
+     "movement": "Nil",
+     "hitDice": {
+      "text": "1-5 (see below)",
+      "value": 1
+     },
+     "thac0": {
+      "text": "19, 17, or 15",
+      "value": null
+     },
+     "attacks": "1",
+     "damage": "1d10",
+     "specialAttacks": "Strangulation",
+     "specialDefenses": "See below",
+     "magicResistance": "Nil",
+     "size": "H (25' long)",
+     "morale": "Nil",
+     "xp": {
+      "text": "650",
+      "value": 650
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "Blossomkiller is a very unique plant found in all the vegetated areas of Athas. The plant has many different features, including its stalk, roots, tendrils, and flowers.",
+   "sections": {},
+   "fullText": "## Blossomkiller\n\nBlossomkiller is a very unique plant found in all the vegetated areas of Athas. The plant has many different features, including its stalk, roots, tendrils, and flowers.\n\nA single blossomkiller plant occupies an area with a radius of up to 45 feet. The roots and vines of this plant stretch across the area, between, in, and around any other nearby plants. The stalk of a blossomkiller is the size of a large tree trunk, but as it grows it lays flat down on the ground, where it spreads out in all directions.\n\nThe roots of the plant, which criss-cross the entire 45-footradius area, and are similar in nature to trip wires. The tendrils branch out from the roots and await an unsuspecting victim. The tendrils are two to three inches thick, from five to ten feet in length, and green in color. Every five to ten feet, there is a group of four tendrils which sprout out from one of the blossomkiller's roots. The flowers of the blossomkiller are large and bright yellow, with dark green stems and leaves. Within the area of the blossomkiller, there are any number of flowers, most often six to nine, spread out evenly throughout the area. The stamen of a blossomkiller flower looks like a pin cushion, and for good reason; it is from the stamen that this plant shoots quills that damage its targets.\n\nWhen a victim steps on any of the plant's roots, the flowers shoot a spray of quills in all directions, entirely covering the area occupied by the plant. The quills carry on them a natural paralysis poison, and any creature or being hit by them must make a saving throw vs. paralysis. Those who succeed take 1d6 points of damage, but are otherwise unaffected. Those who fail take 1d6 points of damage and are paralyzed for 2 turns (20 minutes). When a victim is paralyzed, the blossomkiller's tendrils move out and begin to wrap themselves around it.\n\nA blossomkiller has 1 hit die for each ten feet of area to a maximum of 9 Hit Dice. Each flower has only three hit points, while the roots have eight hit points each. The roots, tendrils, and flowers of a blossomkiller are not very sturdy, and are easy to cut (AC 9).\n\n## Dew Fronds\n\nDew fronds are found in the jungle areas of Athas, where they easily blend in with the tropical surroundings and foliage. When newly grown, each frond is three to five feet in length and is a yellowish-tan color. The fronds of this plant are usually encountered in groups of four, all growing out of a single stalk. A young plant has a radius of approximately 4 feet and is three to four feet tall. As it feeds, a dew frond plant grows at an alarming rate.\n\nA dew frond lives off of the blood of its victims. As it feeds on more blood, the plant grows, soon reaching a height of fifteen feet and having a radius of 20 feet. The dew frond feeds through use of its sharp, barbed fronds. As a creature passes by one of these plants, it will lash out with its fronds, cutting the creature. To the victim, it will seem like the frond simply shifted, as though moved by the wind, etc. When a dew frond attacks, it does 1d6 points of damage. When it cuts the creature, the barbs dig into its skin, causing the fronds to stick in the wound. The fronds then begin to draw blood from the victim at a rate of 1 hit point per two rounds, until the victim is either drained or breaks free. Breaking free requires three rounds. This can be done more quickly, but doing so results in the victim taking 1d6 points of damage.\n\nA young dew frond plant has 1 hit die and an AC of 10. For each ten hit points of damage a dew frond inflicts on a target, it gains 1 hit die, and its AC is reduced by 1 (to a minimum of AC 0). Also, a dew frond plant grows one foot in height for each hit die it gains. Thus, after inflicting ten points of damage, a dew frond would have 2 Hit Dice, an AC of 9, and be four to five feet tall. After inflicting 30 points, it would have 4 hit dice and an AC of 7. Note that the additional damage inflicted by quickly removing a frond from a wound does not count towards the plant's growth.\n\n## Poisonweed\n\nPoisonweed is found within the forest areas of Athas. Along the roots of this weed grow large, beautiful flowers, bearing bright orange-colored petals and light green-tinted leaves. The flowers of a poisonweed plant are from four to six inches in diameter and are very hard to miss. A single poisonweed plant will bear up to 30 flowers, which are spread over a 20 foot radius.\n\nThese flowers tend to extend out towards foot trails and paths which are commonly used by animals and man-sized travelers in the forest. At the center of a flower is a poison sac, filled with poisonous dust. As a victim touches or brushes against one of these flowers, a large cloud of poison is released into the air affecting all within 15 feet of the plant. Every being inside the affected area must save vs. poison or fall fast asleep, taking 1d6 points of damage as they do so. Those who successfully save remain conscious, but still take the damage. Once asleep, the victim is covered with the dust, which, as the victim breathes it, continues to keep him unconscious. Once the victim is asleep, the poisonweed roots quickly grow around and on its body, until it is completely entangled by them. It takes 3 turns for a poisonweed plant to completely entangle a victim. The poisonweed roots then secrete a corrosive enzyme that slowly eats away at the victim's flesh, eventually killing it. These corrosive enzymes do 1d10 points of damage per round.\n\nPoisonweed plants are difficult to kill, since each time they are hit, they disperse another cloud of poison dust. Each flower on a given plant can generate two clouds of dust before its poison sac is emptied. This means an average plant can create up to 60 poison clouds before being depleted. For each new cloud created, any creatures within the area of effect must again save vs. poison or be rendered unconscious.\n\nEach poisonweed flower has only 2 hit points, but the whole plant has a total of 10 Hit Dice. Poisonweed is immune to cold attacks, but takes double damage from fire-based ones. When a poisonweed plant is killed, it will automatically disperse as many poison clouds as possible before it dies. The only known method of safely killing a poisonweed plant is through the use of defiler magic. When the life source of the plant is drained, it is unable to disperse its dust clouds, and, like all plant life within range of defiler magic, is instantly killed.\n\n## Strangling Vines\n\nStrangling vines are roughly 25 feet in length, usually stretched between three or four trees, most often crossing over footpaths and trails in the forest. The vines have approximately ten leaves per five-foot section; these leaves conceal sharp thorns. The stalk of a strangling vine is brownish-green in color, while the leaves are a shiny, moss-like, deep green.\n\nA strangling vine usually lies drooping between trees, waiting for a victim to pass by. As a suitable prey passes beneath the vine, it will drop suddenly and wrap itself around the prey's neck, strangling it. It will then attempt to pull the victim off the ground, hanging it until it dies.\n\nBecause a strangling vine looks natural in its surroundings, creatures attacked by it suffer a -1 penalty on their surprise rolls.\n\nWhen a strangling vine attacks, its first strike causes 1d10 points of damage, due to the plant's long thorns. Each round after that, when the vine is attempting to strangle its victim, the vine's prey takes 1d6 points of damage. Breaking free of a strangling vine is difficult, requiring a Strength check be made with a -5 penalty. This may only be attempted one time by the victim."
+  },
+  "categories": [
+   "Creatures",
+   "Dark Sun Appendix I Creatures"
+  ]
+ },
+ {
   "id": "cat_psionic",
   "name": "Cat, Psionic",
   "aliases": [
@@ -2455,6 +2651,204 @@
   ]
  },
  {
+  "id": "domestic_animal_i_athas",
+  "name": "Domestic Animal I (Athas)",
+  "aliases": [
+   "Animal, Domestic, Athas, Erdlu",
+   "Animal, Domestic, Athas, Inix",
+   "Animal, Domestic, Athas, Kank",
+   "Animal, Domestic, Athas, Mekillot",
+   "Domestic Animal (Athas) I",
+   "Erdlu",
+   "Inix",
+   "Kank",
+   "Mekillot"
+  ],
+  "collection": "Dark Sun",
+  "sources": [
+   {
+    "book": "Dark Sun Campaign Setting (2400)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Erdlu",
+    "source": "Dark Sun Campaign Setting (2400)",
+    "ecology": {
+     "climateTerrain": "Tablelands/Hinterlands",
+     "frequency": "Common",
+     "organization": "Flock",
+     "activityCycle": "Day",
+     "diet": "Omnivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "50-500 (5d10×10)",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "2",
+     "damage": "1d6/1d4",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Speed",
+     "magicResistance": "Nil",
+     "size": "M (7' tall)",
+     "morale": "Average (10)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    }
+   },
+   {
+    "name": "Inix",
+    "source": "Dark Sun Campaign Setting (2400)",
+    "ecology": {
+     "climateTerrain": "Tablelands/Hinterlands",
+     "frequency": "Uncommon",
+     "organization": "Solitary",
+     "activityCycle": "Day",
+     "diet": "Herbivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1 or 2",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "6",
+      "value": 6
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "2",
+     "damage": "1d6/1d8",
+     "specialAttacks": "Crush",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "H (16'long)",
+     "morale": "Steady (12)",
+     "xp": {
+      "text": "650",
+      "value": 650
+     }
+    }
+   },
+   {
+    "name": "Kank",
+    "source": "Dark Sun Campaign Setting (2400)",
+    "ecology": {
+     "climateTerrain": "Tablelands/Hinterlands",
+     "frequency": "Common",
+     "organization": "Hive",
+     "activityCycle": "Any",
+     "diet": "Omnivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "50-500 (5d10×10)",
+     "armorClass": {
+      "text": "5",
+      "value": 5
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "2",
+      "value": 2
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "1d6",
+     "specialAttacks": "Poison",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "L (8' long)",
+     "morale": "Elite (14)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   },
+   {
+    "name": "Mekillot",
+    "source": "Dark Sun Campaign Setting (2400)",
+    "ecology": {
+     "climateTerrain": "Tablelands/Hinterlands",
+     "frequency": "Rare",
+     "organization": "Solitary",
+     "activityCycle": "Day",
+     "diet": "Omnivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1 or 2",
+     "armorClass": {
+      "text": "7 (9)",
+      "value": 7
+     },
+     "movement": "9",
+     "hitDice": {
+      "text": "11",
+      "value": 11
+     },
+     "thac0": {
+      "text": "9",
+      "value": 9
+     },
+     "attacks": "1",
+     "damage": "1d8",
+     "specialAttacks": "Swallow, crush",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "G (30' long)",
+     "morale": "Steady (12)",
+     "xp": {
+      "text": "6,000",
+      "value": 6000
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "Erdlus are large flightless, featherless birds covered with flaky scales that range in color from pale gray to deep red. An erdlu can weigh as much as 200 pounds and grow to a height of 7 feet.",
+   "sections": {},
+   "fullText": "There are numerous domesticated animals on Athas. Some of the most common ones, at least in the Hinter and Tablelands, are described here.\n\n## Erdlu\n\nErdlus are large flightless, featherless birds covered with flaky scales that range in color from pale gray to deep red. An erdlu can weigh as much as 200 pounds and grow to a height of 7 feet. Its massive, round body has a pair of useless wings that fold in at its sides. A snakelike neck rises to a small round head with a huge, wedge-shaped beak. A pair of powerful, lanky legs extend down from the body and end in four-toed, razor-clawed feet.\n\nErdlus make ideal herd animals because of their temperaments and ability to survive on a variety of foods. They can eat many forms of tough vegetation, as well as snakes, reptiles, and insects. The eggs that erdlus provide are an excellent source of nutrition. A diet of erdlu eggs can keep a human or demihuman alive for months at a time, for the eggs are packed with a variety of nutrients and essential vitamins. If an erdlu egg is eaten raw, it is a substitute for one gallon of water. However, this substitution isn't perfect and can only be used successfully for no more than one week. The meat of an erdlu also makes an excellent meal.\n\nIn groups, erdlus instinctively flock together for protection. If threatened, these creatures usually flee. For short distances of no more than half a mile, erdlus can race along at great speeds (movement rate 18). Their normal walking pace is much slower (movement rate 12). When escape isn't possible, the flock turns and fights as a group. They strike first with sharp beaks (inflicting 1d6 points of damage) then rake with one of their claws (causing 1d4 points of damage).\n\nThe hard scales of an erdlu's wings can be fashioned into shields or even armor (with an AC of 6), its beak can be used to make fine spearheads, and its claws can be crafted into daggers or tools.\n\n## Inix\n\nAn inix is a large lizard that falls between kanks and mekillots for sheer size. It weighs about two tons and grows to lengths of 16 feet. The inix's back is protected by a thick shell, while flexible scales cover its underside.\n\nInixes make spirited mounts. They move at a steady pace for as much as a full day and night without needing rest (movement rate 15), and can reach speeds equivalent to a kank (movement rate 18) for short distances (one mile). They can carry as much as 750 pounds of passengers and cargo. lnix riders often travel in howdahs, small boxlike carriages strapped to the lizard's back. The major drawback to the inix is that it needs large amounts of vegetation and must forage every few hours to maintain its strength. If an inix doesn't get enough to eat, it becomes nearly impossible to control. For this reason, these lizards aren't used on trips where forage land is scarce.\n\nAn inix can attack with its tail, slapping for 1d6 points of damage, and deliver a powerful bite (1d8 points of damage) in a single round. On a natural roll of 20 when making a biting attack, the inix grasps any human-sized or smaller target. This target receives an additional 1d20 points of crushing damage.\n\nlnix shells make very good armor (AC 5), while the flexible scales of an inix's underside can be woven into a fine leather mesh (AC 7).\n\n## Kank\n\nKanks are large docile insects often used as mounts by the people of the Tablelands. A black exoskeleton of chitin covers their segmented bodies. The three body sections are the head, thorax, and abdomen. They weigh as much as 400 pounds, grow to heights of 4 feet at the back, and as long as 8 feet from head to abdomen. Around their mouths they have multijointed pincers that they can use to carry objects, feed themselves, or fight. Six lanky legs descend from their thoraxes. Each ends in a single flexible claw that allows them to grip the surfaces they walk upon.\n\nKanks are often used as caravan mounts. They can travel a full day at their top speed, carrying a 200-pound passenger and 200 pounds of cargo. Kanks make decent herd animals, but usually only elves employ them as such. As kanks can digest almost any sort of organic matter, they can thrive in most terrain types. In addition, these creatures require little special attention. A kank hive instinctively organizes itself into food producers, soldiers, and brood queens.\n\nFood producing kanks secrete melon-sized globules of green honey. These are stored in their abdomens and used to feed the hive's young. (When other sources of food are scarce, this honey is also used to feed the rest of the hive.) Humans and demihumans can live exclusively on this nectar for up to three weeks before their bodies begin demanding other sources of nutrition, such as meats and vegetables. The sweet taste of the nectar is the only thing that attracts herders to these creatures, and domesticated kanks produce more globules than those living in the wild.\n\nWhen the brood queens prepares to lay eggs, the hive digs into an area of extensive vegetation. Each queen can lay 20 to 50 eggs. While the hive waits for the eggs to hatch (it won't move from the spot until they do), the soldier kanks ferociously defend the area from all predators. Herders must wait as well or abandon the hive.\n\nA kank's pincers cause 1d6 points of damage. In addition, a target hit by the pincers must save versus poison or be paralyzed in 2d12 rounds. The effects of the poison wear off after 2d6 hours. Note that only soldier kanks produce poison. Food producing kanks can fight if necessary, but brood queens never join in a battle-even to defend themselves or their young.\n\nWhile the globules of honey produced by kanks are sweet and good tasting, only the most desperate carrion eater will consume kank flesh. When a kank dies, its body produces chemicals that drench the meat with a foul-smelling odor that can make even the hungriest giant sick.\n\nKank chitin can be fashioned into armor (AC 5), though its brittle nature makes it susceptible to shattering. Every time the armor is hit, there's a 20% chance it will shatter and be rendered useless.\n\n## Mekillot\n\nMekillots are mighty lizards weighing up to six tons. They have huge, mound-shaped bodies growing to lengths of 30 feet. A thick shell covers the back and head of a mekillot, providing protection from the sun and good defense (AC 7) against attacks. Its underside has a softer shell that's more vulnerable to damage (AC 9).\n\nMekillots have savage dispositions, but their size and great strength make them excellent caravan beasts. A hitched pair of mekillots can pull a wagon weighing up to 20 tons at a slow, plodding pace. Caravan leaders must be prepared for their unpredictable natures, however. As they can never be truly tamed, the stubborn creatures have been known to turn off the road and go wandering for no apparent reason-still drawing their loaded wagons. Mekillots are also noted for eating their handlers and other members of a caravan team. Psionicist handlers are best equipped to deal with these difficult beasts.\n\nIn combat, a mekillot's long tongue strikes with amazing speed and power (inflicting 1d8 points of damage). On a natural roll of 20, the tongue grasps the target it hit and pulls it toward the mekillot's gaping maw. The target must save versus paralyzation or be swallowed whole. Swallowed beings are nearly helpless. They can't use any attack forms except for psionics, and after 2d6 hours they are consumed by the beast's digestive juices.\n\nMekillots have a second special attack form, but it's used as a purely defensive reaction. When something crawls beneath a mekillot, the creature instinctively drops to its belly to protect its softer undershell. The weight of the mekillot causes crushing damage (2d12 points), but the beast may also sustain injury depending on what it falls upon."
+  },
+  "categories": [
+   "Creatures",
+   "Lizards",
+   "Dark Sun Campaign Setting Creatures"
+  ]
+ },
+ {
   "id": "dragon",
   "name": "Dragon (Athas)",
   "aliases": [],
@@ -2660,6 +3054,207 @@
   "categories": [
    "Creatures",
    "Dark Sun Appendix I Creatures"
+  ]
+ },
+ {
+  "id": "drake_mystara",
+  "name": "Drake (Mystara)",
+  "aliases": [
+   "Colddrake",
+   "Drake, Mystaran, Colddrake",
+   "Drake, Mystaran, Elemental Drake",
+   "Drake, Mystaran, Mandrake",
+   "Drake, Mystaran, Wooddrake",
+   "Elemental Drake",
+   "Mandrake",
+   "Mystaran Drake",
+   "Wooddrake"
+  ],
+  "collection": "Dark Sun",
+  "sources": [
+   {
+    "book": "Monstrous Compendium Mystara Appendix (2501)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Mandrake",
+    "source": "Monstrous Compendium Mystara Appendix (2501)",
+    "ecology": {
+     "climateTerrain": "Any",
+     "frequency": "Rare",
+     "organization": "Cells",
+     "activityCycle": "Day",
+     "diet": "Omnivore",
+     "intelligence": "High (13-14)",
+     "treasure": "R (E)",
+     "alignment": "Any chaotic"
+    },
+    "combat": {
+     "numberAppearing": "1d4",
+     "armorClass": {
+      "text": "0",
+      "value": 0
+     },
+     "movement": "12, Fl 3 (D)",
+     "hitDice": {
+      "text": "3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "3",
+     "damage": "1d2/1d2/1d6",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Spell immunities",
+     "magicResistance": "Nil",
+     "size": "M (6' long)",
+     "morale": "Steady (12)",
+     "xp": {
+      "text": "270",
+      "value": 270
+     }
+    }
+   },
+   {
+    "name": "Wooddrake",
+    "source": "Monstrous Compendium Mystara Appendix (2501)",
+    "ecology": {
+     "climateTerrain": "Any forest",
+     "frequency": "Rare",
+     "organization": "Cells",
+     "activityCycle": "Day",
+     "diet": "Omnivore",
+     "intelligence": "High (13-14)",
+     "treasure": "R (E)",
+     "alignment": "Any chaotic"
+    },
+    "combat": {
+     "numberAppearing": "1d4",
+     "armorClass": {
+      "text": "0",
+      "value": 0
+     },
+     "movement": "12, Fl 3 (D)",
+     "hitDice": {
+      "text": "4",
+      "value": 4
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "3",
+     "damage": "1d2/1d2/1d8",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Spell immunities",
+     "magicResistance": "Nil",
+     "size": "M (3-5' long)",
+     "morale": "Steady (12)",
+     "xp": {
+      "text": "420",
+      "value": 420
+     }
+    }
+   },
+   {
+    "name": "Colddrake",
+    "source": "Monstrous Compendium Mystara Appendix (2501)",
+    "ecology": {
+     "climateTerrain": "Cold regions",
+     "frequency": "Rare",
+     "organization": "Cells",
+     "activityCycle": "Night",
+     "diet": "Omnivore",
+     "intelligence": "High (13-14)",
+     "treasure": "R (E)",
+     "alignment": "Any chaotic"
+    },
+    "combat": {
+     "numberAppearing": "1d4",
+     "armorClass": {
+      "text": "0",
+      "value": 0
+     },
+     "movement": "12, Fl 3 (D)",
+     "hitDice": {
+      "text": "5",
+      "value": 5
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "3",
+     "damage": "1d2/1d2/2d4",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Spell immunities",
+     "magicResistance": "Nil",
+     "size": "S (3-4' long)",
+     "morale": "Steady (12)",
+     "xp": {
+      "text": "650",
+      "value": 650
+     }
+    }
+   },
+   {
+    "name": "Elemental Drake",
+    "source": "Monstrous Compendium Mystara Appendix (2501)",
+    "ecology": {
+     "climateTerrain": "Any (see below)",
+     "frequency": "Very rare",
+     "organization": "Cells",
+     "activityCycle": "Any",
+     "diet": "Omnivore",
+     "intelligence": "High (13-14)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1d4",
+     "armorClass": {
+      "text": "0",
+      "value": 0
+     },
+     "movement": "12, Fl 3 (D)",
+     "hitDice": {
+      "text": "6",
+      "value": 6
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "3",
+     "damage": "1d3/1d3/1d8+2",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Spell immunities",
+     "magicResistance": "Nil",
+     "size": "L (8' long)",
+     "morale": "Elite (14)",
+     "xp": {
+      "text": "975",
+      "value": 975
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "In its true form, a drake resembles a small dragon with tiny wings and without front legs. The wings can support only slow flight for up to an hour at a time.",
+   "sections": {
+    "combat": "Drakes are extremely intelligent and clever; they tell lies as needed, and surrender rather than fight to the death.\n\nIn human or demihuman form, a drake can use any weapon permitted to thieves. The attack and damage information given above applies to dragon-kin form only.\n\nAll drakes are immune to spells of 4th level or less. They can cancel this immunity for one round by concentrating – to receive a cure wounds spell, for example. They make saving throws as wizards of a level equal to their Hit Dice.\n\nA protecrion from evil (or good, as appropriate) spell holds drakes at bay.\n\nAll drakes are thieves, having all the class abilities of a 5th-level thief (PP 50%, OL 42%, F/RT 40%, MS 40%, HS 31%, HN 20%, CW 90%, RL 25%; backstab ×3). This can be a weakness as well as a virtue. For many drakes, theft is an obsession, like the disorder of kleptomania among humans. (The difficulty of a theft, not the value of the goods stolen, is what interests a drake. Thus, nearly worthless trinkets kept under lock, key, and burly guard would be far more desirable to a drake than a jewel-encrusted golden crown lying beside a road.)\n\nGiven their thief abihaes, it is natural that drakes prefer to attack by stealth whenever possible, and to take their enermes by surpnse and from a posiaon of advantage.\n\n## Habitat/Society\n\nThe drakes have long been considered a branch of the draconian family, which includes dragons and wyverns, because the drakes' true form closely resembles a dragon. Their shapechanging ability is simdar to that of Mystara's gold dragons as well. However, a hsiao scholar has demonstrated convincingly that the mandrakes, wooddrakes, and colddrakes are in fact related to Mystara's puckish fairykind.\n\nLong ago, drakes devoted themselves to the cause of chaos. Their aim was to keep the world unstable – just unstable enough so it wouldn't progress to the point at which it could destroy itself. These drakes recalled a time when human technology almost destroyed Mystara, and they did not wish to see such events repeated.\n\nThe ideology of chaos is no longer such a conscious concern of drakes, rather, it has become an integral part of their nature, attitudes, and tendencies.\n\nChaotic evil drakes act in any way they wish and see no need to justify their behavior to anyone. These drakes revel in the company of other chaotic evil beings, and enjoy corrupting people into selfishness and wanton destruction. Chaotic neutral drakes have the same disregard for the opimons of others, but they are not actively malicious.\n\nChaotic good drakes, however, still seek a good end through chaos, and are not simply self-serving. They may take it upon themselves to pursue good chaos through adventuring; they seek out places where corrupt order has taken a firm hold (lawful evil philosophy is their nemesis), and try to overthrow it. They believe that all order is inherently corrupt, and only in anarchy can nature properly assert itself. The task of destroying all order is simply too vast, however. Therefore, they reason, it is best to concentrate on tyranny and the like – places where law has obviously gone bad. In fighting evil law, good drakes may be temporary allies with lawful good or even lawful neutral beings.\n\nDrakes are found singly or in small groups, usually among humanoids who are unaware of their true nature. These “cells” of drakes have contact with other cells, creating a network of contacts that may span continents. These contacts are very useful for travel, to establish a new identity if a drake's true nature is uncovered, and for less respectable ends such as fencing stolen goods. (Some chaotic evil drakes use their contacts to help human thieves unload “hot” goods to distant huyen – for a generous cut in the profits, naturally.)\n\nBoth alignments of chaotic drakes are very fond of pranks and tricks, and have an acute sense of humor.\n\n## Ecology\n\nTo promote their chaotic goals, the drakes infiltrated the societies of men, elves, dwarves, halflings, and gnomes. There they subtly promoted their philosophy of chaos, nudging their neighbors into strife and disarray.\n\nDrakes are omnivores. They eat balanced diets much like those of humans and demihumans. They do enjoy raw meat much more than most humans do, however.",
+    "habitatSociety": "The drakes have long been considered a branch of the draconian family, which includes dragons and wyverns, because the drakes' true form closely resembles a dragon. Their shapechanging ability is simdar to that of Mystara's gold dragons as well. However, a hsiao scholar has demonstrated convincingly that the mandrakes, wooddrakes, and colddrakes are in fact related to Mystara's puckish fairykind.\n\nLong ago, drakes devoted themselves to the cause of chaos. Their aim was to keep the world unstable – just unstable enough so it wouldn't progress to the point at which it could destroy itself. These drakes recalled a time when human technology almost destroyed Mystara, and they did not wish to see such events repeated.\n\nThe ideology of chaos is no longer such a conscious concern of drakes, rather, it has become an integral part of their nature, attitudes, and tendencies.\n\nChaotic evil drakes act in any way they wish and see no need to justify their behavior to anyone. These drakes revel in the company of other chaotic evil beings, and enjoy corrupting people into selfishness and wanton destruction. Chaotic neutral drakes have the same disregard for the opimons of others, but they are not actively malicious.\n\nChaotic good drakes, however, still seek a good end through chaos, and are not simply self-serving. They may take it upon themselves to pursue good chaos through adventuring; they seek out places where corrupt order has taken a firm hold (lawful evil philosophy is their nemesis), and try to overthrow it. They believe that all order is inherently corrupt, and only in anarchy can nature properly assert itself. The task of destroying all order is simply too vast, however. Therefore, they reason, it is best to concentrate on tyranny and the like – places where law has obviously gone bad. In fighting evil law, good drakes may be temporary allies with lawful good or even lawful neutral beings.\n\nDrakes are found singly or in small groups, usually among humanoids who are unaware of their true nature. These “cells” of drakes have contact with other cells, creating a network of contacts that may span continents. These contacts are very useful for travel, to establish a new identity if a drake's true nature is uncovered, and for less respectable ends such as fencing stolen goods. (Some chaotic evil drakes use their contacts to help human thieves unload “hot” goods to distant huyen – for a generous cut in the profits, naturally.)\n\nBoth alignments of chaotic drakes are very fond of pranks and tricks, and have an acute sense of humor.\n\n## Ecology\n\nTo promote their chaotic goals, the drakes infiltrated the societies of men, elves, dwarves, halflings, and gnomes. There they subtly promoted their philosophy of chaos, nudging their neighbors into strife and disarray.\n\nDrakes are omnivores. They eat balanced diets much like those of humans and demihumans. They do enjoy raw meat much more than most humans do, however.",
+    "ecology": "To promote their chaotic goals, the drakes infiltrated the societies of men, elves, dwarves, halflings, and gnomes. There they subtly promoted their philosophy of chaos, nudging their neighbors into strife and disarray.\n\nDrakes are omnivores. They eat balanced diets much like those of humans and demihumans. They do enjoy raw meat much more than most humans do, however."
+   },
+   "fullText": "The drakes of Mystara are divided into two groups: chaotic and elemental. How closely related these groups are is a matter of disagreement among sages. In both cases, however, the drake is a man-sized creature.\n\nIn its true form, a drake resembles a small dragon with tiny wings and without front legs. The wings can support only slow flight for up to an hour at a time. However, drakes are most often encountered in a human or demihuman form; each of the four varieties can assume the form of one or two particular races (see details below). All drakes can use this polymorph power as often they desire, changing back and forth from draconian to nondraconian guise.\n\nDrakes have no breath weapons or spellcasting abilities, but they can speak the language(s) befitting their polymorphed guise. They may be evil or good (50% chance of each) but, except for elemental drakes, are always chaotic.\n\n## Combat\n\nDrakes are extremely intelligent and clever; they tell lies as needed, and surrender rather than fight to the death.\n\nIn human or demihuman form, a drake can use any weapon permitted to thieves. The attack and damage information given above applies to dragon-kin form only.\n\nAll drakes are immune to spells of 4th level or less. They can cancel this immunity for one round by concentrating – to receive a cure wounds spell, for example. They make saving throws as wizards of a level equal to their Hit Dice.\n\nA protecrion from evil (or good, as appropriate) spell holds drakes at bay.\n\nAll drakes are thieves, having all the class abilities of a 5th-level thief (PP 50%, OL 42%, F/RT 40%, MS 40%, HS 31%, HN 20%, CW 90%, RL 25%; backstab ×3). This can be a weakness as well as a virtue. For many drakes, theft is an obsession, like the disorder of kleptomania among humans. (The difficulty of a theft, not the value of the goods stolen, is what interests a drake. Thus, nearly worthless trinkets kept under lock, key, and burly guard would be far more desirable to a drake than a jewel-encrusted golden crown lying beside a road.)\n\nGiven their thief abihaes, it is natural that drakes prefer to attack by stealth whenever possible, and to take their enermes by surpnse and from a posiaon of advantage.\n\n## Habitat/Society\n\nThe drakes have long been considered a branch of the draconian family, which includes dragons and wyverns, because the drakes' true form closely resembles a dragon. Their shapechanging ability is simdar to that of Mystara's gold dragons as well. However, a hsiao scholar has demonstrated convincingly that the mandrakes, wooddrakes, and colddrakes are in fact related to Mystara's puckish fairykind.\n\nLong ago, drakes devoted themselves to the cause of chaos. Their aim was to keep the world unstable – just unstable enough so it wouldn't progress to the point at which it could destroy itself. These drakes recalled a time when human technology almost destroyed Mystara, and they did not wish to see such events repeated.\n\nThe ideology of chaos is no longer such a conscious concern of drakes, rather, it has become an integral part of their nature, attitudes, and tendencies.\n\nChaotic evil drakes act in any way they wish and see no need to justify their behavior to anyone. These drakes revel in the company of other chaotic evil beings, and enjoy corrupting people into selfishness and wanton destruction. Chaotic neutral drakes have the same disregard for the opimons of others, but they are not actively malicious.\n\nChaotic good drakes, however, still seek a good end through chaos, and are not simply self-serving. They may take it upon themselves to pursue good chaos through adventuring; they seek out places where corrupt order has taken a firm hold (lawful evil philosophy is their nemesis), and try to overthrow it. They believe that all order is inherently corrupt, and only in anarchy can nature properly assert itself. The task of destroying all order is simply too vast, however. Therefore, they reason, it is best to concentrate on tyranny and the like – places where law has obviously gone bad. In fighting evil law, good drakes may be temporary allies with lawful good or even lawful neutral beings.\n\nDrakes are found singly or in small groups, usually among humanoids who are unaware of their true nature. These “cells” of drakes have contact with other cells, creating a network of contacts that may span continents. These contacts are very useful for travel, to establish a new identity if a drake's true nature is uncovered, and for less respectable ends such as fencing stolen goods. (Some chaotic evil drakes use their contacts to help human thieves unload “hot” goods to distant huyen – for a generous cut in the profits, naturally.)\n\nBoth alignments of chaotic drakes are very fond of pranks and tricks, and have an acute sense of humor.\n\n## Ecology\n\nTo promote their chaotic goals, the drakes infiltrated the societies of men, elves, dwarves, halflings, and gnomes. There they subtly promoted their philosophy of chaos, nudging their neighbors into strife and disarray.\n\nDrakes are omnivores. They eat balanced diets much like those of humans and demihumans. They do enjoy raw meat much more than most humans do, however.\n\n## Mandrake\n\nThese tan drakes can change into human form, and they enjoy the company of men. They often hold minor jobs in stables and taverns in towns (never in positions of importance or power), and may pretend to be adventurers. They steal food from town storehouses, and valuables from wandering townsfolk.\n\nSome mandrakes may actually join thieves' guilds and improve their abilities, though most avoid such lawfulness.\n\n## Wooddrake\n\nIn their true form, wooddrakes are dark green. They also can assume elf and halfling forms. Otherwise, they're very similar in habits to mandrakes, and are sometimes discovered amidst elven or halfling communities.\n\n## Colddrake\n\nThese white drakes shun the light of day, living deep underground (usually in icy caverns). They can change themselves into dwarf and gnome forms, and can sometimes be found amidst an underground dwarf or gnome community.\n\n## Elemental Drake\n\nElemental drakes include four species (one for each element). They are distant cousins of the drakes described above, which are more common. Airdrakes are blue, earthdrakes are brown, flamedrakes are red, and water drakes are sea green. (Note: The Monstrous Manual describes a dragonet called the “fire drake”. This creature is entirely different from the Mystaran flamedrake.)\n\n## Combat\n\nElemental drakes are immune to normal and silver weapons; a magical weapon is needed to damage them.\n\nOn the Prime Material Plane, elemental drakes can take the forms of young giants (1 to 4 feet shorter than normal), but they cannot throw rocks in those forms, and can only inflict 2d6 points of damage in hand-to-hand combat (instead of the normal damage done by the giant form). An airdrake can assume the form of a cloud giant; an earthdrake, a stone giant; a flamedrake, a fire giant; and a waterdrake, a storm giant.\n\nElemental drakes share the ahdities, immunities, and vulnerabilities of the more common drakes described above: thieves' skills, spell immunities, and the hedging effects of a protection from evil or good spell.\n\nOn their home planes, elemental drakes cannot change into giant forms; instead, they assume the form if a small elemental, with all the abilities of that form (treat them as a 6 Hit Dice elemental in size and ability).\n\n## Habitat/Society\n\nThese creatures live on the elemental planes, and are very rare on the Prime Material Plane. They cannot normally travel between the planes, but may “ride” along with an elemental or other creature, either to or from their plane of origin. On the Prime Material Plane, elemental drakes are sometimes found amid the real giants whose form they can take, acting for their own pulposes. The nature of these purposes is elusive. For the most part, elemental drakes seem content simply to observe what goes on. Perhapse they are spies and informants for the elemental planes' rulers, keeping those suzerains well informed about what goes on amongst giantkind.\n\nLike the chaotic drakes, the elemental drakes arrange themselves in “cells” of individuals who can assist each other, while maintaining their “cover” in humanoid society.\n\n## Ecology\n\nElemental drakes are omnivores. Like other drakes, their diet closely matches that of the humanoids they can resemble. In addition, these drakes are nourished by frequent contact with their native element. Given the giants whose shapes they take, arranging such contact is no difficulty nor is it something that would attract attention.\n\nAn elemental drake deprived of contact with its native element will, over the course of days, become weakened (not to mention irritable). Of course, this differs little from the effects of food and water deprivation on humans.\n\nThe origin of the elemental drakes is hotly debated among sages. One camp believes the drakes are all descended from a minor subspecies of dragon that adapted to life on the Elemental planes. The other side holds that the drake-shape is a coincidental shape evolved by elemental life. Just to confuse things, some rogue thinkers assert that elemental drakes may be the result of magical crossbreeding of elementals and dragons."
+  },
+  "categories": [
+   "Creatures",
+   "Mystara Appendix Creatures"
   ]
  },
  {
@@ -5469,6 +6064,443 @@
   "categories": [
    "Creatures",
    "Dark Sun Appendix I Creatures"
+  ]
+ },
+ {
+  "id": "herd_animal_athas",
+  "name": "Herd Animal (Athas)",
+  "aliases": [
+   "Animal, Herd, Jankz",
+   "Animal, Herd, Kip",
+   "Animal, Herd, Z'tal",
+   "Jankz",
+   "Kip",
+   "Z'tal"
+  ],
+  "collection": "Dark Sun",
+  "sources": [
+   {
+    "book": "MC12 Monstrous Compendium Dark Sun Appendix I: Terrors of the Desert (2405)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Kip",
+    "source": "MC12 Monstrous Compendium Dark Sun Appendix I: Terrors of the Desert (2405)",
+    "ecology": {
+     "climateTerrain": "Scrub Plains",
+     "frequency": "Common",
+     "organization": "Herd",
+     "activityCycle": "Night",
+     "diet": "Omnivore",
+     "intelligence": "Animal (1)",
+     "treasure": "See below",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-100",
+     "armorClass": {
+      "text": "4",
+      "value": 4
+     },
+     "movement": "6",
+     "hitDice": {
+      "text": "1+2",
+      "value": 1
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "2",
+     "damage": "1-3",
+     "specialAttacks": "Pheromones",
+     "specialDefenses": "Pheromones",
+     "magicResistance": "Nil",
+     "size": "S (2-4')",
+     "morale": "Average (8)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    }
+   },
+   {
+    "name": "Z'tal",
+    "source": "MC12 Monstrous Compendium Dark Sun Appendix I: Terrors of the Desert (2405)",
+    "ecology": {
+     "climateTerrain": "Any",
+     "frequency": "Common",
+     "organization": "Leap",
+     "activityCycle": "Day",
+     "diet": "Omnivore",
+     "intelligence": "Non- (0)",
+     "treasure": "See below",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-20",
+     "armorClass": {
+      "text": "5",
+      "value": 5
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "2+2",
+      "value": 2
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "2",
+     "damage": "1, 1-6",
+     "specialAttacks": "Sonics",
+     "specialDefenses": "Sonics",
+     "magicResistance": "Nil",
+     "size": "S (2-3')",
+     "morale": "Unsteady (5)",
+     "xp": {
+      "text": "120",
+      "value": 120
+     }
+    }
+   },
+   {
+    "name": "Jankz",
+    "source": "MC12 Monstrous Compendium Dark Sun Appendix I: Terrors of the Desert (2405)",
+    "ecology": {
+     "climateTerrain": "Sandy wastes, stony barrens",
+     "frequency": "Common",
+     "organization": "Community",
+     "activityCycle": "Night",
+     "diet": "Herbivore",
+     "intelligence": "Animal (1)",
+     "treasure": "K,Q,U",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-1000",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "1+1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "1",
+     "specialAttacks": "Poison",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "T (1')",
+     "morale": "Steady (11)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "The kip is a shy, six-legged, armored creature that digs and eats roots of plants and trees. Their supple, armor-like covering makes excellent durable leather goods.",
+   "sections": {
+    "combat": "Kips are generally non-combatant and prefer to amble away when approached. Thus, they are easily herded. They will only fight if cornered or to protect their young. Kips use pheromones to protect themselves. Pheromones are secreted chemicals that produce an emotional response in the victim. Once a day a kip can release an 8-cubic-foot cloud of invisible, gaseous chemicals. Creatures within the gas cloud must save versus poison or suffer apathy. If effected, the victim will cease caring about anything, including drinking water, for a period of 1d8 turns. Exposed creatures or individuals can be herded along or made to drink, but they really don't care if they live or die. Because of their high resistance to poison and the ability to focus, dwarves are +4 on their saving throws against the pheromone cloud.",
+    "habitatSociety": "Kips bear offspring twice a year. A litter will contain 2-6 leatherettes, which mature in 3–5 months. Until mobile, the young fasten themselves to folds in the mother's skin and ride along with her as she moves. Kip are one of the few creatures on Athas that eat brambleweed, as their armor temporarily protects them as they dig out and expose the sweet roots.",
+    "ecology": "Kip herds provide a staple of meat and leather goods in most dwarven communities. Roasted, an adult kip will feed two very hungry dwarves; made into a stew, the meat and broth will easily feed six. Kips and dwarves seem to be complementary in pace and temperament. Dwarven communities keep the kip herd in a slow, constant motion since kip tend to destroy roots of growing plants. Their elongated, pointy snouts and keen sense of smell aid them in their search for food. Kips will eat anything that doesn't put up a fight, including garbage.\n\nDwarves with animal husbandry skill can safely milk the pheromones from an adult, but the chemical will lose all potency within 48 hours. Only a small amount of pheromonal fluid can be milked from each animal. A turn spent milking a kip will produce enough fluid to create a small (one cubic foot) pheromone cloud."
+   },
+   "fullText": "Many animals are used on Athas for food, clothing, or weapons. Some have been partially domesticated or are stupid enough to allow themselves to be captured and herded.\n\n## Kip\n\nThe kip is a shy, six-legged, armored creature that digs and eats roots of plants and trees. Their supple, armor-like covering makes excellent durable leather goods.\n\nThe leathered kip grows from 2'-4' in length. Kips are covered with a horny armor that is segmented into nine separate plates. They have elongated, pointed snouts and very small, beady eyes located on each side of their snouts. The eyes are protected by a glass-like covering that protects them while digging. The sharp, strong foreclaws enable the creature to dig. Their short, stubby, hind legs only allow them to amble around slowly.\n\nKips communicate via a series of low grunts. Although not a true language, dwarven kip-herders have learned to mimic the sounds in order to better control the herd. Kip language can be learned at a cost of a single non-weapon proficiency slot. As with other languages, a simple check should be made against a character's Intelligence for successful communication. Failure means: 1) the kip doesn't understand and ignores the attempted communication; 2) the wrong information is conveyed.\n\n## Combat\n\nKips are generally non-combatant and prefer to amble away when approached. Thus, they are easily herded. They will only fight if cornered or to protect their young. Kips use pheromones to protect themselves. Pheromones are secreted chemicals that produce an emotional response in the victim. Once a day a kip can release an 8-cubic-foot cloud of invisible, gaseous chemicals. Creatures within the gas cloud must save versus poison or suffer apathy. If effected, the victim will cease caring about anything, including drinking water, for a period of 1d8 turns. Exposed creatures or individuals can be herded along or made to drink, but they really don't care if they live or die. Because of their high resistance to poison and the ability to focus, dwarves are +4 on their saving throws against the pheromone cloud.\n\n## Habitat/Society\n\nKips bear offspring twice a year. A litter will contain 2-6 leatherettes, which mature in 3–5 months. Until mobile, the young fasten themselves to folds in the mother's skin and ride along with her as she moves. Kip are one of the few creatures on Athas that eat brambleweed, as their armor temporarily protects them as they dig out and expose the sweet roots.\n\n## Ecology\n\nKip herds provide a staple of meat and leather goods in most dwarven communities. Roasted, an adult kip will feed two very hungry dwarves; made into a stew, the meat and broth will easily feed six. Kips and dwarves seem to be complementary in pace and temperament. Dwarven communities keep the kip herd in a slow, constant motion since kip tend to destroy roots of growing plants. Their elongated, pointy snouts and keen sense of smell aid them in their search for food. Kips will eat anything that doesn't put up a fight, including garbage.\n\nDwarves with animal husbandry skill can safely milk the pheromones from an adult, but the chemical will lose all potency within 48 hours. Only a small amount of pheromonal fluid can be milked from each animal. A turn spent milking a kip will produce enough fluid to create a small (one cubic foot) pheromone cloud.\n\n## Z'tal\n\nZ'tal are small, upright lizards that hop in shepherded leaps across Athas. They are very stupid and are known to stampede when panicked.\n\nZ'tal jump wherever they go on powerful hind legs that end in sharp talons. Their small head is rounded in the back with a sharp, hard point on the end. Their long, thick tail is used for balance when they hop. The vestigial forearms and claws are seldom used. Varying in shades of tans and browns, z'tal are covered by sharp, feather-like scales.\n\nZ'tal constantly make a series of chirps, squeaks, and squawks. These noises are intended predominantly to keep the herd within a single area. When threatened, z'tal scream and run.\n\n## Combat\n\nZ'tal emit a piercing scream when frightened. The sonic intensity of the scream is so great that any being with normal hearing within a 100' range must save versus petrification or be overcome by vertigo. A successful save means that the victim is able to fight off the effects, but suffers a -2 to any rolls that require concentration (fighting, spellcasting, psionics, etc.). A failed save drops the victim to the ground unable to determine which direction is up. No combat, psionics, or spellcasting is possible until the creatures stop screaming or move out of range. Covering one's ears before the scream gives a +2 bonus to the saving throw. Filling the ears with wax, cotton, or some other substance adds a +4 bonus to the saving throw. Silence magics may negate the vertigo effects. The deaf are unaffected.\n\nIn desperate situations, the z'tal will defend itself by rapidly bouncing or rubbing against its adversary, scraping its razorsharp scales against its opponent and causing 1d6 damage per round. The peck of a z'tal only causes a single point of damage.\n\n## Habitat/Society\n\nZ'tals are well suited for life in the desert. They require little water and can sustain themselves through foraging. Z'tal travel in groups called leaps and are acknowledged as perhaps the most stupid and timid of creatures on Athas. They sometimes accidentally die by running off cliffs or into the Sea of Silt if chased.\n\nAbout once a month the female digs a small hole and lays a clutch of 1-3 eggs. The eggs are immediately forgotten and left to fend for themselves. The eggs are not edible by any known creature because z'tals' scales develop almost immediately after conception.\n\nThe rear talons of z'tal are used to dig out small insects and seedlings, which the z'tal crushes with its beak. Docile creatures except when frightened, one screaming z'tal will soon stampede the entire leap of lizards.\n\n## Ecology\n\nZ'tal meat is dense and coarse, though the hind quarters (drumsticks) and tail of an adult z'tal make excellent eating (once the scales have been carefully removed). Roasted, the three pieces will feed six hungry individuals or one half-giant. Z'tal meat makes an excellent base for soup; a single z'tal cooked this way will easily feed a dozen hungry, man-sized creatures. The sharp, flexible feather-scales are frequently used as small knives and razors. The scales dull after a week of regular use and can not be resharpened.\n\n## Jankx\n\nThese furred mammals live in burrow communities in the desert. Although they represent a possible prime source of food or clothing, most people think they are too dangerous to bother.\n\nStanding about 1' tall on their hind legs, jankx have a small, pointy head and internal cheek pouches that allow them to carry food or water when they run. Jankx have long, sleek bodies and four short, muscular legs. Golden in color, their pelts are highly prized for trade.\n\nJankx communicate in a series of ultrasonic squeaks and barks that are inaudible to humanoid ears.\n\n## Combat\n\nJankx have spurs and poison sacs located on the underside of each limb near the paw. In combat a jankx will attempt to hook its adversary with a spur. The spur attack inflicts 1d2 points of damage per hit. A successful hit also means that the poison has been injected (save vs. poison for no effect). If the victim fails to save, tremendous pain follows as the area injected with the poison begins to wither (limb, torso, head, etc.) Only the region in which the poison was injected will be effected; the thick poison does not travel throughout the entire body. The effected area will shrivel and become useless at a rate of 1' diameter per round. The poison can be negated by neutralize poison; slow poison will limit the effects to 1' per hour. The victim is capable of no other action except to scream in pain until the poison runs its course. If injected into the head, the poison will cause the unfortunate victim to lose one point of Intelligence per turn until their intelligence reaches zero. The victim then becomes comatose and will eventually die of starvation.\n\n## Habitat/Society\n\nJankx live in a complex community of underground passageways. Their burrows contain different living, storage, and sleeping areas. Food storage and deep water supplies are always closely guarded. Traditional family units' tunnels always interconnect with other jankx families. Jankx sleep through the day and emerge at dusk for a night of foraging. Their small paws are very well evolved for digging and handling small items.\n\n## Ecology\n\nThose who consider themselves jankx “herders” are more trappers than anything. Jankx are usually snared when they are on their nightly forays. A herder hovel is always built either above ground or on solid stone to prevent jankx from burrowing underneath the hovel and killing the herder. Jankx meat is considered gamey but palatable. Due to the difficult position of the poison sacs, caution should be taken in preparing jankx meat. A general rule is one jankx for elves and humans, more for others. Caution must always be exercised when cooking jankx meat. When cooked, the burning flesh emits an odor that sends any nearby jankx into a rage. If cooked too close to a jankx community, a horde of jankx will invariably find the source of the odor and attack the diners."
+  },
+  "categories": [
+   "Creatures",
+   "Dark Sun Appendix I Creatures"
+  ]
+ },
+ {
+  "id": "human_athas",
+  "name": "Human (Athas)",
+  "aliases": [
+   "Human (Dune Trader)",
+   "Human, Dune Trader",
+   "Human, Ex-gladiators",
+   "Human, Ex-slaves",
+   "Human, Herdsman",
+   "Human, Nobles",
+   "Human, Templars"
+  ],
+  "collection": "Dark Sun",
+  "sources": [
+   {
+    "book": "Monstrous Compendium Dark Sun Appendix II: Terrors Beyond Tyr (2433)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Ex-slave",
+    "source": "Monstrous Compendium Dark Sun Appendix II: Terrors Beyond Tyr (2433)",
+    "ecology": {
+     "climateTerrain": "Any land",
+     "frequency": "Common",
+     "organization": "Tribe",
+     "activityCycle": "Day",
+     "diet": "Omnivore",
+     "intelligence": "Average (8-10)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "4-24 (4d6)",
+     "armorClass": {
+      "text": "8",
+      "value": 8
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "2+2",
+      "value": 2
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "By weapon",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M (6' tall)",
+     "morale": "Steady (11-12)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   },
+   {
+    "name": "Herdsman",
+    "source": "Monstrous Compendium Dark Sun Appendix II: Terrors Beyond Tyr (2433)",
+    "ecology": {
+     "climateTerrain": "Any land",
+     "frequency": "Common",
+     "organization": "Douars",
+     "activityCycle": "Day",
+     "diet": "Omnivore",
+     "intelligence": "Average (8-10)",
+     "treasure": "Nil",
+     "alignment": "Lawful neutral"
+    },
+    "combat": {
+     "numberAppearing": "3-36 (3d12)",
+     "armorClass": {
+      "text": "9",
+      "value": 9
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "3+2",
+      "value": 3
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "By weapon",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M (6' tall)",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   },
+   {
+    "name": "Dune Trader",
+    "source": "Monstrous Compendium Dark Sun Appendix II: Terrors Beyond Tyr (2433)",
+    "ecology": {
+     "climateTerrain": "Any land",
+     "frequency": "Uncommon",
+     "organization": "House/guild",
+     "activityCycle": "Day",
+     "diet": "Omnivore",
+     "intelligence": "Very (11-12)",
+     "treasure": "W",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-4 (1d4)",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "5",
+      "value": 5
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "By weapon",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M (6' tall)",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   },
+   {
+    "name": "Ex-gladiator",
+    "source": "Monstrous Compendium Dark Sun Appendix II: Terrors Beyond Tyr (2433)",
+    "ecology": {
+     "climateTerrain": "Any land",
+     "frequency": "Uncommon",
+     "organization": "Tribe",
+     "activityCycle": "Day",
+     "diet": "Omnivore",
+     "intelligence": "Average (5-10)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "2-8 (2d4)",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "5",
+      "value": 5
+     },
+     "thac0": {
+      "text": "16",
+      "value": 16
+     },
+     "attacks": "1",
+     "damage": "By weapon",
+     "specialAttacks": "See below",
+     "specialDefenses": "See below",
+     "magicResistance": "Nil",
+     "size": "M (6' tall)",
+     "morale": "Elite (15-16)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    }
+   },
+   {
+    "name": "Noble",
+    "source": "Monstrous Compendium Dark Sun Appendix II: Terrors Beyond Tyr (2433)",
+    "ecology": {
+     "climateTerrain": "Any land",
+     "frequency": "Uncommon",
+     "organization": "Varies",
+     "activityCycle": "Day",
+     "diet": "Omnivore",
+     "intelligence": "Average (8-10)",
+     "treasure": "M",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-4 (1d4)",
+     "armorClass": {
+      "text": "8",
+      "value": 8
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "By weapon",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M (6' tall)",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    }
+   },
+   {
+    "name": "Templar",
+    "source": "Monstrous Compendium Dark Sun Appendix II: Terrors Beyond Tyr (2433)",
+    "ecology": {
+     "climateTerrain": "Any land",
+     "frequency": "Common",
+     "organization": "Varies",
+     "activityCycle": "Day",
+     "diet": "Omnivore",
+     "intelligence": "Very (11-12)",
+     "treasure": "W",
+     "alignment": "Lawful neutral"
+    },
+    "combat": {
+     "numberAppearing": "2-7 (1d6+1)",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "5",
+      "value": 5
+     },
+     "thac0": {
+      "text": "18",
+      "value": 18
+     },
+     "attacks": "1",
+     "damage": "By weapon",
+     "specialAttacks": "Spells",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M (6' tall)",
+     "morale": "Elite (15-16)",
+     "xp": {
+      "text": "120",
+      "value": 120
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "Slavery is an integral part of the Athasian culture and crucial to the continuing economic success of the cities and villages of Athas. Slaves do most of the physical work, from common labor, such as fixing a wagon wheel, to more creative labor, such as the arts, that most freeman appreciate but view the creation as beneath them.",
+   "sections": {
+    "combat": "The slave tribes include individuals with many diverse skills. Most, however, have been trained in the basics of combat. The weapons used are as diverse as their skills. Each ex-slave is likely to have the following weapons:\n| Weapon | 1d10 | Damage (S-M/L) |\n| --- | --- | --- |\n| Club | 1-2 | 1d6/1d3 |\n| Obsidian-tipped spear | 3-4 | 1d6/1d8 |\n| Impaler | 5-6 | 1d8/1d8 |\n| Obsidian long sword | 7-8 | 1d8/1d12 |\n| Bone battle axe | 9-10 | 1d8/1d8 |\n\nFor every 10 ex-slaves encountered, there is one 5th level fighter with AC7, THAC0 16, and a 50% chance of minimal psionics (as 1st level psionicist) that acts as their sergeant. In addition to standard weapons, the sergeant carries 1-6 (1d6) throwing spears. For every 50 slaves there is also a 7th level gladiator with AC 5, THAC0 14, and with a dejada (1d8/1d6, The Complete Gladiators Handbook) in addition to any two of the above weapons. In tribes of 100 or more, there is one 10th level gladiator with AC 3, THAC0 11, and a 75% chance of possessing a psionic wild talent. This individual is the general or chief of the tribe. There is also a 75% chance of the tribe having an 8th level preserver with AC 8, THAC0 18, and Dmg 1-6 (staff), and an 8th level psionicist with AC 8 and THAC0 16.\n\n## Habitat/Society\n\nThe slave-tribes are likely to have completely different cultures. Some tribes survive by farming and hunting in villages of 50-500 people. Others raid nearby villages and cities in bands of 4-24 raiders. Yet others sell their services to local cities and towns for food and equipment. Their hierarchy can be rigid with strict codes of conduct or they can be less structured with a more democratic system of politics. However, they all share the goal to survive and prosper in spite of the harsh environments they are often forced to inhabit.\n\nSlave tribe leaders usually have a military background. Some have been soldier-slaves, and others, gladiators. Ex-slaves are drawn to the natural leadership ability of such military types. These leaders usually possess both combat ability and strategic military thinking. If the tribe starts to falter or enters long-term hardship as a result of poor leadership, the general will probably be challenged by another powerful military type. Assuming such combat is not to the death (a giant leap of faith in these often savage tribes) a chief so deposed does not remain with the tribe, but takes his chances alone in the wilderness.\n\nThere are few hard and fast laws that govern all slave tribes. Slave tribes relish their freedom. Slaves tend to live for the moment, taking enjoyment and pleasure where they can find it. They are known to have feasts as frequently as the cruel geography allows a bountiful harvest, hunt, or raid. Though they might appear a little carefree by Athasian standards, they are ever watchful of those who would take their freedom away. Trust is given only to those individuals who have earned that trust. Strangers wandering into a tribal village are either killed immediately or taken captive and killed later.\n\nOne attribute that tribes share is that individuals sublimate their own wants and desires to achieve the greater good of the tribe. Individuals not adhering to this code damage the tribe's ability to survive and are punished or cast from the tribe, depending on the severity of the offense.\n\nMost tribes share a common method of settling disputes. Since the leadership of all tribes has its roots firmly entrenched in military thinking, most disputes are settled with swords and fists.",
+    "habitatSociety": "The slave-tribes are likely to have completely different cultures. Some tribes survive by farming and hunting in villages of 50-500 people. Others raid nearby villages and cities in bands of 4-24 raiders. Yet others sell their services to local cities and towns for food and equipment. Their hierarchy can be rigid with strict codes of conduct or they can be less structured with a more democratic system of politics. However, they all share the goal to survive and prosper in spite of the harsh environments they are often forced to inhabit.\n\nSlave tribe leaders usually have a military background. Some have been soldier-slaves, and others, gladiators. Ex-slaves are drawn to the natural leadership ability of such military types. These leaders usually possess both combat ability and strategic military thinking. If the tribe starts to falter or enters long-term hardship as a result of poor leadership, the general will probably be challenged by another powerful military type. Assuming such combat is not to the death (a giant leap of faith in these often savage tribes) a chief so deposed does not remain with the tribe, but takes his chances alone in the wilderness.\n\nThere are few hard and fast laws that govern all slave tribes. Slave tribes relish their freedom. Slaves tend to live for the moment, taking enjoyment and pleasure where they can find it. They are known to have feasts as frequently as the cruel geography allows a bountiful harvest, hunt, or raid. Though they might appear a little carefree by Athasian standards, they are ever watchful of those who would take their freedom away. Trust is given only to those individuals who have earned that trust. Strangers wandering into a tribal village are either killed immediately or taken captive and killed later.\n\nOne attribute that tribes share is that individuals sublimate their own wants and desires to achieve the greater good of the tribe. Individuals not adhering to this code damage the tribe's ability to survive and are punished or cast from the tribe, depending on the severity of the offense.\n\nMost tribes share a common method of settling disputes. Since the leadership of all tribes has its roots firmly entrenched in military thinking, most disputes are settled with swords and fists."
+   },
+   "fullText": "## Ex-slave\n\nPlayer's Option: MAC 10\n\nSlavery is an integral part of the Athasian culture and crucial to the continuing economic success of the cities and villages of Athas. Slaves do most of the physical work, from common labor, such as fixing a wagon wheel, to more creative labor, such as the arts, that most freeman appreciate but view the creation as beneath them. Though slavery has become so important to the freeman, it doesn't mean these indentured individuals are well-treated. Many slaves would rather take their chances in the barren wilds than continue in the servitude of their often cruel masters. Most ex-slaves either die from dehydration or starvation or find their way to one of the hundreds of slave tribes inhabiting the Athasian wilds.\n\n## Combat\n\nThe slave tribes include individuals with many diverse skills. Most, however, have been trained in the basics of combat. The weapons used are as diverse as their skills. Each ex-slave is likely to have the following weapons:\n| Weapon | 1d10 | Damage (S-M/L) |\n| --- | --- | --- |\n| Club | 1-2 | 1d6/1d3 |\n| Obsidian-tipped spear | 3-4 | 1d6/1d8 |\n| Impaler | 5-6 | 1d8/1d8 |\n| Obsidian long sword | 7-8 | 1d8/1d12 |\n| Bone battle axe | 9-10 | 1d8/1d8 |\n\nFor every 10 ex-slaves encountered, there is one 5th level fighter with AC7, THAC0 16, and a 50% chance of minimal psionics (as 1st level psionicist) that acts as their sergeant. In addition to standard weapons, the sergeant carries 1-6 (1d6) throwing spears. For every 50 slaves there is also a 7th level gladiator with AC 5, THAC0 14, and with a dejada (1d8/1d6, The Complete Gladiators Handbook) in addition to any two of the above weapons. In tribes of 100 or more, there is one 10th level gladiator with AC 3, THAC0 11, and a 75% chance of possessing a psionic wild talent. This individual is the general or chief of the tribe. There is also a 75% chance of the tribe having an 8th level preserver with AC 8, THAC0 18, and Dmg 1-6 (staff), and an 8th level psionicist with AC 8 and THAC0 16.\n\n## Habitat/Society\n\nThe slave-tribes are likely to have completely different cultures. Some tribes survive by farming and hunting in villages of 50-500 people. Others raid nearby villages and cities in bands of 4-24 raiders. Yet others sell their services to local cities and towns for food and equipment. Their hierarchy can be rigid with strict codes of conduct or they can be less structured with a more democratic system of politics. However, they all share the goal to survive and prosper in spite of the harsh environments they are often forced to inhabit.\n\nSlave tribe leaders usually have a military background. Some have been soldier-slaves, and others, gladiators. Ex-slaves are drawn to the natural leadership ability of such military types. These leaders usually possess both combat ability and strategic military thinking. If the tribe starts to falter or enters long-term hardship as a result of poor leadership, the general will probably be challenged by another powerful military type. Assuming such combat is not to the death (a giant leap of faith in these often savage tribes) a chief so deposed does not remain with the tribe, but takes his chances alone in the wilderness.\n\nThere are few hard and fast laws that govern all slave tribes. Slave tribes relish their freedom. Slaves tend to live for the moment, taking enjoyment and pleasure where they can find it. They are known to have feasts as frequently as the cruel geography allows a bountiful harvest, hunt, or raid. Though they might appear a little carefree by Athasian standards, they are ever watchful of those who would take their freedom away. Trust is given only to those individuals who have earned that trust. Strangers wandering into a tribal village are either killed immediately or taken captive and killed later.\n\nOne attribute that tribes share is that individuals sublimate their own wants and desires to achieve the greater good of the tribe. Individuals not adhering to this code damage the tribe's ability to survive and are punished or cast from the tribe, depending on the severity of the offense.\n\nMost tribes share a common method of settling disputes. Since the leadership of all tribes has its roots firmly entrenched in military thinking, most disputes are settled with swords and fists.\n\n## Herdsmen\n\nPlayer's Option: MAC 10\n\nHerdsmen are nomadic people organized into douars or clans that consist of no more than a dozen or so families. Generally, they herd erdlus, a large flightless, featherless bird, though mekillot, kanks, z'tal (small upright lizards), and jankx (small, furred mammals) are also frequently herded. Each clan has only one type of animal in its herd and has no expertise with other herd beasts.\n\n## Combat\n\nWhile one might assume that herdsmen are an easy opponent in combat, nothing could be farther from the truth. Herds are frequently the target of raiding parties and thieves and these nomadic herdsman have learned to protect their livelihood the hard way, through experience. In combat, herdsmen generally use obsidian-tipped spears (1d6/1d8 damage). These spears can be either thrown or used in close combat. Herdsmen usually carry a herding staff that can double as a weapon in combat (1d6 damage).\n\nThese tribes maintain a number of combat-trained herd beasts that respond to the commands of the herdsmen. No more than 36 HD of these attack creatures are maintained by the douar as more than that might make the beasts too independent and combative. The number of beasts depends on the type of beast being herded (2-12 erdlu, 1-3 mekillot, 3-18 kanks, 3-18 z'tal, or 6-36 jankx). The creatures attack as a unit similar to an intelligent creature because of the commands of the trainer. If the trainer is killed, silenced, or rendered unconscious, the herd beasts flee in unison in a random direction. Any being in combat must successfully save vs. petrification or be trampled by the herd, receiving 3-12 (3d4) points of damage.\n\nThe douar has a leader, a 7th-level preserver, who lends support using spells and missile weapons. There is a 30% chance the clan has a shaman, a 5th-level elemental priest who lends spell support.\n\n## Habitat/Society\n\nHerdsmen spend their entire lives among the herd and have developed a culture that centers around the beasts. The language of a douar, while resembling the common tongue, always contains words, phrases, sounds, and semantics that, to the outsider, are alien and primitive. These forms of communication often send very sophisticated and complex messages. Often there exists no translation to the common tongue of the messages sent by the herdsmen. These dialects vary from douar to douar, even among the clans that herd the same beasts. The douar also wear the hide, bone, hair, or shell of their herd beasts as clothing. To outsiders, the herdsman scent is offensive, as they use the musk of their beasts to mask their human nature from the herd. Herdsmen exude a very primitive and bestial appearance.\n\nThe herdsmen have ceremonies and celebrations of almost religious significance. They have an extreme reverence for nature and the land, on which all their beliefs are based. The herdsmen recognize no land ownership. The land can't be owned as it will be there long after the youngest die.\n\nThe clan is headed by a 7th-level preserver. This chief has a 50% chance of possessing psionics as a 3rd-level psionicist. There is also a 30% chance the clan has a shaman (a 5th-level elemental priest) who acts as an advisor to the chieftain, as well as healer and diviner.\n\nBecause of the herdsmen's reverence of the land, they respect and welcome druids, preservers, and others who tend and nurture the land. However, those who cause destruction to the land, such as defilers, are greeted with enmity and scorn. Few defilers leave the presence of a douar alive.\n\n## Dune Traders\n\nPlayer's Option: MAC 8\n\nIn a land as desolate and brutal as Athas, getting goods from one city to another is often a trying and dangerous task. This is the role that the dune traders have taken upon themselves. These traders are organized into hundreds of merchant houses that deal in legal and illegal contraband. While the peasantry and working classes often view the traders as kind-hearted and praise their arrival, the sorcerer kings and their templars believe the houses are threatening to their power. Most of the ruling class, though, tolerates the traders as a necessary evil since the health and happiness of their subjects often rely on the goods brought to market by these traveling merchants.\n\n## Combat\n\nDune traders avoid conflict if possible. The traders have learned to treat all courteously. However, there are many both in the wilds of Athas and in the more “civilized” cities that would take their goods from them by force. This would not be in anyone's best interest. Therefore, as a necessity of life, the traders have learned to defend themselves and their wares.\n\nTraders always carry small, concealed weapons. In cities and villages, this is frequently the only form of weapon carried as they don't wish to attract any undue attention or give others the impression that they are carrying valuable cargo. Therefore, a trader might be proficient with one of the following weapons:\n| Weapon | 1d10 | Damage (S-M/L) |\n| --- | --- | --- |\n| Dagger | 1-2 | 1d4/1d3 |\n| Dart | 3-4 | 1d3/1d2 |\n| Whip | 5-6 | 1d2/1 |\n| Puchik (complete gladiator) | 7-8 | 1d4+1/1d4+1 |\n| Wrist razor | 9-10 | 1d6+1/1d4+1 |\nWhen traveling through the wilds, traders also carry larger weapons to protect themselves and their wares from raiders and brigands. A trader usually carries one of the following:\n\n| Weapon | 1d4 | Damage (S-M/L) |\n| --- | --- | --- |\n| Spear | 1 | 1d6/1d8 |\n| Long sword | 2 | 1d8/1d12 |\n| Trident | 3 | 1d6+1/3d4 |\n| Footman's pick | 4 | 1d6+1/2d4 |\nAlso, these traveling merchants always carry some form of missile weapon, generally a long bow or light crossbow.\n\nIf forced into combat, dune traders usually fight to incapacitate, not kill. There are few instances where killing makes for a conducive trading atmosphere and so it is generally avoided. There is a 75% chance that any puncturing or slashing weapon carried by a trader is treated with a paralyzing poison intended to incapacitate opponents. A victim successfully hit by a weapon treated in such a manner must make a successful save vs. poison or be incapacitated for 1-12 (1d12) rounds.\n\nDune traders have 3rd level thief abilities (for attacks, use the Thieves Table). They usually wear leather armor (AC 8).\n\n## Habitat/Society\n\nAthas has come to rely on the coming and going of the dune trader. The ruling classes are threatened by the power of the merchant houses. The commoners, though, greet the traders with open arms for the treasures and news they bring from far-off lands.\n\nEvery merchant house adheres to different rules and customs, but there are several codes of conduct that the houses generally have in common. Traders must forsake all citizenship to cities, their families are the merchant houses, and traders must take an oath of allegiance. Traders must deal honestly and fairly and in the best interests of the house. These merchants must obey the laws and customs of the city where they are stationed and must avoid bringing the law to the house. Finally, traders must cooperate with other merchants, even of other houses, and make life difficult (expensive) for those who wrong another merchant. A trader who disobeys these codes faces the possibility of expulsion from the merchant house.\n\nDune traders have learned to accept and deal with all intelligent life on Athas. Humans, elves, half-giants, dwarves, thri-kreen, gith, and even halflings are all traded with equally and fairly. A trader never passes an opportunity to make a profit for himself and his house.\n\nIn the eyes of the houses, business extends far beyond the transaction. In small villages where the citizens can rarely pay in equal trade for the necessities of life, traders have been known to make deals in exchange for food, lodging, or a safe haven in the more remote areas of Athas. As far as these traders are concerned, this is just good business. One day these people may be in a position to return the favor. In a savage land such as Athas, eventually such methods are bound to pay off.\n\n## Ex-gladiators\n\nPlayer's Option: MAC 9\n\nThe gladiatorial arena is the premier form of entertainment on Athas. Some gladiators are slaves, others have been bred and trained for the purpose, and a few do so as a personal choice. Regardless of the reason they are there, the survivors are frequently pampered and provided for. As a result, the standard of living for gladiators is far higher than that of the average Athasian. Yet it is not uncommon for long-term survivors of the arena to grow bored or even contemptuous of the senseless brutality and lack of purpose behind these contests. Many gladiators to escape their lives in the hopes of finding some higher purpose to their existence.\n\n## Combat\n\nEx-gladiators are among the most talented and skilled warriors on Athas. Their training goes far beyond the skills of weapon and fist. They have been trained in all aspects of combat. Ex-gladiators generally use the tools of the arena in combat though they can use any weapon and suffer no penalties. Weapons of choice to ex-gladiators include any two of the following:\n| Weapon | 1d12 | Damage (S-M/L) |\n| --- | --- | --- |\n| Carrikal | 1-2 | 1d6+1/1d8 |\n| Dejada | 3-4 | 1d8/1d6 |\n| Double-bladed spear | 5-6 | 1d8/1d8 |\n| Lotulis | 7-8 | 1d10/1d12 |\n| Quabone | 9-10 | 1d4/1d3 |\n| Wrist razor | 11-12 | 1d6+1/1d4+1 |\n\nAny attack made by ex-gladiators with weapons of their choice is made at +1 because of the skill attained in the many combats fought in the ring.\n\nIn unarmed combat gladiators gain a +4 bonus to all punching and wrestling attack rolls. This bonus can be used as a plus or a minus after the attack roll is made. Consult the Player's Handbook punching and wrestling tables before making this decision.\n\nEx-gladiators frequently resort to dirty tricks to give themselves an edge. The type of trick varies from individual to individual. Some may throw sand in their opponent's face, while others may feign injury more severe than actually incurred. A successful dirty trick allows ex-gladiators to accomplish things otherwise not possible against more attentive opponents. Opponents must make a successful Wisdom check at -2 or fall for the ruse. If successful, the trick allows gladiators a +1 to initiative, attack, or damage, or it allows a -1 to be applied to their opponent for any of the aforementioned. For each successive trick attempted against the same opponent, the Wisdom check is made at a cumulative +2.\n\nEx-gladiators have learned to identify the weaknesses of their foes. A roll of 10 or less on a 1d20 allows gladiators to identify their target's weakness, whether it be in an awkward fighting style, damaged armor, or some other reason. For one round only, ex-gladiators can make a called shot (+1 initiative, -4 to attack) and if successful, all damage that round is doubled. After that round, most intelligent creatures mask that weakness from exposure. It is possible, however, that multiple gladiators attacking one opponent could exploit the weakness several times at the DM's discretion.\n\nLeather armor is one of the most readily available forms of protection, so ex-gladiators usually wear it. The armor, along with their quickness in combat, provides them with AC 7. Ex-gladiators have learned to maximize the effectiveness of their armor. By moving and dodging the impact of weapons, they can lower their AC by 1 full point.\n\n## Habitat/Society\n\nA gladiator's life is combat. It is not just a way of life for these warriors, it is an art form. They are interested in all forms of combat and war and study the styles and forms of any effective warrior. They are also intrigued by new weapons and spend hours practicing with them to become proficient. Ex-gladiators' fascination for combat goes far beyond man-to-man fighting. They also have a deep respect for the tactics and strategies involved in warfare. It is frequently this desire for something more and grander that leads gladiators to flee the arena. Ex-gladiators tend to seek some purpose to which they can apply their greatly honed skills. It is common to find these individuals performing pivotal roles in the slave tribes and villages of Athas.\n\n## Nobles\n\nPlayer's Option: MAC 9\n\nNobles are the “ruling classes” of the city states on Athas. They control the farmlands and water that support life in these places. They are usually easy to identify as they generally travel with an entourage of personal bodyguards and are dressed in silks and finery not usually afforded to the masses.\n\n## Combat\n\nNobles avoid combat at all costs. They find it distasteful and beneath them. If forced into combat, nobles usually use a short sword to protect themselves. There is a 50% chance the noble possesses psionics as a 3rd-level psionicist.\n\nWhen traveling, members of nobility are generally accompanied by 2-12 (2d6) members of their slave armies that act as body guards. These guards are 3rd-level fighters that carry long swords and shields (AC 7) and wear leather armor. One of the guards is a sergeant (5th-level fighter equipped with a long sword and a light crossbow, wearing chainmail and carrying a shield [AC 5]). These guards fight to the death to protect their master, not out of love or respect, but out of fear of what would happen if their liege were injured or even killed.\n\n## Habitat/Society\n\nThe noble families are among the few legitimate landed classes in the city-states and one of the few classes of people permitted to openly display knowledge of reading and writing. They control the flow of produce and water to the city-states. There are few precedents in history in which new nobility is created. Only in extreme service to the sorcerer king can an individual loin the ranks of the “ruling class”. Such a service would need to be legendary in magnitude. Even if this were the case, a king is as likely to execute such an individual, viewing him as a threat to the crown. The nobility is a hereditary class that perpetuates land ownership from sire to offspring.\n\nEach noble family elects one member to sit on the parliamentary council. In theory, this council's purpose is to act in an advisory capacity to the king. In reality, the council does little more than attempt to maintain the status quo. It is a rare occasion that a member of council will object to a royal edict and then only when the desires of the monarch would disrupt the influence of nobility. Nobles care little for the desires of the commoners and are only concerned with issues that effect their families or their wealth. When nobles do oppose the ruler, it is not uncommon for a series of convenient accidents or assassinations occur to those opposed to the king\n\nIt is always in the best interest of nobility to protect the city and their own interests. They can be counted on to dedicate all their resources to that end, so nobles are permitted to maintain personal armies of slaves. In emergencies the king can enlist the services of these armies in defense of the city. Because of the intrigues and political insurrection that accompany day-to-day life in the cities, these armies are often used against other noble houses or templars, but never against the sorcerer king or his troops.\n\n## Templars\n\nPlayer's Option: MAC 8\n\nTemplars are the clergymen devoted to the sorcerer-king of their city. While similar to elemental clerics (the templar is granted spells for devotion and worship), templars draw their mystical power from the magical energies of their sorcerer king, not from the elemental planes. Because of the significant amount of energy that spell granting drains from the liege and the surrounding land, templars ask for and are granted only a few spells in relation to other clerics.\n\n## Combat\n\nTemplars use both their spell abilities and weapons in combat. They prefer to avoid combat personally, so, unless surprised, most templars cast spells intended to incapacitate their opponents. Such spells as hold person or charm person are often used to subdue criminals in order to bring them to trial, convict them, and sentence them to the arena. This brings pleasure to their king and prestige to themselves.\n\nTemplars have, however, been educated in the art of combat. Before their years of devotion to the order, all templars are required to undergo intense physical training. Templars are not restricted as to weaponry or armor, but most wear leather armor (AC 8) and are equipped with short swords (1d6/1d8). There is a 25% chance that templars are accompanied by 3-12 (3d4) soldiers (AC 8, 2 HD, #AT 1, Dmg 1-8) and a sergeant (AC 5, 5 HD, #AT 1, Dmg 1-8).\n\n## Habitat/Society\n\nAs agents of the sorcerer-kings' will, templars are feared and despised by common city-dwellers. These priests are known for their abuse of power and blindly enforce the laws of the king. Often their punishments are unjust and unwarranted. The most powerful and influential individuals have the power to investigate, arrest, accuse, and convict a suspect. This suspect can be as lowly as a slave or as important as a noble. Templars are also corrupt and can be bought by the highest bidder. Complaints of this corruption tend to get lost in the administrative bureaucracy.\n\nTemplars, like nobles, are permitted to know the arts of reading and writing. With religious zeal, they enforce the laws preventing other classes from attaining this knowledge. They perceive knowledge as power and if others can attain this knowledge, the power of the templars is diluted."
+  },
+  "categories": [
+   "Creatures",
+   "Dark Sun Appendix II Creatures"
   ]
  },
  {

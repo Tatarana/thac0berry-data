@@ -11,9 +11,10 @@ direto do texto original. Análise e decisões: 2026-10-07, com o usuário.
   da página (`<tabber>`) vira uma variante.
 - Cada estatística guarda o texto completo e, quando é um número simples,
   também o valor (para filtrar e ordenar): "11,000" -> 11000; "19 to 15" só texto.
-- Páginas de animais com os valores numa tabela comparativa (`tableStats`, do
+- Páginas com os valores numa tabela comparativa (`tableStats`, do
   extract_table_monsters.py): cada coluna (Bear: Black, Brown...) ou cada linha
-  (Small Mammal: Beaver... Fox) vira uma variante (2026-12-04).
+  (Small Mammal: Beaver... Fox) de cada tabela de valores vira uma variante
+  (2026-12-04: primeiro os animais, depois as demais páginas).
 - Páginas sem `{{Creature}}` (cartas colecionáveis de 1992, "See also")
   ficam de fora (decisão do usuário).
 - Erros da própria wiki corrigidos: campos de ecologia deslocados (a wiki
@@ -79,6 +80,7 @@ ECOLOGY_ORDER = ["climateTerrain", "frequency", "organization", "activityCycle",
 # Erros de digitação da wiki (valor exato -> correto).
 TYPOS = {
     "Verv rare": "Very rare",
+    "Amy": "Any",
     "Commnn": "Common",
     "Si1t": "Silt",
     "Averaqge (8-10)": "Average (8-10)",
@@ -97,7 +99,7 @@ TYPOS = {
 
 # Erros de digitação dentro de frases (palavra -> correta), achados comparando com o histórico.
 WORD_TYPOS = {
-    "Strenght": "Strength", "strenght": "strength", "wepaon": "weapon", "wepaons": "weapons", "Chotic": "Chaotic",
+    "Strenght": "Strength", "Chaotlc": "Chaotic", "strenght": "strength", "wepaon": "weapon", "wepaons": "weapons", "Chotic": "Chaotic",
     "Termperate": "Temperate", "Amy remote": "Any remote", "Strangth": "Strength", "drowing": "drowning",
     "Regneration": "Regeneration", "Invisibilty": "Invisibility", "electricty": "electricity", "eath-based": "earth-based",
     "hitt": "hit", "Championj": "Champion", "crasing": "erasing", "additonal": "additional", "ot better": "or better",
@@ -105,6 +107,13 @@ WORD_TYPOS = {
 
 # Casos pontuais (id -> índice da variante -> {campo: valor}), conferidos com o texto da página.
 MANUAL = {
+    # Páginas em tabela (2026-12-04): valores rodados entre movimento, DV e THAC0 (Aranea),
+    # tamanho no lugar da resistência a magia (Planar Spider) e terreno trocado com frequência.
+    "spider_kin": {
+        0: {"movement": "18, Wb 12", "hitDice": "3", "thac0": "17"},
+        1: {"size": "M (5' diameter)", "magicResistance": None},
+    },
+    "magen": {0: {"climateTerrain": "Any", "frequency": "Very rare"}},
     "tarrasque": {0: {"xp": "107,000"}},
     # Ecologia em ordem trocada com valores ambíguos ("Any", "Nil", "Special").
     "mineral_mephit": {0: {"activityCycle": "Any", "diet": "Nil", "intelligence": "Average (8-10)", "treasure": "N", "alignment": "Neutral"}},
@@ -479,38 +488,68 @@ def variant(col, page_name, single, mid=None, index=0):
     return out
 
 
+# Página que é só uma tabela e a lista de magias: sem um parágrafo que sirva de resumo.
+SUMMARIES = {"creature_variations_storm_riders": "Variant creatures from FRA1 Storm Riders."}
+
+
 # Rótulo da tabela comparativa (só letras e dígitos, minúsculo) -> chave do infobox.
 TABLE_LABELS = {
     "climateterrain": "terrain", "frequency": "frequency", "organization": "organization",
     "activitycycle": "activitycycle", "diet": "diet", "intelligence": "intelligence",
-    "treasure": "treasure", "alignment": "alignment", "noappearing": "numberappearing",
+    "treasure": "treasure", "alignment": "alignment", "al": "alignment", "noappearing": "numberappearing",
     "app": "numberappearing", "ap": "numberappearing", "armorclass": "armorclass", "ac": "armorclass",
-    "movement": "movement", "mv": "movement", "hitdice": "hitdice", "hd": "hitdice", "thac0": "thac0",
-    "noofattacks": "noofattacks", "att": "noofattacks", "at": "noofattacks",
+    "movement": "movement", "mv": "movement", "move": "movement", "hitdice": "hitdice", "hd": "hitdice",
+    "thac0": "thac0", "noofattacks": "noofattacks", "att": "noofattacks", "at": "noofattacks",
     "damageattack": "damageattack", "dmgatt": "damageattack", "dmgat": "damageattack", "dmg": "damageattack",
     "specialattacks": "specialattack", "sa": "specialattack", "specialdefenses": "specialdefenses",
-    "magicresistance": "magicalresistance", "size": "size", "morale": "morale", "ml": "morale",
-    "xpvalue": "xp", "xp": "xp", "notes": "note",
+    "magicresistance": "magicalresistance", "magicresist": "magicalresistance", "size": "size",
+    "morale": "morale", "ml": "morale", "xpvalue": "xp", "xp": "xp", "xpvalueelderjaculi": "xp",
+    # "Special" (Storm Riders) mistura ataque e defesa; os pontos de vida não têm campo.
+    "notes": "note", "special": "note", "hp": "hp",
 }
 # A wiki passou pela planilha: "1-1" virou data.
 CELL_TYPOS = {"1-Jan": "1-1"}
+# Erros de marcação dentro das tabelas (quebra de linha ou "||" que a fonte perdeu).
+TABLE_TYPOS = {"HD: 175-6": "HD: 17{{br}}5-6", "HD: 157-8": "HD: 15{{br}}7-8", "15 ++ 17": "15 || 17"}
+# Linha com uma célula a menos na fonte: (id, criatura) -> posição que falta.
+ROW_GAPS = {("insect", "Fyrefly"): 2}
+# Tabelas em que o nome da criatura está só no título da tabela: (id, título).
+CAPTION_PREFIX = {("insect", "Termite, Giant Harvester")}
+CELL_ATTRS = re.compile(r'^\s*((?:[\w-]+\s*=\s*(?:"[^"]*"|\w+)\s*)+)\|(?!\|)')
 
 
 def table_rows(table):
-    """Linhas de uma wikitable: listas de células já limpas."""
+    """Linhas de uma wikitable: listas de células já limpas. Aceita células na mesma
+    linha ("||"), <tr>/<th>/<td> misturados e colspan (o valor é repetido)."""
+    t = re.sub(r"\{\{\s*nowrap\s*\|([^{}]*)\}\}", r"\1", table[: table.rfind("|}")], flags=re.I)
+    t = re.sub(r"</tr>|<tr[^>]*>", "\n|-\n", t, flags=re.I)
+    t = re.sub(r"<t[hd]\b[^>]*>", "\n|", t, flags=re.I)
+    for bad, good in TABLE_TYPOS.items():
+        t = t.replace(bad, good)
     rows = []
-    for chunk in re.split(r"\n\|-[^\n]*", table[: table.rfind("|}")]):
+    for chunk in re.split(r"\n\|-[^\n]*", t):
         cells = []
         for line in chunk.split("\n"):
             line = line.strip()
             if line.startswith(("{|", "|+")):
                 continue
             if line.startswith(("!", "|")):
-                cells.append(line[1:])
+                separator = r"\|\||!!" if line[0] == "!" else r"\|\|"
+                cells.extend(re.split(separator, line[1:]))
             elif line and cells:
                 cells[-1] += "\n" + line
-        if cells:
-            rows.append([CELL_TYPOS.get(c, c) for c in map(clean, cells)])
+        row = []
+        for cell in cells:
+            attrs = CELL_ATTRS.match(cell)
+            span = 1
+            if attrs:
+                found = re.search(r'colspan\s*=\s*"?(\d+)', attrs.group(1), re.I)
+                span = int(found.group(1)) if found else 1
+                cell = cell[attrs.end() :]
+            value = clean(cell)
+            row.extend([CELL_TYPOS.get(value, value)] * span)
+        if any(row):
+            rows.append(row)
     return rows
 
 
@@ -518,33 +557,111 @@ def table_label(text):
     return TABLE_LABELS.get(re.sub(r"[^a-z0-9]", "", text.lower()))
 
 
-def table_columns(raw, shared):
-    """Variantes da primeira tabela de valores: em colunas (um rótulo por linha)
-    ou em linhas (um bicho por linha, rótulos no cabeçalho)."""
+def table_kind(rows):
+    """Que tabela de valores é esta: "row" (uma criatura por linha), "column" (uma por
+    coluna), "shared" (um valor para todas) ou None (outra tabela da página)."""
+    if len(rows) < 2:
+        return None
+    top = [table_label(c) for c in rows[0][1:]]
+    if "hitdice" in top and sum(k is not None for k in top) >= 3:
+        return "row"
+    left = [table_label(r[0]) for r in rows]
+    if sum(k is not None for k in left) < 3:
+        return None
+    if "hitdice" in left:
+        return "column"
+    return "shared" if all(len(r) == 2 for r in rows) else None
+
+
+def creature_name(text):
+    name = re.sub(r"\s+", " ", text)
+    name = re.sub(r"(?<=\w)\(", " (", name)
+    return re.sub(r"[\s*†‡]+$", "", name)
+
+
+def cell_value(label, key, value):
+    """XP com linhas extras no rótulo ("XP Value: Elder, Jaculi"): cada valor extra leva o nome."""
+    extra = [n.strip(" :") for n in label.split("\n")[1:]]
+    parts = value.split("\n")
+    if key == "xp" and extra and len(parts) == len(extra) + 1:
+        return "\n".join([parts[0], *(f"{n}: {v}" for n, v in zip(extra, parts[1:]))])
+    return value
+
+
+def add_value(col, key, value):
+    if not value or not key:
+        return
+    if key == "hp":
+        key, value = "note", f"Hit points: {value}"
+    col[key] = f"{col[key]}\n{value}" if key == "note" and col.get(key) else value
+
+
+def table_columns(raw, shared, mid=None):
+    """Variantes das tabelas de valores da página, em colunas (um rótulo por linha) ou
+    em linhas (uma criatura por linha, rótulos no cabeçalho)."""
+    variants, common = [], {}
     for table in re.findall(r"\{\|.*?\n\|\}", raw, re.S):
-        head, *body = table_rows(table)
-        keys = [table_label(c) for c in head[1:]]
-        if "hitdice" in keys:  # um bicho por linha
-            return [{**shared, **{k: v for k, v in zip(keys, row[1:]) if k and v}, "name": row[0]} for row in body]
-        if any(table_label(row[0]) == "hitdice" for row in body):  # um bicho por coluna
-            cols = [{**shared, "name": name} for name in head[1:]]
+        rows = table_rows(table)
+        kind = table_kind(rows)
+        if kind == "shared":
+            for label, value in rows:
+                add_value(common, table_label(label), value)
+        elif kind == "row":
+            head, *body = rows
+            keys = [table_label(c) for c in head[1:]]
+            unknown = [c for c, k in zip(head[1:], keys) if not k]
+            if unknown:
+                raise ValueError(f"{mid}: rótulos desconhecidos na tabela: {unknown}")
+            caption = re.search(r"\n\|\+\s*([^\n]+)", table)
+            prefix = clean(caption.group(1)) if caption else None
             for row in body:
+                if (mid, row[0]) in ROW_GAPS:
+                    row.insert(ROW_GAPS[(mid, row[0])], "")
+                if len(row) != len(head):
+                    raise ValueError(f"{mid}: linha com {len(row)} células de {len(head)}: {row[0]!r}")
+                col = {}
+                for label, key, value in zip(head[1:], keys, row[1:]):
+                    add_value(col, key, cell_value(label, key, value))
+                name = creature_name(row[0])
+                if (mid, prefix) in CAPTION_PREFIX:
+                    name = f"{prefix}: {name}"
+                variants.append({**col, "name": name})
+        elif kind == "column":
+            # Cabeçalho sem a célula vazia do canto: a primeira linha já é dos nomes.
+            head, *body = rows
+            cols = [{"name": creature_name(n)} for n in head[1:]]
+            footnotes = []
+            for row in body:
+                if row[0].startswith("*") and len(set(row)) == 1:
+                    footnotes.append((row[0], head[1:]))
+                    continue
                 key = table_label(row[0])
                 if not key:
-                    raise ValueError(f"rótulo desconhecido na tabela: {row[0]!r}")
+                    raise ValueError(f"{mid}: rótulo desconhecido na tabela: {row[0]!r}")
+                if len(row) > len(head):
+                    raise ValueError(f"{mid}: linha com células demais: {row[0]!r}")
                 for col, value in zip(cols, row[1:]):
-                    if value:
-                        col[key] = value
-            return cols
-    raise ValueError("página sem tabela de valores")
+                    add_value(col, key, cell_value(row[0], key, value))
+            for note, names in footnotes:
+                for col, original in zip(cols, names):
+                    if original.rstrip().endswith("*"):
+                        add_value(col, "note", note.lstrip("* "))
+            variants.extend(cols)
+    if not variants:
+        raise ValueError(f"{mid}: página sem tabela de valores")
+    return [{**shared, **common, **v} for v in variants]
 
 
 def drop_stat_table(text):
-    """Tira da descrição a 1ª tabela de valores (já são as variantes); as outras ficam (carga do cavalo)."""
-    for block in re.findall(r"(?:^\|.*(?:\n|$))+", text, re.M):
-        if re.search(r"\|\s*(Hit Dice:?|HD)\s*\|", block):
-            return re.sub(r"\n{3,}", "\n\n", text.replace(block, "", 1)).strip()
-    return text
+    """Tira da descrição as tabelas de valores (já são as variantes); as outras ficam (carga do cavalo)."""
+    def keep(match):
+        # O título em negrito logo acima da tabela, se houver, sai junto com ela.
+        lines = [line for line in match.group(0).strip().split("\n") if line.startswith("|")]
+        rows = [[c.strip() for c in line.strip().strip("|").split("|")] for line in lines]
+        rows = [r for r in rows if not all(re.fullmatch(r"-*", c) for c in r)]
+        return "" if table_kind(rows) else match.group(0)
+
+    return re.sub(r"\n{3,}", "\n\n", re.sub(r"(?:^\*\*[^\n]*Table\*\*\n)?(?:^\|.*(?:\n|$))+", keep, text, flags=re.M)).strip()
 
 
 def convert(m):
@@ -559,19 +676,22 @@ def convert(m):
         cols.extend(c)
         unknown += u
     if m.get("tableStats"):
-        cols = table_columns(raw, {k: v for k, v in cols[0].items() if k != "name"})
+        cols = table_columns(raw, {k: v for k, v in cols[0].items() if k != "name"}, m["id"])
     single = len(cols) == 1
     variants = [variant(c, m["name"], single, m["id"], i) for i, c in enumerate(cols)]
     d = m.get("description") or {}
     sections = {k: clean_text(v) for k, v in (d.get("sections") or {}).items() if v and clean_text(v)}
     full = clean_text(d.get("fullText") or "") or None
     summary = clean_text(d.get("briefSummary") or "") or None
-    # Resumo que é só referência ("From Dragon Magazine #261", "See Grell..."): o 1º parágrafo.
-    if not summary or re.match(r"Player's Option|From |See ", summary) or len(summary) < 40:
-        summary = first_paragraph(full) or summary
     if m.get("tableStats"):
         full = drop_stat_table(full or "") or None
         sections = {k: v for k, v in ((k, drop_stat_table(v)) for k, v in sections.items()) if v}
+        if summary and "|" in summary:
+            summary = None
+    # Resumo que é só referência ("From Dragon Magazine #261", "See Grell..."): o 1º parágrafo.
+    if not summary or re.match(r"Player's Option|From |See ", summary) or len(summary) < 40:
+        summary = first_paragraph(full) or summary
+    summary = SUMMARIES.get(m["id"], summary)
     return {
         "id": m["id"],
         "name": m["name"],

@@ -325,6 +325,206 @@
   ]
  },
  {
+  "id": "bird_krynn",
+  "name": "Bird (Krynn)",
+  "aliases": [
+   "'Wari",
+   "Bird, 'Wari",
+   "Bird, Emre",
+   "Bird, Kingfisher",
+   "Bird, Skyfisher",
+   "Emre",
+   "Kingfisher",
+   "Skyfisher"
+  ],
+  "collection": "Dragonlance",
+  "sources": [
+   {
+    "book": "MC4 Monstrous Compendium Dragonlance Appendix (2105)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Emre",
+    "source": "MC4 Monstrous Compendium Dragonlance Appendix (2105)",
+    "ecology": {
+     "climateTerrain": "Tropical, subtropical, and temperate/Plain",
+     "frequency": "Rare",
+     "organization": "Flock",
+     "activityCycle": "Day",
+     "diet": "Herbivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "2-20",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "18, Fl 24 (C)",
+     "hitDice": {
+      "text": "3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1",
+     "damage": "1-4 or 2-8",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M (6' tall)",
+     "morale": "Unsteady (7)",
+     "xp": {
+      "text": "120",
+      "value": 120
+     }
+    }
+   },
+   {
+    "name": "Kingfisher",
+    "source": "MC4 Monstrous Compendium Dragonlance Appendix (2105)",
+    "ecology": {
+     "climateTerrain": "Tropical, subtropical, and temperate/Plain, forest, and hill",
+     "frequency": "Uncommon",
+     "organization": "Flock",
+     "activityCycle": "Day",
+     "diet": "Carnivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Q",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "4-24",
+     "armorClass": {
+      "text": "5",
+      "value": 5
+     },
+     "movement": "1, Fl 36 (C)",
+     "hitDice": {
+      "text": "1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "1-4",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M (4-5' tall)",
+     "morale": "Unsteady (7)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   },
+   {
+    "name": "Skyfisher",
+    "source": "MC4 Monstrous Compendium Dragonlance Appendix (2105)",
+    "ecology": {
+     "climateTerrain": "Tropical, subtropical, and temperate/Mountain and hill",
+     "frequency": "Uncommon",
+     "organization": "Flock",
+     "activityCycle": "Any",
+     "diet": "Carnivore",
+     "intelligence": "High (13-14)",
+     "treasure": "L,M,N,Q",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-20",
+     "armorClass": {
+      "text": "3",
+      "value": 3
+     },
+     "movement": "3, Fl 24 (C)",
+     "hitDice": {
+      "text": "4",
+      "value": 4
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1 or 2",
+     "damage": "3-11 or 1-6/1-6",
+     "specialAttacks": "Dive/Drop",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "S (3-4' tall)",
+     "morale": "Average (9)",
+     "xp": {
+      "text": "270",
+      "value": 270
+     }
+    }
+   },
+   {
+    "name": "'Wari",
+    "source": "MC4 Monstrous Compendium Dragonlance Appendix (2105)",
+    "ecology": {
+     "climateTerrain": "Tropical, subtropical, and temperate/Plain",
+     "frequency": "Rare",
+     "organization": "Flock",
+     "activityCycle": "Day",
+     "diet": "Herbivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "6-60",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "2 or 1",
+     "damage": "1-2/1-4 or 3-12",
+     "specialAttacks": "Trample",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M (6' tall)",
+     "morale": "Unsteady (7)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "Among Krynn's rich variety of bird life are the ostrich-like emre, the ominous kingfisher, the intelligent skyfisher, and the foraging 'wari.",
+   "sections": {
+    "combat": "The emre, kingfisher, and 'wari are all relatively harmless. Each can make beak attacks, and the emre and 'wari can strike with their clawed feet. When spooked by loud noises or the odor of blood, 'waries can stampede. Those caught in the path of stampeding 'wari suffer 3d4 points of damage per round.\n\nThe skyfisher is the most dangerous of these birds. It can attack with either its beak or talons, but not both in the same round. It can dive for its first attack, gaining a +2 bonus to its attack roll and doubling the damage inflicted. Each time the skyfisher hits with its claws, the victim must roll a Dexterity check to try to avoid the bird's grip. If the victim fails the check, he is carried aloft for 1d4 rounds and then dropped. Damage from the fall is 1d6 points for each round aloft. A skyfisher drops its prey if it receives 10 points of damage. It cannot lift prey in excess of 200 pounds.",
+    "habitatSociety": "All of these birds live in flocks. They lay 2d4 eggs once a year. The emre and 'wari range over a few square miles, while the migratory kingfishers and skyfishers range over much larger areas. The intelligent skyfishers collect a variety of shiny treasure items. Kingfishers prefer gems.",
+    "ecology": "Emre and 'wari forage for insects, grams, and small rodents. These birds are favorite prey for wolves and other meateaters ('wari are so dumb that they allow wolves to mingle among them). Kingfishers spear fish with their beaks, while skyfishers eat rabbits and other small mammals. Primitive tribes domesticate emre as mounts. Many cultures believe skyfishers are omens of war and death."
+   },
+   "fullText": "Among Krynn's rich variety of bird life are the ostrich-like emre, the ominous kingfisher, the intelligent skyfisher, and the foraging 'wari.\n\nBoth the emre and 'wari are ground-dwelling birds, though the emre can become airborne for up to one turn. The emre has a plump body covered with white feathers, a long neck, bulging blue eyes, and thick, clawed feet. The 'wari is a bulkier version of the emre, with bronze, gold, or blue feathers. The kingfisher has a crested head, short legs, and a long, pointed bill; it is deep blue or bluish gray with a white chest. The skyfisher looks like a cross between a giant bat and a vulture, black or gray in color, with long, dangling legs and a sharp beak.\n\n## Combat\n\nThe emre, kingfisher, and 'wari are all relatively harmless. Each can make beak attacks, and the emre and 'wari can strike with their clawed feet. When spooked by loud noises or the odor of blood, 'waries can stampede. Those caught in the path of stampeding 'wari suffer 3d4 points of damage per round.\n\nThe skyfisher is the most dangerous of these birds. It can attack with either its beak or talons, but not both in the same round. It can dive for its first attack, gaining a +2 bonus to its attack roll and doubling the damage inflicted. Each time the skyfisher hits with its claws, the victim must roll a Dexterity check to try to avoid the bird's grip. If the victim fails the check, he is carried aloft for 1d4 rounds and then dropped. Damage from the fall is 1d6 points for each round aloft. A skyfisher drops its prey if it receives 10 points of damage. It cannot lift prey in excess of 200 pounds.\n\n## Habitat/Society\n\nAll of these birds live in flocks. They lay 2d4 eggs once a year. The emre and 'wari range over a few square miles, while the migratory kingfishers and skyfishers range over much larger areas. The intelligent skyfishers collect a variety of shiny treasure items. Kingfishers prefer gems.\n\n## Ecology\n\nEmre and 'wari forage for insects, grams, and small rodents. These birds are favorite prey for wolves and other meateaters ('wari are so dumb that they allow wolves to mingle among them). Kingfishers spear fish with their beaks, while skyfishers eat rabbits and other small mammals. Primitive tribes domesticate emre as mounts. Many cultures believe skyfishers are omens of war and death."
+  },
+  "categories": [
+   "Creatures",
+   "Dragonlance Appendix Creatures"
+  ]
+ },
+ {
   "id": "bolandi",
   "name": "Bolandi",
   "aliases": [],
@@ -2770,6 +2970,202 @@
     "ecology": "Although subterranean, the horax do venture to the surface when prey is scarce in the tunnels underground. They venture onto only the surface in the hours of dusk, after the hot desert sun has cooled, but before the chill night air makes them sluggish. Although they prefer fresh kills, they also scavenge. They do not seem to have preferences for prey, although they seldom attack other insectoid creatures.\n\nThe back plates of the horax can be fashioned into a lightweight and durable armor (AC 4) by armorers experienced at handling the stuff. The Glass Sailors of Taladas are among the best in the world at this art."
    },
    "fullText": "The horax are insectoid creatures, as ferocious as they are mindless. They are long with 12 legs, small but powerful mandibles, and tough chitinous plates that cover the back. Horax are long and low to the ground. Their legs end in strong grippers, able to hold firmly to nearly any surface. They are very dark in color, blue-black to pure black and are not easily seen, even by those with infravision.\n\n## Combat\n\nThe horax almost always attack in packs. They rely on numbers and speed to make their kills. Although they appear short and stocky, they are surprisingly quick, making them difficult to fight. They gain a +1 bonus to their chances of being surprised and a -1 bonus to all initiative die roils.\n\nThe horax have exceptional climbing ability and can cling and attack from almost any surface and any angle. It is not unusual to find horax packs scouring underground tunnels, some moving along the floor while others cling to the ceilings and walls. This can make them dangerous and difficult to fight for the unwary.\n\nHorax attack with their mandibles. Though these are small, they are strong enough to crush bones. Once a horax scores a hit, it maintains its lock. Each round this lock causes 1d6 points of additional damage. No attack roll is needed for this. A horax's lock can be broken by a character (whether the attacked character or another) who spends an entire round working to dislodge the beast. The character attempting must still roll for the attack. If successful, he has pried the beast's jaws open.\n\nBeing insectoid, horax are vulnerable to cold. While ice- and cold-based attacks do not cause any additional damage, they have the effect of a slow spell. This effect lasts for 2d6 rounds.\n\n## Habitat/Society\n\nThe horax are communal creatures, living in small colonies of 30+1d10 individuals. There is no distinction between male and female horax. Each colony is located underground in a series of chambers. There are several communal chambers connected to a central egg chamber. Normally, there are 3d6 young among the eggs (HD 1, AC 7, Dmg 1d6). Other chambers are used to store food dragged back to the lair by the horax. These are kept for later use, preserved by the dry air of the tunnels. These chambers contain whatever treasure the horax have accidentally collected. Magical items found are most often weapons or armor from the bodies of dead warriors slain and brought back by the foragers.\n\n## Ecology\n\nAlthough subterranean, the horax do venture to the surface when prey is scarce in the tunnels underground. They venture onto only the surface in the hours of dusk, after the hot desert sun has cooled, but before the chill night air makes them sluggish. Although they prefer fresh kills, they also scavenge. They do not seem to have preferences for prey, although they seldom attack other insectoid creatures.\n\nThe back plates of the horax can be fashioned into a lightweight and durable armor (AC 4) by armorers experienced at handling the stuff. The Glass Sailors of Taladas are among the best in the world at this art."
+  },
+  "categories": [
+   "Creatures",
+   "Dragonlance Appendix Creatures"
+  ]
+ },
+ {
+  "id": "human_krynn",
+  "name": "Human (Krynn)",
+  "aliases": [
+   "Human, Krynn, Ice Folk",
+   "Human, Krynn, Knight of Solmania",
+   "Human, Krynn, Plainsman",
+   "Human, Krynn, Rebels"
+  ],
+  "collection": "Dragonlance",
+  "sources": [
+   {
+    "book": "MC4 Monstrous Compendium Dragonlance Appendix (2105)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Ice Folk",
+    "source": "MC4 Monstrous Compendium Dragonlance Appendix (2105)",
+    "ecology": {
+     "climateTerrain": "Arctic/Plain, hill, and mountain",
+     "frequency": "Very rare",
+     "organization": "Tribe",
+     "activityCycle": "Any",
+     "diet": "Omnivore",
+     "intelligence": "Varies (3.18)",
+     "treasure": "Q,V",
+     "alignment": "Lawful good"
+    },
+    "combat": {
+     "numberAppearing": "20-200",
+     "armorClass": {
+      "text": "5 (10)",
+      "value": 5
+     },
+     "movement": "6 (9)",
+     "hitDice": {
+      "text": "1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "By weapon",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M (6' tall)",
+     "morale": "Steady (12)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    }
+   },
+   {
+    "name": "Knight of Solamnia",
+    "source": "MC4 Monstrous Compendium Dragonlance Appendix (2105)",
+    "ecology": {
+     "climateTerrain": "Tropical, subtropical, and temperate/Plain, hills, mountain and urban",
+     "frequency": "Very rare",
+     "organization": "Solitary or patrol",
+     "activityCycle": "Any",
+     "diet": "Omnivore",
+     "intelligence": "Varies (7-18)",
+     "treasure": "See below",
+     "alignment": "Lawful good"
+    },
+    "combat": {
+     "numberAppearing": "1 or 2-12",
+     "armorClass": {
+      "text": "4 (10)",
+      "value": 4
+     },
+     "movement": "9 (12)",
+     "hitDice": {
+      "text": "Varies",
+      "value": null
+     },
+     "thac0": {
+      "text": "Varies",
+      "value": null
+     },
+     "attacks": "1",
+     "damage": "By weapon",
+     "specialAttacks": "See below",
+     "specialDefenses": "See below",
+     "magicResistance": "See below",
+     "size": "M (6' tall)",
+     "morale": "Champion (15-16) or higher",
+     "xp": {
+      "text": "Varies",
+      "value": null
+     }
+    }
+   },
+   {
+    "name": "Plainsman",
+    "source": "MC4 Monstrous Compendium Dragonlance Appendix (2105)",
+    "ecology": {
+     "climateTerrain": "Tropical, subtropical, and temperate/Plain, swamp, hill, mountain, and forest",
+     "frequency": "Rare",
+     "organization": "Tribe",
+     "activityCycle": "Any",
+     "diet": "Omnivore",
+     "intelligence": "Varies (3-18)",
+     "treasure": "See below",
+     "alignment": "Varies"
+    },
+    "combat": {
+     "numberAppearing": "1 or 2-8",
+     "armorClass": {
+      "text": "10",
+      "value": 10
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "1-6 hp",
+      "value": 0
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "By weapon",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M (5-6' tall)",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    }
+   },
+   {
+    "name": "Rebel",
+    "source": "MC4 Monstrous Compendium Dragonlance Appendix (2105)",
+    "ecology": {
+     "climateTerrain": "Any/Urban",
+     "frequency": "Rare",
+     "organization": "Band",
+     "activityCycle": "Any",
+     "diet": "Omnivore",
+     "intelligence": "Varies (3-18)",
+     "treasure": "K,L",
+     "alignment": "Lawful good"
+    },
+    "combat": {
+     "numberAppearing": "2-20",
+     "armorClass": {
+      "text": "See below",
+      "value": null
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "1-6 hp",
+      "value": 0
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "By weapon",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M (5-6' tall)",
+     "morale": "Elite (13-14) or higher",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "Several such groups are detailed below, selected to illustrate Krynn's cultural diversity. Each group's hierarchy, attitudes, and other characteristics are explained, but many variations are likely to exist.",
+   "sections": {
+    "combat": "Ice folk are peace-loving by nature; however, aggressive actions from opponents spark the ice folk to fight to the death. Ice folk arm themselves with clubs, maces, battle axes, and special weapons called frostreavers.\n\nA frostreaver is a heavy battle axe +4 made out of ice. It can be created only by the Revered Cleric of each tribe and requires a month to make. A frostreaver can be wielded only by a character with a Strength of 13 or greater. Temperatures above freezing cause the frostreaver to melt, rendering it worthless.\n\nIce folk use iceboats, huge vessels with canvas sails and wooden runners, to glide along the surface of the ice at speeds much faster than a man can run. A typical iceboat carries about 15 riders.\n\nIce folk seldom wear metal armor, but their bulky furs give them an effective AC of 5.\n\n## Habitat/Society\n\nAn average ice folk tribe includes about 100 members. The wisest and strongest member, a 12th-level or higher fighter, serves as chief. The chief has 1d6 personal guards (10th- to 12th-level fighters) who inflict 1d8+4 points of damage with every successful hit. The tribe's highest-level cleric (5th level or higher) serves as the Revered Cleric, he has 1d4 acolytes (1st-to 3rd-level clerics). The rest of the tribe is equally divided between 1st- to 4th-level fighters and level 0 workers, children, and elderly.\n\nAn ice folk village is a collection of circular huts covered by bulky white furs, making it almost invisible against the snow. Each hut houses a family of as many as 20 members. Furnishings are simple, little more than a fire pit for heat and cooking and fur rugs for sleeping. Ice folk villages are often protected by large snow fences made from the rib bones of gigantic creatures. The ice folk are nomadic, settling in one place for about a year, and moving on when the fish supply reaches dangerously low levels.\n\n## Ecology\n\nThe ice folk are fishers and hunters, ice bears being a favorite source of meat and fur. They keep tubs of slimy grease made from walrus blubber for cooking and for lubricating the runners of their iceboats. Aside from the ice bears, they have few natural enemies, except for on.going territorial conflicts with the thanoi. The ice folk seldom have the opportunity to engage in trade.",
+    "habitatSociety": "An average ice folk tribe includes about 100 members. The wisest and strongest member, a 12th-level or higher fighter, serves as chief. The chief has 1d6 personal guards (10th- to 12th-level fighters) who inflict 1d8+4 points of damage with every successful hit. The tribe's highest-level cleric (5th level or higher) serves as the Revered Cleric, he has 1d4 acolytes (1st-to 3rd-level clerics). The rest of the tribe is equally divided between 1st- to 4th-level fighters and level 0 workers, children, and elderly.\n\nAn ice folk village is a collection of circular huts covered by bulky white furs, making it almost invisible against the snow. Each hut houses a family of as many as 20 members. Furnishings are simple, little more than a fire pit for heat and cooking and fur rugs for sleeping. Ice folk villages are often protected by large snow fences made from the rib bones of gigantic creatures. The ice folk are nomadic, settling in one place for about a year, and moving on when the fish supply reaches dangerously low levels.\n\n## Ecology\n\nThe ice folk are fishers and hunters, ice bears being a favorite source of meat and fur. They keep tubs of slimy grease made from walrus blubber for cooking and for lubricating the runners of their iceboats. Aside from the ice bears, they have few natural enemies, except for on.going territorial conflicts with the thanoi. The ice folk seldom have the opportunity to engage in trade.",
+    "ecology": "The ice folk are fishers and hunters, ice bears being a favorite source of meat and fur. They keep tubs of slimy grease made from walrus blubber for cooking and for lubricating the runners of their iceboats. Aside from the ice bears, they have few natural enemies, except for on.going territorial conflicts with the thanoi. The ice folk seldom have the opportunity to engage in trade."
+   },
+   "fullText": "The men and women of Krynn exist in a variety of different groups, each characterized by distinct customs, moral codes, and philosophies. Though the membership of a group may change, its values remain constant; some of Krynn's more primitive societies have remained unchanged for thousands of years.\n\nSeveral such groups are detailed below, selected to illustrate Krynn's cultural diversity. Each group's hierarchy, attitudes, and other characteristics are explained, but many variations are likely to exist. For instance, all members of these particular groups are presumed to be human, but it is likely, for instance, that elven tribes or dwarven rebels exist. The ice folk and Knights of Solamnia, however, are exclusively human.\n\nAssume that both sexes are represented in all groups; though there is not an abundance of women in the Knights of Solamnia, there is no by-law that specifically excludes them. Note that primitive groups, such as the more unsophisticated tribes, are notoriously sexist, and one is unlikely to find women in positions of leadership, except in matriarchal societies.\n\n## Ice Folk\n\nThe ice folk are a race of rugged warriors inhabiting some of the most desolate arctic regions of Krynn.\n\nIce folk are tall, heavyset humans with leathery skin and long, flowing hair, usually red or light brown. They wear white fur parkas and boots to protect them from the bitterly cold weather. They are fierce and proud.\n\n## Combat\n\nIce folk are peace-loving by nature; however, aggressive actions from opponents spark the ice folk to fight to the death. Ice folk arm themselves with clubs, maces, battle axes, and special weapons called frostreavers.\n\nA frostreaver is a heavy battle axe +4 made out of ice. It can be created only by the Revered Cleric of each tribe and requires a month to make. A frostreaver can be wielded only by a character with a Strength of 13 or greater. Temperatures above freezing cause the frostreaver to melt, rendering it worthless.\n\nIce folk use iceboats, huge vessels with canvas sails and wooden runners, to glide along the surface of the ice at speeds much faster than a man can run. A typical iceboat carries about 15 riders.\n\nIce folk seldom wear metal armor, but their bulky furs give them an effective AC of 5.\n\n## Habitat/Society\n\nAn average ice folk tribe includes about 100 members. The wisest and strongest member, a 12th-level or higher fighter, serves as chief. The chief has 1d6 personal guards (10th- to 12th-level fighters) who inflict 1d8+4 points of damage with every successful hit. The tribe's highest-level cleric (5th level or higher) serves as the Revered Cleric, he has 1d4 acolytes (1st-to 3rd-level clerics). The rest of the tribe is equally divided between 1st- to 4th-level fighters and level 0 workers, children, and elderly.\n\nAn ice folk village is a collection of circular huts covered by bulky white furs, making it almost invisible against the snow. Each hut houses a family of as many as 20 members. Furnishings are simple, little more than a fire pit for heat and cooking and fur rugs for sleeping. Ice folk villages are often protected by large snow fences made from the rib bones of gigantic creatures. The ice folk are nomadic, settling in one place for about a year, and moving on when the fish supply reaches dangerously low levels.\n\n## Ecology\n\nThe ice folk are fishers and hunters, ice bears being a favorite source of meat and fur. They keep tubs of slimy grease made from walrus blubber for cooking and for lubricating the runners of their iceboats. Aside from the ice bears, they have few natural enemies, except for on.going territorial conflicts with the thanoi. The ice folk seldom have the opportunity to engage in trade.\n\n## Knights of Solamnia\n\nThe Knights of Solamnia are the noblest of Krynn.s heroes. Their philosophy is best summed up by the oath to which all Knights subscribe: My Honor is My Life.\n\nSince the time of Huma, the Knights of Solamnia had stood as symbols for all that was good. Rut following the Cataclysm, when the common people cried out for aid, the Knights were powerless to help. The people blamed the Knights for their perceived inaction. The Knights fell into disgrace, and their temples and fortresses were besieged.\n\nThe Knights who remained were forced to roam the countryside in secret, fearful that they would be discovered by an angry citizenry. Still, the Knights held true to their ideals and did what they could to tight the evil in the world. To this day, the only sizeable group of Knights exists on the distant Sancrist Isle. The rest operate covertly, concentrated in the villages and cities of Solamnia, a sprawling realm in northwest Ansalon.\n\n## Hierarchy\n\nThe Knights of Solamnia are organized into three Orders: the Knights of the Crown, the Knights of the Sword, and the Knights of the Rose. Individual cells of Knights, called Circles, have been established throughout Ansalon. These Circles exist permanently in many townships and in virtually every major city in the continent. The Circles exist to give aid to all local Knights. Some of these Circles, especially the ones in Solamnia and Sancrist, operate openly and are easy to find. In places where the Knighthood is still viewed suspiciously, these Circles exist clandestinely and their meetings are held in secret.\n\nThe Knighthood is ruled by the Lord of the Knights. However, this position has remained vacant since the time of the Cataclysm due to the difficulties in calling together a Grand Circle of Knights in sufficient numbers to elect a Lord from the eligible candidates. The position must be filled by either the High Warrior, the High Clerist, or the High Justice (see tables below), and at least 75% of the established Circles must send two representatives to vote.\n\nThe will of the Lord of Knights is carried out by the High Knights throughout their respective orders, The High Warrior commands the Order of the Crown, the High Clerist commands the Order of the Sword, and the High Justice commands the Order of the Rose. These are nominated and elected by members of their own Orders without influence from the other two Orders. A Knightly Council, a group responsible for matters of pressing importance, must be held by a contingent of three ranking knights, one from each of the Orders.\n\nKnights of the Crown are sworn to protect, serve, and give aid to any kingdom on the List of Loyalty. This list is maintained by the three High Knights and is updated periodically. The Knights are not required to follow the commands or laws of these kingdoms should they violate the standards of the Knights' personal code.\n\nAll those who wish to become Solamnic Knights must first enter into the Knighthood as squires of the Knights of the Crown. This is true regardless of what Knighthood they will eventually serve. Specific requirements and abilities of each Order are given below. Solamnic Knights are variants of paladins as described in the 2nd Edition Player's Handbook. However, there are many important differences, and the following material should be read carefully.\n\nThe Solamnic Knight Ability Table lists the minimum scores for each Order. Since all Knights begin as Knights of the Crown, note that a Knight with the minimum scores is unable to progress into the higher Orders. Levels, titles, and Hit Dice for each Order are summarized on the Solamnic Knight Level Table.\n\n**Solamnic Knight Ability Table (Minimum Scores)**\n|  | Crown Knight | Sword Knight | Rose Knight |\n| --- | --- | --- | --- |\n| Strength | 10 | 12 | 15 |\n| Dexterity | 8 | 9 | 12 |\n| Constitution | 10 | 10 | 15 |\n| Intelligence | 7 | 9 | 10 |\n| Wisdom | 10 | 13 | 13 |\n| Charisma | None | None | None |\n\n**Solamnic Knight Level Table**\n| Lvl. | HD (d10s) | Crown Title | Sword Title | Rose Title |\n| --- | --- | --- | --- | --- |\n| 1 | 2 | Squire of Crown | – | – |\n| 2 | 3 | Defender of Crown | – | – |\n| 3 | 4 | Knight of Crown | Novice of Swords | – |\n| 4 | 5 | Scepter Knight | Knight of Swords | Novice of Roses |\n| 5 | 6 | Shield Knight | Blade Knight | Knight of Tears |\n| 6 | 7 | Shield of Crown | Knight Clerist | Knight of Mind |\n| 7 | 8 | Lord of Shields | Abbot of Swords | Knight of Heart |\n| 8 | 9 | Lord of Crown | Elder of Swords | Knight of Roses |\n| 9 | 10 | Master Warrior | Master of Swords | Keeper of Roses |\n| 10 | 10+2 | Lord Warrior | Lord of Swords | Master of Roses |\n| 11 | 10+4 | High Warrior* | Master Clerist | Archknight |\n| 12 | 10+6 | – | Lord Clerist | Lord of Roses |\n| 13 | l0+8 | – | High Clerist* | Master of Justice |\n| 14 | 10+10 | – | – | Lord of Justice |\n| 15 | 10+12 | – | – | High Justice* |\n| 16 | 10+14 | – | – | – |\n| 17 | l0+16 | – | – | – |\n| 18 | l0+18 | – | – | – |\n\n*** There is only one High Warrior, High Clerist, or High Justice in each Order. All other Knights who have enough experience points to reach these levels retain the title of Lord Warrior, Lord Clerist, or Lord of justice, until such time as they are elected to High Warrior, High Clerist, or High Justice.**\n\n## Knights of the Crown\n\nAll Knights begin in this Order with training in the virtue of loyalty Candidates must be presented to a Knightly Council and be sponsored by a Knight in good standing from any of the Orders of Knighthood. A candidate must swear an oath to the honor of the Knighthood and to the causes of the Crown, and swear allegiance to the Order and the ideals of the Knights of Solamnia. If there is no dissent from the Knights, and no question of honor regarding the candidate is presented, then the candidate is accepted into the Knighthood as a squire Knights of the Crown begin with three weapon proficiencies and two nonweapon proficiencies, adding one of each for every two levels of advancement. They are allowed to use weapon specialization, but they do not gain any of the special abilities of the paladin listed in the 2nd Edition Player's Handbook.\n\n## Knights of the Sword\n\nA Knight can attempt to enter this Order only after first rising to Defender of the Crown and only if he has the minimum acceptable ability scores. The candidate is brought before a Knightly Council at which a Sword Knight of no less than 7th level is one of the three presiding Knights. It there is no question of honor brought up, the candidate is assigned a complex quest to test his compassion, his wisdom, his generosity, and his combat skills. If successful, the Knight becomes a Novice in the Order.\n\nKnights of the Sword begin with three weapon and two nonweapon proficiencies (in addition to the proficiencies already obtained as a Crown Knight), adding one nonweapon and two weapon proficiencies for every two levels of advancement. Sword Knights gain all of the special abilities of the paladin listed in the 2nd Edition Player's Handbook. A Sword Knight also gains spells as follows, requiring one half hour of meditation per spell level to gain a spell (a Knight can never meditate more than six hours once a week):\n\n**Sword Knight Spells Table**\n| Knight Level | Clerical Spell Level 1 | Clerical Spell Level 2 | Clerical Spell Level 3 | Clerical Spell Level 4 | Clerical Spell Level 5 | Clerical Spell Level 6 | Clerical Spell Level 7 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 6 | 1 | – | – | – | – | – | – |\n| 7 | 2 | – | – | – | – | – | – |\n| 8 | 2 | 1 | – | – | – | – | – |\n| 9 | 3 | 2 | – | – | – | – | – |\n| 10 | 4 | 2 | – | – | – | – | – |\n| 11 | 4 | 2 | 1 | – | – | – | – |\n| 12 | 5 | 3 | 1 | 1 | – | – | – |\n| 13 | 6 | 4 | 1 | 1 | 1 | – | – |\n| 14 | 7 | 5 | 2 | 1 | 1 | 1 | – |\n| 15 | 8 | 6 | 3 | 2 | 1 | 1 | 1 |\n| 16 | 9 | 7 | 3 | 2 | 2 | 1 | 1 |\n| 17 | 9 | 8 | 4 | 3 | 3 | 2 | 1 |\n| 18 | 9 | 9 | 5 | 4 | 3 | 2 | 1 |\n\nThese are the maximum number of spells that a Sword Knight can have at any one time.\n\n## Knights of the Rose\n\nOnce a Sword Knight has risen to 4th level, he can petition the Order of the Rose to be accepted into the Knights of the Rose, if he has the minimum acceptable ability scores. The candidate is brought before a Knightly Council at which a Rose Knight of no less than 9th level is one of the three presiding Knights. If there is no question of honor brought up, the candidate is assigned a complex quest to test his compassion, his wisdom, his generosity, and his combat skills. If successful, the Knight becomes a Novice in the Order.\n\nKnights of the Rose begin with three weapon and two nonweapon proficiencies (in addition to the proficiencies already obtained as a Crown and a Sword Knight), adding one nonweapon and two weapon proficiencies for every two levels of advancement.\n\n## Combat\n\nSolamnic Knights are fighters of unparalleled courage and honor. Their highest ideal is to meet a noble death against overwhelming odds in the cause of justice. They retreat only if they can be persuaded that a larger interest is at stake.\n\nThe Knights employ a variety of weapons. The most frequently used are bows and swords of all kinds, lances, battle axes, and spears. Crown Knights of 6th level or higher have a 10% chance of having a magical weapon. Sword Knights of 6th level and Rose Knights of 5th level have a 10% base chance of having a magical weapon: for Sword Knights, this chance increases 10% per level above 6th, up to a maximum of 40%, and for Rose Knights the chance increases 10% per level above 5th to a maximum of 70%. All Knights wear a variety of armor, but chain mail with a shield is the most common.\n\n## Habitat/Society\n\nThough a Circle may comprise 50.100 or more members, it is rare that an outsider encounters this many Knights at any one time. More commonly, a solitary Knight or a patrol of 2d6 is encountered. This usually occurs within 4d10 miles of a village or large city.\n\nWhen an encounter with Solamnic Knights is indicated, roll 1d6. On a roll of 1-4, a solitary Knight is encountered. On a roll of 5-6, a patrol of 2d6 is encountered. To determine the Order and level of a solitary Knight or a patrol leader (the rest of the patrol is of the same Order as the leader, but a mixture of lower levels), roll 1d6 again to determine which column on the Knight Encounter Table to consult; add 1 to the roll if the Knight encounter occurs within the vicinity of a large village, or add 2 if it occurs within the vicinity of a major city (the DM is free to vary these modifiers as he sees fit). On a modified roll of 1-3, use column A; 4-5 = column B; and 6 = column C. Then roll 1d8 and cross-index the result with the appropriate column.\n\nSolamnic Knights seldom carry treasure or other valuables. Most are required to forfeit most or all of their monetary gains to the greater Knighthood, then draw according to their needs.\n\n**Knight Encounter Table**\n| D8 Roll | A | B | C |\n| --- | --- | --- | --- |\n| 1 | Crown 2nd | Crown 6th | Crown 9th |\n| 2 | Crown 3rd | Crown 7th | Sword 9th |\n| 3 | Crown 5th | Sword 6th | Sword 10th |\n| 4 | Crown 5th | Sword 7th | Rose 6th |\n| 5 | Sword 3rd | Crown 8th | Rose 9th |\n| 6 | Sword 4th | Rose 4th | Crown 10th |\n| 7 | Sword 5th | Rose 5th | Sword 12th |\n| 8 | Rose 5th | Rose 8th | Rose 14th |\n\n## Ecology\n\nFew Knights operate openly. They cannot be hired, but they can be recruited for missions to further the common good. Though many are fine metalsmiths and armorers, they seldom sell their wares.\n\n## Plainsman\n\nThe plainsmen of Krynn consist of a number of tribes organized into self.contained communities. Most tribes share common ancestry with the plainsmen of Que-shu.\n\nMost plainsmen tribes live in areas of Krynn that are otherwise uninhabited; in fact, many tribes have virtually no contact with any other cultures. Tribal life is basic and uncomplicated, with most resources devoted to the day-to-day problems of survival.\n\n## Lahutians\n\nThis is a tribe of cannibals living in the tropical forests of central and northern Ansalon. The Lahutians are short, stocky race whose pink skin is covered with fine, blond hair. They wear grass and silver necklaces decorated with human finger joints and other small bones They never venture from the forests, traveling in groups of 2d4 to prey on wild animals and unfortunate travelers. They have their own language, an obscure tongue that only 10% of characters with an Intelligence of 15 or higher have a chance of comprehending.\n\nWith their special fondness for human flesh, Lahutians attack all humans on sight. Half of an encountered group is armed with spears. The other half wields short bows whose arrows are dipped in a special poison made from sundew sap. This poison causes 1d4 points of damage to victims who fail their saving throws vs. poison. Lahutians wear no armor their AC is 10.\n\nA Lahutian tribe typically comprises about 40 members; half are fighters of 4th level or less, and the rest are level 0 workers, children, and elderly. The Lahutians lack the talent for magic; hence, there are no priests or wizards. The strongest Lahutian rules the tribe by declaring himself to be a god. The ruler demands sacrifices and worship from the other members.\n\nThe Lahutians produce no products of value. Their treasure, if any, is seldom more than a small collection of semi-precious stones.\n\n## Lor-Tai\n\nThe Lor-Tai are members of a primitive, docile tribe that inhabits hillside caves in the northern tropics. All have dark skin, fair hair, and almond eyes They are sweet-tempered, non-violent, and not particularly bright. They are open and friendly to strangers and share their food and homes as long as a visitor cares to stay.\n\nThe Lor-Tai are inept fighters and always flee from an opponent if given a chance. If cornered, they feebly defend themselves, with staves, the only weapons the tribe employs About 50% are armed with the staves, which inflict 1d6 points of damage. Lor-Tai wear no armor, but their resilient bodies given them a natural AC of 9.\n\nA tribe usually has 20-50 members. No more than 10% are 1st-level fighters; the rest are level 0. Lor-Tai spend their time tending to their sizeable herds of cows and goats. They have an uncanny rapport with nature; all have a natural ability to speak with animals as per the spell. Some are skilled artists, painting colorful portraits of their favorite animals on the wails of their caves. Others are talented musicians, playing beautiful music on stringed instruments made from goat bones and cow gut.\n\nThough the Lor-Tai have no wizards among their number, they have a remarkable aptitude for creating magical potions. If a Lor-Tai tribesmen is given a magical potion to examine, there is a 25% chance he can duplicate it by combining various herbs, roots, and other natural ingredients. This process takes 2d4 days to complete.\n\n## Nomads\n\nThis term refers to all of the various plainsmen groups with no permanent settlements, including those refugees left homeless by war or natural disasters. Some roam the countryside in search of new homelands, others have adapted to the nomadic way of life and drift from place to place.\n\nA group of nomads consists of 2d10 members.\n\nAbout half are level 0, the rest are usually fighters. No more than 10% are higher than 2nd level; a group of ten or less has a single 1st.level fighter, the remainder are level 0. There is a 10% chance that any nomadic group has a single 1st- to 3rd-level thief or renegade wizard. Decisions are made by consensus.\n\nNomads have few possessions. What they own is usually carried on their backs or hauled in crude wagons. There is a 50% chance that any given nomad is armed, usually with a club, a dagger, or – rarely – a short sword. Armor is used only 5% of the time, most commonly leather or padded. Though nomads seldom have anything for trade or sale, they can be good sources of information.\n\n## Rebel\n\nKrynn rebels are small, mobile groups of fighters using guerilla tactics to further the causes of freedom. Rebel groups flourish wherever injustice and oppression prevail.\n\nBecause secrecy is vital to a rebel band's success, members do not wear uniforms or any other distinctive garb, although members of a rebel band may communicate with one another with secret signs or passwords. Since rebels are recruited from all walks of life, they share no common physical traits. However, rebels all tend to exhibit exceptional courage, idealism, and perseverance.\n\n## Combat\n\nSince their lives depend on their fighting skills, rebels are superb combatants. Rebels with a year or more of guerilla experience gain a +1 bonus to their attack roll when using melee weapons.\n\nRebel weaponry depends on whatever a group can scrounge. Roll 1d20 and consult the following table to determine a rebel's primary weapon.\n| D20 Roll | Weapon | D20 Roll | Weapon |\n| --- | --- | --- | --- |\n| 1-5 | Short sword | 14-15 | Long sword |\n| 6-7 | Dagger | 16 | Blowgun |\n| 8-11 | Crossbow | 17-18 | Mace |\n| 12-13 | Sling | 19-20 | Battle axe |\n\nArmor is particularly hard to come by for rebels; 20% have shields, and an additional 30% have armor of the armored rebels, 40% have leather or padded armor, 40% have studded leather (or leather or padded armor with a shield), 10% have chain mail, and 10% have chain mail and a shield.\n\n## Habitat/Society\n\nRebels have no permanent base of operations. If their identities are known by local officials, they seldom sleep in the same place twice, using caves, abandoned buildings, or the homes of sympathetic friends.\n\nRebels try to keep their groups as small as possible rarely hav. ing more than 20 members. The group is split equally into 1st- to 4th-level fighters, 4th- to 6th-level fighters, and 7th-level or higher fighters. There is no more than a 5% chance that a rebel is fortunate enough to acquire a magical weapon. About 20% of the time, a large rebel group has a varying number of wizards, rogues, and priests; it is rare for more than 10% of a group to come from these classes.\n\nRebels carry little or no money. Any treasure they acquire goes immediately to purchase weapons or medicines.\n\n## Ecology\n\nMaster survivalists, rebels can live off the land for indefinite periods of time."
   },
   "categories": [
    "Creatures",

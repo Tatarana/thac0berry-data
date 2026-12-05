@@ -272,6 +272,103 @@
   ]
  },
  {
+  "id": "ahmoras",
+  "name": "Ahmoras",
+  "aliases": [
+   "Ahmoras, Mechanical Form",
+   "Ahmoras, Original Form"
+  ],
+  "collection": "Other Campaigns / Magazines",
+  "sources": [
+   {
+    "book": "Dungeon Issue #81",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Mechanical Form",
+    "source": "Dungeon Issue #81",
+    "ecology": {
+     "intelligence": "Exceptional (16)",
+     "alignment": "Chaotic evil"
+    },
+    "combat": {
+     "armorClass": {
+      "text": "-2",
+      "value": -2
+     },
+     "movement": "24",
+     "hitDice": {
+      "text": "20",
+      "value": 20
+     },
+     "thac0": {
+      "text": "5",
+      "value": 5
+     },
+     "attacks": "3 (claw/claw/bite) plus special (see below)",
+     "damage": "1d6 + 6/1d6 + 6/5d6 plus special (see below)",
+     "specialAttacks": "Spells, charge, breath weapon",
+     "specialDefenses": "Immune to electricity, poison, rust, normal missiles",
+     "magicResistance": "See below",
+     "size": "G (68' body withg 55' tail)",
+     "morale": "Fearless (19)",
+     "xp": {
+      "text": "23,000",
+      "value": 23000
+     }
+    }
+   },
+   {
+    "name": "Original Form",
+    "source": "Dungeon Issue #81",
+    "ecology": {
+     "intelligence": "Exceptional (16)",
+     "alignment": "Chaotic evil"
+    },
+    "combat": {
+     "armorClass": {
+      "text": "-3",
+      "value": -3
+     },
+     "movement": "12, fly 30 (C), swim 12",
+     "hitDice": {
+      "text": "16",
+      "value": 16
+     },
+     "thac0": {
+      "text": "5",
+      "value": 5
+     },
+     "attacks": "3 (claw/claw/bite) plus special (see Black Dragon Entry)",
+     "damage": "1d6 + 6/1d6 + 8/3d6 +8 plus special (see Black Dragon Entry)",
+     "specialAttacks": "See Black Dragon Entry",
+     "specialDefenses": "See Black Dragon Entry",
+     "magicResistance": "60% (unique ability)",
+     "size": "G (68' body with 55' tail)",
+     "morale": "Fanatic (16)",
+     "xp": {
+      "text": "21,000",
+      "value": 21000
+     }
+    },
+    "note": "Old black dragon, 447 old at death"
+   }
+  ],
+  "description": {
+   "summary": "Ahmoras the dragon was one of Takhisis's finest if most erratic servants.",
+   "sections": {},
+   "fullText": "Spells: charm Person, detect magic, feather fall, shield, invisibility, fog cloud, stinking cloud, web, haste, slow, spectral force, dimension door, minor globe of invulnerability, cloudkill, transmute rock to mud (spells may be used whether Ahmoras is in mechanical or live form).\n\nAhmoras the dragon was one of Takhisis's finest if most erratic servants. Gifted with incredible brilliance for a black dragon, he exceeded the normal limits of his kind and obtained the powers of a 10th-level renegade wizard in addition to his usual spells. But Ahmoras was not a very dependable servant. Though brilliant, he was stubborn and unusually egotistical, even for a dragon. Proud Ahmoras, leader of the black dragons, was tricked into an ambush and slain by seven adult copper dragons during the Age of Dreams.\n\nAhmoras's soul drifted into the Abyss, where he refused to make himself useful. He brooded and planned revenge on the seven who slew him. As punishment for his uncooperative attitude, Takhisis trapped his soul in an uninhabited region of the Abyss and forgot about him until Blackstone prayed to her, begging for a task to perform. Takhisis, who disliked Blackstone, told him the location of the icon of Chemosh and set him the task of finding some way to resurrect Ahmoras. Takhisis told Ahmoras he would soon be free, and he eagerly waited for his return to life. He waited over three decades. How dare he be made to wait so long! He would return to life and rend Blackstone limb from limb. Then, when his queen had apologized to him, he might consent to serve her.\n\nSuddenly Ahmoras was free from his prison of jade. He awoke and found himself in a mechanical body! In his disoriented state, he thrashed about wildly, mindlessly smashing everything until he had escaped from the gnomes' mountain.\n\nAfter a few hours he could think again and surveyed himself. He was disgusted with the mechanical body that was so ugly compared to his own. His queen had betrayed him! He prayed to her, but she laughed at him. \"Perhaps now you will learn some humility!\" Ahmoras almost bowed down and begged forgiveness, but he didn't. His pride restrained him. He swore revenge on Takhisis, on Blackstone, on the gnomes, on everyone. Then he began a rampage of wanton destruction.\n\nHis rampage stopped a month later when he had an idea. If he could slay another evil dragon and regain the icon, he could possess that dragon's body! He dare not attack Whitestone in his quest for the icon, as the knights would surely destroy him. Ahmoras has convinced himself that Blackstone will return to try and slay him. By pure luck, he is correct. Ahmoras hunts for Blackstone as he did before, but now it is the hunt of a conscious and intelligent beast..\n\nAhmoras is now a huge marvel of gnomish technology. Though he can move with great speed in any one direction, making a 90° degree turn takes him a full round. Ahmoras has 20 HD and saves as such, but he is a clumsy fighter.\n\nAhmoras's mechanical breath weapon is amazing. A tube emerges from his mouth (he cannot use his bite attacks at this time), taking one round to fully extend. In the next round, he can fire a stream of acid 3' wide that extends 30'. The acid causes 10d4+5 hp damage (save vs. dragon breath for half damage). There is a 25% chance that the acid of any particular shot is only soapy water (the gnomes installed one wrong tank.) The breath weapon must be retracted (taking one round) and reloaded (taking another round) before it can be reused. The dragon must be stationary to fire his breath weapon but can be moving at any other time. He can claw in the same round that he uses his breath weapon.\n\nFor physical attacks, the dragon can charge his opponents. All in his path must save vs. petrification at -4 or take d12+12 hp damage. They must make an additional save vs. petrification, with no modifier, or be stunned for 1-4 rounds. If the PCs scatter, the dragon will be able to get only one or two of them at a time with this attack.\n\nAhmoras can also attack opponents with a claw/claw/bite routine. Claw and bite attacks are treated as described in the Monstrous Compendium. Ahmoras may not snatch (as he cannot fly) or wing buffet (his gnomish wings don't work well). He can, however, use his tail to slap up to 12 foes behind him (Dmg 2d6+12). Ahmoras can also kick as a normal dragon.\n\nWhenever Ahmoras is successfully hit and damaged by a weapon, his attacker makes an additional to-hit roll (but no damage roll). If this second roll is also successful, the dragon has been structurally damaged. Roll 1d20, add the damage done, then consult the Dragon Mishaps table to see what happens to him.\n\nIf Ahmoras is reduced to 0 hp, he collapses; anyone under him takes 2d20 hp damage. His eyes begin to glow brightly, and he regenerates physical damage at the rate of 1 hp per round. Once he reaches full hit points, he reanimates and attacks. The regeneration process may be halted by removing the two jade spheres in his eye sockets. Removing them also separates Ahmoras's spirit from his physical body. The jade spheres are worth 2,500 gp each. They may not be removed except when Ahmoras is comatose (at or below 0 hp).\n\n**Dragon Mishaps**\n| 1d20 + hitpoints of damage taken | Structural damage caused |\n| --- | --- |\n| 02-05 | Bells and whistles go off. |\n| 06-10 | Ahmoras is off balance and attacks at -1 for 2-5 rounds. |\n| 11-15 | Ahmoras is off balance and attacks at -2 for 2-5 rounds. |\n| 16-20 | Ahmoras's tail is paralyzed for 3-6 rounds. |\n| 21-25 | Ahmoras's head is paralyzed for 3-6 rounds. He may not use his breath weapon or bite. He may still cast spells (see MC). |\n| 26-27 | Steam blasts from Ahmoras's wound, hitting the attacker for 4d6 hp damage. |\n| 28 | Acid sprays from Ahmoras's wound, hitting the attacker for 10d4 +5 hp damage. |\n| 29-32 | Smoke pours from Ahmoras's ears, affecting everyone withing a 20' radius as a stinking cloud spell. Ahmoras attacks at -1 for 2-5 hours but is not affected by the gas. |\n| 33-35 | Ahmoras's legs are paralyzed for 3-6 rounds. He may not run or claw. |\n| 36 | Toxic gas pours from Ahmoras's wound, affecting all within a 20' radius (save vs. poison or be overcome by nausea and fall unconscious; if save is successful, attack at -4 for 3-6 rounds; no spell-casting possible). Ahmoras attacks at -2 for 2-5 hours but is not affected by the gas. |\n| 37-39 | Ahmoras's internal workings jam, and he begins to hop up and down for 1-4 rounds. While hopping, he can take no other action but may make one crush attack per round. A successful attack causes 2d12+12 hp damage. Ahmoras may hop 30' forward or 20' in any other direction. |\n| 40+ | Major structural damage. Ahmoras may take no actions for 2-5 rounds. Alarm bells ring deafeningly for 3-6 rounds, and spell-casters must save vs. spells at -4 or their spell concentration will be broken. Fire extinguishing foam sprays every. thing within a 20' radius. All attacks made (by either Ahmoras or the adventur- ers) are at -2 due to slippery footing. A disgusting odor radiates from the dragon's body in a 20' radius for two turns. Those in the cloud must save vs. poison or take no action until they are removed from the cloud. Those who remain in the cloud and make their saving throws attack at -2. Purple dust sprays from the dragon's ears; the dust does absolutely nothing, but it looks nice. |"
+  },
+  "categories": [
+   "NPCs",
+   "Constructs",
+   "Dungeon Magazine Creatures",
+   "Dungeon Magazine NPCs"
+  ]
+ },
+ {
   "id": "ahuizotl",
   "name": "Ahuizotl",
   "aliases": [],
@@ -1197,6 +1294,467 @@
    "Creatures",
    "Humanoid",
    "The Sea Devils Creatures"
+  ]
+ },
+ {
+  "id": "animal_cenozoic",
+  "name": "Animal (Cenozoic)",
+  "aliases": [
+   "Agriotherium",
+   "Amphicyon",
+   "Anancus",
+   "Andrewsarchus",
+   "Animal, Cenozoic, Agriotherium",
+   "Animal, Cenozoic, Amphicyon",
+   "Animal, Cenozoic, Anancus",
+   "Animal, Cenozoic, Andrewsarchus",
+   "Animal, Cenozoic, Dwarf Elephant",
+   "Animal, Cenozoic, Elephant, Dwarf",
+   "Animal, Cenozoic, Eucladoceros",
+   "Animal, Cenozoic, Giant Camel",
+   "Animal, Cenozoic, Giant Hippopotamus",
+   "Animal, Cenozoic, Megalania",
+   "Animal, Cenozoic, Metridiochoerus",
+   "Animal, Cenozoic, Pelorovis",
+   "Animal, Cenozoic, Sarkastodon",
+   "Dwarf Elephant",
+   "Eucladoceros",
+   "Giant Camel",
+   "Giant Hippopotamus",
+   "Megalania",
+   "Metridiochoerus",
+   "Pelorovis",
+   "Sarkastodon"
+  ],
+  "collection": "Other Campaigns / Magazines",
+  "sources": [
+   {
+    "book": "Dragon Magazine Issue #167",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Agriotherium",
+    "source": "Dragon Magazine Issue #167",
+    "ecology": {
+     "climateTerrain": "Savannah",
+     "frequency": "Uncommon",
+     "organization": "Solitary",
+     "activityCycle": "Day",
+     "diet": "Omnivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "8",
+      "value": 8
+     },
+     "thac0": {
+      "text": "13",
+      "value": 13
+     },
+     "attacks": "3",
+     "damage": "1-10/1-10/1-10",
+     "specialAttacks": "Hug",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "L (10' high)",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "2,000",
+      "value": 2000
+     }
+    }
+   },
+   {
+    "name": "Amphicyon",
+    "source": "Dragon Magazine Issue #167",
+    "ecology": {
+     "climateTerrain": "Temperate plains",
+     "frequency": "Uncommon",
+     "organization": "Solitary",
+     "activityCycle": "Day",
+     "diet": "Omnivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "7+7",
+      "value": 7
+     },
+     "thac0": {
+      "text": "13",
+      "value": 13
+     },
+     "attacks": "3",
+     "damage": "2-8/2-8/1-8",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M (6½' long)",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "650",
+      "value": 650
+     }
+    }
+   },
+   {
+    "name": "Anancus",
+    "source": "Dragon Magazine Issue #167",
+    "ecology": {
+     "climateTerrain": "Temperate forest",
+     "frequency": "Common",
+     "organization": "Herd",
+     "activityCycle": "Day",
+     "diet": "Herbivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "2-20",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "10+5",
+      "value": 10
+     },
+     "thac0": {
+      "text": "9",
+      "value": 9
+     },
+     "attacks": "4",
+     "damage": "3-18/3-18/2-12/2-12",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "L (10' high)",
+     "morale": "Unsteady (5-7)",
+     "xp": {
+      "text": "2,000",
+      "value": 2000
+     }
+    }
+   },
+   {
+    "name": "Andrewsarchus",
+    "source": "Dragon Magazine Issue #167",
+    "ecology": {
+     "climateTerrain": "Temperate plains",
+     "frequency": "Rare",
+     "organization": "Solitary",
+     "activityCycle": "Day",
+     "diet": "Carnivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "9+9",
+      "value": 9
+     },
+     "thac0": {
+      "text": "11",
+      "value": 11
+     },
+     "attacks": "1",
+     "damage": "3-18",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "L (13' long)",
+     "morale": "Steady (11-12)",
+     "xp": {
+      "text": "1,400",
+      "value": 1400
+     }
+    }
+   },
+   {
+    "name": "Camel, Giant",
+    "source": "Dragon Magazine Issue #167",
+    "ecology": {
+     "climateTerrain": "Temperate plains",
+     "frequency": "Common",
+     "organization": "Herd",
+     "activityCycle": "Day",
+     "diet": "Herbivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-20",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "7",
+      "value": 7
+     },
+     "thac0": {
+      "text": "13",
+      "value": 13
+     },
+     "attacks": "1 or 2",
+     "damage": "1-6 or 2-8/2-8",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "L (11' tall)",
+     "morale": "Unreliable (3)",
+     "xp": {
+      "text": "420",
+      "value": 420
+     }
+    }
+   },
+   {
+    "name": "Hippopotamus, giant",
+    "source": "Dragon Magazine Issue #167",
+    "ecology": {
+     "climateTerrain": "Tropical lakes and rivers",
+     "frequency": "Rare",
+     "organization": "Family group",
+     "activityCycle": "Special",
+     "diet": "Special",
+     "intelligence": "Non- (0)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-4",
+     "armorClass": {
+      "text": "4",
+      "value": 4
+     },
+     "movement": "6; Sw 12",
+     "hitDice": {
+      "text": "10+5",
+      "value": 10
+     },
+     "thac0": {
+      "text": "9",
+      "value": 9
+     },
+     "attacks": "1",
+     "damage": "5-20 or 4-16",
+     "specialAttacks": "Surprise",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "L (12' long)",
+     "morale": "Unsteady (7)",
+     "xp": {
+      "text": "Male: 2,000Female: 1,400",
+      "value": null
+     }
+    }
+   },
+   {
+    "name": "Megalania",
+    "source": "Dragon Magazine Issue #167",
+    "ecology": {
+     "climateTerrain": "Savannah",
+     "frequency": "Rare",
+     "organization": "Solitary",
+     "activityCycle": "Night",
+     "diet": "Special",
+     "intelligence": "Non- (0)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-4",
+     "armorClass": {
+      "text": "0",
+      "value": 0
+     },
+     "movement": "5",
+     "hitDice": {
+      "text": "15",
+      "value": 15
+     },
+     "thac0": {
+      "text": "7",
+      "value": 7
+     },
+     "attacks": "13",
+     "damage": "1",
+     "specialAttacks": "2-16 or 2-5",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "G (26' long)",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "650",
+      "value": 650
+     }
+    }
+   },
+   {
+    "name": "Metridiochoerus",
+    "source": "Dragon Magazine Issue #167",
+    "ecology": {
+     "climateTerrain": "Tropical forests",
+     "frequency": "Mythical",
+     "organization": "Clan",
+     "activityCycle": "Family group",
+     "diet": "Omnivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-10",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "5",
+      "value": 5
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "2",
+     "damage": "2-12/2-12",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M (3½' high at shoulder, 5' long)",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "175",
+      "value": 175
+     }
+    }
+   },
+   {
+    "name": "Pelorovis",
+    "source": "Dragon Magazine Issue #167",
+    "ecology": {
+     "climateTerrain": "Savannah",
+     "frequency": "Common",
+     "organization": "Herd",
+     "activityCycle": "Special",
+     "diet": "Special",
+     "intelligence": "Non- (0)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "4-40",
+     "armorClass": {
+      "text": "6/3",
+      "value": null
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "6",
+      "value": 6
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "2",
+     "damage": "1-10/1-10",
+     "specialAttacks": "Charge",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M (6' high at shoulder)",
+     "morale": "Steady (12)",
+     "xp": {
+      "text": "420",
+      "value": 420
+     }
+    }
+   },
+   {
+    "name": "Sarkastodon",
+    "source": "Dragon Magazine Issue #167",
+    "ecology": {
+     "climateTerrain": "Temperate plains",
+     "frequency": "Uncommon",
+     "organization": "Solitary",
+     "diet": "Special",
+     "intelligence": "Non- (0)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "9",
+      "value": 9
+     },
+     "thac0": {
+      "text": "11",
+      "value": 11
+     },
+     "attacks": "3",
+     "damage": "1-12/1-12/1-12",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "L (10' long)",
+     "morale": "Elite (14)",
+     "xp": {
+      "text": "2,000",
+      "value": 2000
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "The mammals' greatest asset is their flexibility. In time, they went far beyond the reptiles' capabilities and entered new environments, such as the high mountains and polar regions.",
+   "sections": {
+    "combat": "Like other bears, Agriotherium strikes with two paws and a bite. If either paw hits with an 18 or better, it also hugs for 3-18 hp damage. It fights for 2-5 rounds at 0 to -10 hp, but dies instantly from greater damage.\n\n## Habitat/Society\n\nAll bears are solitary, pairing briefly only to mate. The mother raises the cubs alone. Agriotherium does not hibernate, due to its warm climate. Being at the top of the food chain and having no natural enemies, this bear can bring down large game that is sick or wounded, but it usually feeds on plants and small animals.",
+    "habitatSociety": "All bears are solitary, pairing briefly only to mate. The mother raises the cubs alone. Agriotherium does not hibernate, due to its warm climate. Being at the top of the food chain and having no natural enemies, this bear can bring down large game that is sick or wounded, but it usually feeds on plants and small animals."
+   },
+   "fullText": "The years between the extinction of the dinosaurs and the rise of human civilization are called the Cenozoic era, or the Age of Mammals. As the reptiles vanished, mammals expanded rapidly to occupy the vacant niches in the ecology. Cattle, antelope, and horses replaced the herbivorous duckbills, sauropods, and horned dinosaurs. Bears, cats, and dogs preyed on the new herbivores, since the carnivorous dinosaurs had died out. whales, seals, and dolphins took to the seas to replace the mosasaurs and plesiosaurs. Only in the air did the mammals lose out, as birds largely replaced the pterosaurs.\n\nThe mammals' greatest asset is their flexibility. In time, they went far beyond the reptiles' capabilities and entered new environments, such as the high mountains and polar regions. Compared to dinosaurs and related creatures, mammals developed a variety of new forms very quickly.\n\nThe Cenozoic era was also the age of mammalian giants. Almost every family of land mammals existing today had giant relatives in the past. There were huge versions of bears, lions, wolves, hyenas, kangaroos, beavers, apes, horses, hippos, rhinos, tapirs, deer, swine, and even dormice. After the last Ice Age, these giants vanished suddenly and in huge numbers. The cause of this mass extinction is just as mysterious as that of the dinosaurs earlier, but the result was not as devastating; mammals are still on top today.\n\nThis article supplements an earlier one, “Into the Age of Mammals” (Dragon issue #137), with descriptions of ancient animals that can be used in AD&D; games. The creatures from both articles can be used in a prehistoric campaign, time-traveling adventures, or the normal campaign world. Additional statistics for prehistoric mammals and birds appear under Boar, Cats, Great, Elephant, Hyena, Pleistocene Animal, and Wolf.\n\nScientific names can be clumsy to pronounce or might sound too modern for use in AD&D; games. Alternate names have been given to each creature herein, as laymen in fantasy worlds might name them due to their appearance.\n\nThe Cenozoic era began 65 million years ago. It is divided into seven periods or epochs. From earliest to latest, they are: Paleocene, Eocene, Oligocene, Miocene, Pliocene, Pleistocene, and Holocene (Recent). The Pleistocene is noted for its Ice Age and the rise of early man.\n\nIt is not totally farfetched to include Cenozoic creatures in a medieval world. Some of these creatures survived into the historical world, where we barely missed seeing them. The moas, a species of giant flightless birds, survived in New Zealand until the late 1700s. Another giant, the elephant bird, may have lived into the 1600s on Madagascar. Sivatherium (see “Into the Age of Mammals”) died out in the Middle East at the beginning of civilization. The giant hippopotamus died out in Egypt at the beginning of that culture. Cuvieronius, a spiral-tusked mastodont that was the last of the American elephants, vanished around A.D. 400 in Argentina. The huge cave lion, the largest feline ever, died out in the Balkans around 100 B.C. The dire wolf, cave bear, ground sloth, and Irish deer all survived the end of the Ice Age, but died out soon thereafter, some only a few thousand years ago.\n\n## Agriotherium (Savannah Bear)\n\nAlthough bears do not now live in Africa, Agriotherium roamed the southern African plains of the Pleistocene. Paleontologists are not sure how it got there; no other bear fossils have been found elsewhere south of the Sahara. Agriotherium was a huge, primitive bear, slightly smaller than the cave bear, with a doglike head.\n\n## Combat\n\nLike other bears, Agriotherium strikes with two paws and a bite. If either paw hits with an 18 or better, it also hugs for 3-18 hp damage. It fights for 2-5 rounds at 0 to -10 hp, but dies instantly from greater damage.\n\n## Habitat/Society\n\nAll bears are solitary, pairing briefly only to mate. The mother raises the cubs alone. Agriotherium does not hibernate, due to its warm climate. Being at the top of the food chain and having no natural enemies, this bear can bring down large game that is sick or wounded, but it usually feeds on plants and small animals.\n\n## Amphicyon (Bear Dog)\n\nAmphicyon giganteus was the largest of an early group of carnivores. It looked like a bear with a wolfish muzzle and canine tail.\n\n## Combat\n\nAmphicyon is much like a bear in combat, striking with two paws and a bite (but no hug).\n\n## Habitat/Society\n\nThe bear dog is solitary and lives much like a grizzly bear. It feeds heavily on roots, wild fruit, and small animals. Unlike bears, however, it regularly attacks larger game, striking from ambush. Its prey includes the titanothere and hornless rhinoceros. Amphicyon is at the top of the food chain, having no natural enemies.\n\n## Anancus (Pike-tusked Elephant)\n\nAnancus was an elephant adapted to woodland life. It had small ears, a small trunk, and two tremendously long (10') and straight tusks, almost as long as the animals body, that extended straight out in front of its mouth. Each tusk is worth 200-800 gp.\n\n## Combat\n\nAnancus attacks with two tusks and both front legs. However, an opponent can be attacked by one tusk or both legs, not both tusks and legs at once.\n\n## Habitat/Society\n\nAnancus is adapted to temperate forests, much as modern elephants roam open tropical forests. It feeds on tree and shrub foliage. Adults have no natural enemies except disease and tree blight (which destroys its habitat). The young may fall prey to large predators.\n\n## Andrewsarchus (Giant Long-jawed Hyena)\n\nAndrewsarchus was the largest known carnivorous land mammal. Unrelated to any modern or past carnivore, it was more closely related to the animals it fed upon than anything else. Andrewsarchus looked vaguely like a hyena but had a huge skull nearly 3? long. Its tail appeared feline.\n\n## Combat\n\nAndrewsarchus can attack with its strong jaws, but prefers to feed on carrion.\n\n## Habitat/Society\n\nLarge carnivores are usually solitary, and Andrewsarchus is no exception, pairing only once a year to mate. It is mainly a scavenger but can attack large game, including Coryphodon and Uintatherium (see “Into the Age of Mammals” for details), as well as hornless rhinos and tapirs. This beast is at the top of the food chain, having no enemies.\n\n## Bears\n\nBears are successful carnivores of Pleistocene to Recent times. Several are described here, but there is one glaring error. The cave bear was the largest bear ever, while the polar bear is much smaller. Thus, the statistics for the cave bear and the polar bear should be switched. The Kodiak brown bear is roughly equal to the polar bear, averaging slightly larger. The black bear statistics are fine as is and can also represent several species of tropical bears. The short-faced bear (see “Into the Age of Mammals”) is an odd-looking relative from the Ice Age.\n\n## Camel, giant\n\nThe giant camel looked much like modern species, except that it did not have a fatty hump. It was a grazer on Pleistocene plains, standing taller than the mastodons around it. If domesticated, the giant camel can carry up to 800 lbs. at full speed or 1,600 lbs. at half speed.\n\n## Combat\n\nThe giant camel attacks with a bite or two hooves, but cannot use both in one round.\n\n## Habitat/Society\n\nGiant camels live in herds on temperate prairies, with habits similar to other herd animals. They tend to flee predators who come too close, but otherwise ignore them. As large herbivores, giant camels occupy a middle niche in the food chain. The young are taken by many carnivores, but only large carnivores can bring down an adult.\n\n## Elephant, dwarf\n\nWhile giant versions of many mammals lived in the Cenozoic, this elephant went the opposite route. Inhabiting only isolated wooded islands in the Mediterranean and Java, the dwarf elephant looked much like any other elephant, just smaller.\n\n## Combat\n\nThe dwarf elephant uses only its tusks in combat, as it is too small to use its feet or trunk.\n\n## Habitat/Society\n\nDwarf elephants live in herds and browse on tree and shrub foliage. In spite of their size, they are used to being the largest creatures on their isolated islands, and no large predators bother them. When confronted by men and other larger creatures, they prefer to run. If sold, the tusks are worth 10-100 gp each. This elephant is the ancestor of the minimal elephants.\n\n## Eucladoceros\n\nThis giant forest deer is equal to the giant stag. However, Eucladoceros has a huge antler array with numerous tines; its antler damage is 3-18 hp damage.\n\n## Hippopotamus, giant\n\nThis massive animal is the direct ancestor of the behemoth but has two differences, detailed below.\n\n## Combat\n\nFirst, the giant hippo has smaller tusks than the behemoth, doing only 5-20 hp damage (4-16 for females). Second, the giant hippo has eyes that stick up above the skull like periscopes. Thus, it can hide its entire body below the water, with only its eyes above the surface. This gives it a -2 modifier to surprise rolls against swimmers and boats.\n\n## Habitat/Society\n\nWhen a group is encountered, it will typically be one male (bull) and 1-3 females (cows). Only the young are subject to attack, and only by the largest predators.\n\n## Marsupials\n\nPouched mammals are primitive and relatively unsuccessful, usually being confined to isolated lands (except for the opossum). Before modern placental mammals took over the world, marsupials developed into a variety of forms, some very similar to other mammals, such as lions, bears, wolves, tapirs, and even sabertooth cats. Unique marsupials included 10'-tall kangaroos and rhino-sized wombats. The DM can create a Pleistocene version of Australia with these creatures and perhaps a human aboriginal culture. Whatever the final result, this land will be an odd and unique place.\n\n## Megalania (Giant Plains Lizard)\n\nMegalania was not a mammal, but a giant lizard that hunted on the Pleistocene plains of Australia. It looked much like modern monitor lizards and the Komodo dragon, having long, serrated teeth.\n\n## Combat\n\nThe giant plains lizard attacks with its bite. Like other giant lizards, the bite does double damage on an attack roll of 20. Anyone behind the lizard can be attacked by a slash of its tail, doing 2-5 hp damage and being knocked down if a dexterity check on 4d6 is failed.\n\n## Habitat/Society\n\nMegalania is a solitary hunter, inactive at night and during the hottest hours of the day. It ambushes its prey from concealing grass and shrubs. As with most reptiles, the young are left to fend for themselves, receiving no care from the parents. The giant plains lizard is at the top of the food chain, having no natural enemies.\n\n## Metridiochoerus (Giant Warthog)\n\nMetridiochoerus was a giant warthog and a contemporary of the earliest humans. It had the same squat body and long head as the modern species. Its tusks were long and sharp.\n\n## Combat\n\nThe giant warthog fights with slashes from its two sets of tusks. Females are equal to males. This swine fights for 1-3 rounds at 0 to -8 hp, but greater damage kills it instantly. (Those who do not think pigs are dangerous should rent the video Razorback.)\n\n## Habitat/Society\n\nGiant warthogs live in family groups. If more than one is encountered, the largest is the male, while the others are females (50%) and young (50%). Normally rooters and browsers, warthogs also eat carrion and small animals. Giant warthogs are in the middle of the food chain. The young fall prey to many predators, while lions can take the adults.\n\n## Pelorovis (Long-horned Buffalo)\n\nThis was a close relative of the modern African buffalo and looked much like it. However, Pelorovis had huge horns, curving out to the sides and down to form a half circle. The total horn span could reach 12'.\n\n## Combat\n\nPelorovis fights with its massive horns. If it can charge at least 40', it inflicts 5-20 hp damage, automatically knocking down any human-sized opponent, and tramples for an additional 2-5 hp damage.\n\n## Habitat/Society\n\nPelorovis lives in large herds like other African herbivores. It roams the open woodland scrub, not the jungle or bare plains. The females are smaller, equal to normal buffalo. Only lions can bring down an adult. Females and young fall to hyenas, leopards, and crocodiles.\n\n## Sarkastodon (Long-tailed Bear)\n\nThis carnivore was the largest of the creodonts, an early order of carnivores that included Hyaenodon. Sarkastodon looked much like a bear with a long tail; it was larger than even the cave bear.\n\n## Combat\n\nSarkastodon fights with its paws and a bite.\n\n## Habitat/Society\n\nSarkastodon is a solitary predator, living much like a bear. Its prey includes titanotheres and rhinoceroses, but it also feeds on roots, wild fruit, and rodents. Sarkastodon is at the top of the food chain, having no natural enemies."
+  },
+  "categories": [
+   "Creatures",
+   "Dragon Magazine Creatures"
   ]
  },
  {
@@ -4734,6 +5292,140 @@
   "categories": [
    "Creatures",
    "Dragon Magazine Creatures"
+  ]
+ },
+ {
+  "id": "beholder_minion",
+  "name": "Beholder Minion",
+  "aliases": [
+   "Beholder, Mount, Crawler",
+   "Beholder, Mount, Patroller",
+   "Crawler Director Mount",
+   "Gas Spore",
+   "Patroller Beholder Mount"
+  ],
+  "collection": "Other Campaigns / Magazines",
+  "sources": [
+   {
+    "book": "I, Tyrant (9521)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Gas Spore",
+    "source": "I, Tyrant (9521)",
+    "ecology": {
+     "intelligence": "Non (0)",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-3",
+     "armorClass": {
+      "text": "9",
+      "value": 9
+     },
+     "movement": "3",
+     "hitDice": {
+      "text": "hp 1",
+      "value": null
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "Special (see below)",
+     "specialAttacks": "See below",
+     "specialDefenses": "See below",
+     "magicResistance": "Nil",
+     "size": "Medium (4'-6' diameter)",
+     "morale": "Average (8)",
+     "xp": {
+      "text": "120",
+      "value": 120
+     }
+    }
+   },
+   {
+    "name": "Crawler",
+    "source": "I, Tyrant (9521)",
+    "ecology": {
+     "intelligence": "Animal (1)",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-20",
+     "armorClass": {
+      "text": "2 (0)",
+      "value": 2
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "4",
+      "value": 4
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "2",
+     "damage": "2d4",
+     "specialAttacks": "Poison",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "Large (30' long)",
+     "morale": "Average (10)",
+     "xp": {
+      "text": "270",
+      "value": 270
+     }
+    }
+   },
+   {
+    "name": "Patroller",
+    "source": "I, Tyrant (9521)",
+    "ecology": {
+     "intelligence": "Non (0)",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "4",
+      "value": 4
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "8+8",
+      "value": 8
+     },
+     "thac0": {
+      "text": "13",
+      "value": 13
+     },
+     "attacks": "2",
+     "damage": "5-8/5-8 (1d4+4/1d4+4)\nor by weapon +8",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Regeneration",
+     "magicResistance": "Nil",
+     "size": "Large (81)",
+     "morale": "Fearless (20)",
+     "xp": {
+      "text": "975",
+      "value": 975
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "A victim touched by a gas spore is in serious danger; as mentioned, if he does not have a cure disease spell cast upon him within a day, he will die.",
+   "sections": {},
+   "fullText": "## Gas Spore\n\nA victim touched by a gas spore is in serious danger; as mentioned, if he does not have a cure disease spell cast upon him within a day, he will die. At that time, 2d4 gas spores will emerge from his body; they will inflate within one turn and begin to look for mammalian victims.\n\nAny damage done to a gas spore will cause it to explode; every creature within a 20-foot radius suffers 6d6 points of damage (3d6 if they succeed in a saving throw vs. wands). Fortunately, this damage does not infect all victims within the 20-foot radius with the gas spore rhizomes.\n\n## Fighting the Gas Spore\n\nThe best way to deal with gas spores is to shoot them from distances of 20 feet or more, and to remember that the detonation of a gas spore far away could set off the explosion of gas spores closer to the attacker.\n\n## Crawler Director Mount\n\nA crawler resembles a cross between a centipede and a spider. It has 4 Hit Dice. It has 10 legs, two pairs of frontal antennae, and two fighting spider fangs that can be used for separate stabbing attacks causing 2d4 points of damage each. Victims who fail to roll successful saving throws vs. poison are paralyzed for 1d4 rounds. Crawlers are omnivores that prefer to eat smaller creatures. Unmounted, they may roll into a ball to gain an AC of 0. They have cutting mandibles beneath their front fangs.\n\n## Fighting the Crawler\n\nThe crawler's fangs inject poison in addition to doing damage. Victims must make a saving throw vs. poison or be paralyzed for Id4 rounds.\n\nCrawlers can curl up into a protective ball; when in this state, they may not attack, but are at AC 0.\n\n## Patroller Beholder Mount\n\n## Fighting the Patroller\n\nPatrollers possess the trollish ability to regenerate; starting three combat rounds after having first been injured, they regenerate 3 hit points per round until healed. If damaged below 0 hit points, they collapse until they regenerate up to a positive number of hit points, at which they can be controlled to fight again.\n\nA combined beholder mage/patroller is treated as one monster with three attacks per round; one attack will be a beholder mage spell, and the other two will be patroller attacks."
+  },
+  "categories": [
+   "Creatures",
+   "I, Tyrant Creatures"
   ]
  },
  {
@@ -9860,6 +10552,312 @@
   ]
  },
  {
+  "id": "creature_variations_storm_riders",
+  "name": "Creature Variations (Storm Riders)",
+  "aliases": [
+   "Byubo's Brass Statue",
+   "Canyon Stirge",
+   "Coombe Giant",
+   "Giant, Coombe",
+   "Glacier Troll",
+   "Golem, Byubo's Brass Statue",
+   "Golem, Sogi Kora",
+   "Golem, Stone, Padhrasattva",
+   "Katakoro Vulture",
+   "Mountain Naga",
+   "Naga, Mountain",
+   "Sogi Kora",
+   "Stirge, Canyon",
+   "Stone Padhrasattva",
+   "Troll, Glacier",
+   "Troll, Winter",
+   "Vulture, Katakoro",
+   "Winter Troll"
+  ],
+  "collection": "Other Campaigns / Magazines",
+  "sources": [
+   {
+    "book": "FRA1 Storm Riders (9281)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Byubo's Brass Statue",
+    "source": "FRA1 Storm Riders (9281)",
+    "ecology": {
+     "alignment": "N"
+    },
+    "combat": {
+     "armorClass": {
+      "text": "2",
+      "value": 2
+     },
+     "movement": "6",
+     "hitDice": {
+      "text": "6+1",
+      "value": 6
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "1",
+     "damage": "4d10",
+     "size": "10' (L)",
+     "xp": {
+      "text": "1400",
+      "value": 1400
+     }
+    },
+    "note": "Hit points: 61\nHit only by +1 or better magical weapons."
+   },
+   {
+    "name": "Sogi Kora",
+    "source": "FRA1 Storm Riders (9281)",
+    "ecology": {
+     "alignment": "LN"
+    },
+    "combat": {
+     "armorClass": {
+      "text": "0",
+      "value": 0
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "6",
+      "value": 6
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "2",
+     "damage": "1d6+4/ 1d6+4",
+     "size": "6' (M)",
+     "xp": {
+      "text": "800",
+      "value": 800
+     }
+    },
+    "note": "Hit points: 24\nOn Thac0 roll of 20, seizes and throws opponent. When hit, weapon must save VS. crushing blow or be destroyed (7 or better for metal)."
+   },
+   {
+    "name": "Stone Padhrasattva",
+    "source": "FRA1 Storm Riders (9281)",
+    "ecology": {
+     "alignment": "LN"
+    },
+    "combat": {
+     "armorClass": {
+      "text": "5",
+      "value": 5
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "9",
+      "value": 9
+     },
+     "thac0": {
+      "text": "11",
+      "value": 11
+     },
+     "attacks": "1",
+     "damage": "2d10",
+     "size": "8' (L)",
+     "xp": {
+      "text": "2000",
+      "value": 2000
+     }
+    },
+    "note": "Hit points: 50\nImmune to hold, sleep, charm, mind control, fire. Hit only by +1 or better magical weapons. Spells: color spray, dancing lights, chill touch, deafness (once per day)."
+   },
+   {
+    "name": "Winter Troll",
+    "source": "FRA1 Storm Riders (9281)",
+    "ecology": {
+     "alignment": "CE"
+    },
+    "combat": {
+     "armorClass": {
+      "text": "4",
+      "value": 4
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "6+6",
+      "value": 6
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "3",
+     "damage": "1d6/1d6/ 1d12",
+     "size": "7' (L)",
+     "xp": {
+      "text": "1400",
+      "value": 1400
+     }
+    },
+    "note": "Hit points: 30\nImmune to fire. Regenerates 3 hp per round. Will suffer 2d6 damage from a bucket of water."
+   },
+   {
+    "name": "Glacier Troll",
+    "source": "FRA1 Storm Riders (9281)",
+    "ecology": {
+     "alignment": "CE"
+    },
+    "combat": {
+     "armorClass": {
+      "text": "4",
+      "value": 4
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "8",
+      "value": 8
+     },
+     "thac0": {
+      "text": "13",
+      "value": 13
+     },
+     "attacks": "4",
+     "damage": "1d6/1d6/ 1d12/1d12",
+     "size": "8' (L)",
+     "xp": {
+      "text": "3000",
+      "value": 3000
+     }
+    },
+    "note": "Hit points: 32\nImmune to fire. Regenerates 3 hp per round. Will suffer 2d6 damage from a bucket of water."
+   },
+   {
+    "name": "Katakoro Vulture",
+    "source": "FRA1 Storm Riders (9281)",
+    "ecology": {
+     "alignment": "N"
+    },
+    "combat": {
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "48 f",
+     "hitDice": {
+      "text": "4",
+      "value": 4
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "3",
+     "damage": "1d6/1d6/ 1d10",
+     "size": "18' wings (L)",
+     "xp": {
+      "text": "175",
+      "value": 175
+     }
+    },
+    "note": "Hit points: 16\nNone."
+   },
+   {
+    "name": "Coombe Giant",
+    "source": "FRA1 Storm Riders (9281)",
+    "ecology": {
+     "alignment": "NE"
+    },
+    "combat": {
+     "movement": "14",
+     "hitDice": {
+      "text": "10",
+      "value": 10
+     },
+     "thac0": {
+      "text": "11",
+      "value": 11
+     },
+     "attacks": "2",
+     "damage": "1d8+4/ 1d8+4",
+     "size": "10' (L)",
+     "xp": {
+      "text": "2000",
+      "value": 2000
+     }
+    },
+    "note": "Hit points: 42\nCan use two weapons. Can only be knocked off its feet on a roll of 20."
+   },
+   {
+    "name": "Canyon Stirge",
+    "source": "FRA1 Storm Riders (9281)",
+    "ecology": {
+     "alignment": "N"
+    },
+    "combat": {
+     "movement": "18",
+     "hitDice": {
+      "text": "1+1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1",
+     "damage": "1d6 per round",
+     "size": "1' (T)",
+     "xp": {
+      "text": "175",
+      "value": 175
+     }
+    },
+    "note": "Hit points: 5\nAttacks and saves as a 4HD creature."
+   },
+   {
+    "name": "Mountain Naga",
+    "source": "FRA1 Storm Riders (9281)",
+    "ecology": {
+     "alignment": "N"
+    },
+    "combat": {
+     "movement": "12",
+     "hitDice": {
+      "text": "10",
+      "value": 10
+     },
+     "thac0": {
+      "text": "11",
+      "value": 11
+     },
+     "attacks": "2",
+     "damage": "1d6/ deathgaze",
+     "size": "12' (L)",
+     "xp": {
+      "text": "4000",
+      "value": 4000
+     }
+    },
+    "note": "Hit points: 20\ndeathgaze (save VS. death magic)."
+   }
+  ],
+  "description": {
+   "summary": "Variant creatures from FRA1 Storm Riders.",
+   "sections": {},
+   "fullText": "Spells: color spray, chill touch, magic missile, spook, fog cloud, detect invisible, infravision, cause fear (x2), and hold person.\n- * Golem variation."
+  },
+  "categories": [
+   "Creatures",
+   "Storm Riders Creatures",
+   "Birds",
+   "Giants",
+   "Golems",
+   "Insects",
+   "Nagas",
+   "Trolls"
+  ]
+ },
+ {
   "id": "crimson_bones",
   "name": "Crimson Bones",
   "aliases": [],
@@ -10905,6 +11903,135 @@
   ]
  },
  {
+  "id": "darkness",
+  "name": "Darkness",
+  "aliases": [
+   "Darkness, Greater",
+   "Darkness, Lesser",
+   "Darkness, Normal"
+  ],
+  "collection": "Other Campaigns / Magazines",
+  "sources": [
+   {
+    "book": "Dungeon Issue #81",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Lesser",
+    "source": "Dungeon Issue #81",
+    "ecology": {
+     "intelligence": "Very (11-12)",
+     "alignment": "Chaotic Evil"
+    },
+    "combat": {
+     "armorClass": {
+      "text": "5",
+      "value": 5
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "2 (HP 8, 11)",
+      "value": 2
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "2d4",
+     "specialAttacks": "Vampiric Touch",
+     "specialDefenses": "Aura of Fear",
+     "magicResistance": "0%",
+     "size": "M (6' tall)",
+     "morale": "16",
+     "xp": {
+      "text": "270",
+      "value": 270
+     }
+    }
+   },
+   {
+    "name": "Normal",
+    "source": "Dungeon Issue #81",
+    "ecology": {
+     "intelligence": "High (13-14)",
+     "alignment": "Chaotic Evil"
+    },
+    "combat": {
+     "armorClass": {
+      "text": "3",
+      "value": 3
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "5 (HP 18, 29)",
+      "value": 5
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "1",
+     "damage": "5d4",
+     "specialAttacks": "Vampiric Touch",
+     "specialDefenses": "Aura of Fear\nsilver or magic weapons to hit",
+     "magicResistance": "10%",
+     "size": "M (6' tall)",
+     "morale": "17",
+     "xp": {
+      "text": "2,000",
+      "value": 2000
+     }
+    }
+   },
+   {
+    "name": "Greater",
+    "source": "Dungeon Issue #81",
+    "ecology": {
+     "intelligence": "Exceptional (15-16)",
+     "alignment": "Chaotic Evil"
+    },
+    "combat": {
+     "armorClass": {
+      "text": "1",
+      "value": 1
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "8 (HP 34, 40)",
+      "value": 8
+     },
+     "thac0": {
+      "text": "13",
+      "value": 13
+     },
+     "attacks": "1",
+     "damage": "8d4",
+     "specialAttacks": "Vampiric Touch\nenergy drain (one level)",
+     "specialDefenses": "Aura of Fear\n+2 or better weapons to hit",
+     "magicResistance": "25%",
+     "size": "M (6' tall)",
+     "morale": "18",
+     "xp": {
+      "text": "8,000",
+      "value": 8000
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "The powers of the darknesses depend on the level of the PCs, but they all share certain traits. The darknesses attack by touch, draining hit points from their victims and adding the drained points to their own hit point totals.",
+   "sections": {},
+   "fullText": "The creatures that emerge from the portal are lesser manifestations of the seething Darkness that swallowed the ancient elven city of Fey-Aryth, whose ruins lie beneath the Sleeping Dragon Inn. Completely alien to the Prime Material plane, the darknesses adopt humanoid shapes only in imitation of their opponents. Their thoughts and motivations are beyond human comprehension, though their purposes and actions are clearly malevolent.\n\nThe powers of the darknesses depend on the level of the PCs, but they all share certain traits. The darknesses attack by touch, draining hit points from their victims and adding the drained points to their own hit point totals. As with the vampiric touch spell, any hit points exceeding the creature's normal maximum are treated as temporary hit points that the creature loses first and that wear off after 1 hour. The number of hit points drained depends on the strength of the creature. The greater darknesses also drain one energy level from their victims with a successful melee attack.\n\nA PC who is struck and drained by a greater darkness experiences a taste of the madness that is their existence. Faint voices echo in her mind; they sound distant, but their torment is plain. The voices fade immediately and have no lasting effect on the character beyond lingering nightmares. If the darknesses kill a character, her voice joins the screaming cacophony. The PC cannot be raised or resurrected unless his companions first undertake a quest to banish the Darkness from Fey-Aryth and release the mad souls contained within it.\n\nThe darknesses also exude an aura of fear that affects all opponents within 15 feet. These PCs must make a successful saving throw vs. spell or succumb to the fear effect; the results of a failed saving throw depend on the power of the darknesses, as listed below. One a PC makes a successful saving throw against a darkness's aura of fear, she is forever immune to the fear generated by that particular darkness.\n\nFor levels 1-3: Lesser darknesses (2): AC 5; MV 15; HD 2; hp 8, 11; THAC0 19; #AT 1; Dmg 2d4; SA vampiric touch; SD aura of fear (make a successful saving throw vs. spell or suffer a -1 penalty to attacks, damage, and saving throws); SZ M (6' tall); ML 16; Int very (11-12); AL CE; XP 270; New monster.\n\nFor levels 4-6: Normal darknesses (2): AC 3; MV 15; HD 5; hp 18, 29; THAC0 15; #AT 1; Dmg 5d4; SA vampiric touch; SD aura of fear (make a successful saving throw vs. spell or suffer a -2 penalty to attacks, damage, and saving throws), silver or magic weapons to hit; MR 10%; SZ M (6' tall); ML 17; Int high (13-14); AL CE; XP 2,000; New monster.\n\nFor levels 7-9: Greater darknesses (2): AC 1; MV 15; HD 8; hp 34, 40; THAC0 13; #AT 1; Dmg 8d4; SA energy drain (one level), vampiric touch; SD aura of fear (make a successful saving throw vs. spell or flee in terror for 3d4 rounds), +2 or better weapons to hit; MR 25%; SZ M (6' tall); ML 18; Int exceptional (15-16); AL CE; XP 8,000; New monster."
+  },
+  "categories": [
+   "Creatures",
+   "Dungeon Magazine Creatures"
+  ]
+ },
+ {
   "id": "darkness_elemental",
   "name": "Darkness Elemental",
   "aliases": [
@@ -11167,6 +12294,160 @@
   "categories": [
    "Creatures",
    "Wonders of Lankhmar Creatures"
+  ]
+ },
+ {
+  "id": "death_linen",
+  "name": "Death Linen",
+  "aliases": [
+   "Death Linen, Flannel Beast",
+   "Death Linen, Killer Pillow",
+   "Death Linin, Flannel Beast"
+  ],
+  "collection": "Other Campaigns / Magazines",
+  "sources": [
+   {
+    "book": "Dragon Issue #252",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Killer Pillow",
+    "source": "Dragon Issue #252",
+    "ecology": {
+     "climateTerrain": "Any (mostly indoors)",
+     "frequency": "Rare",
+     "organization": "Solitary",
+     "activityCycle": "Any (mostly night)",
+     "diet": "Nil",
+     "intelligence": "Average",
+     "treasure": "Nil",
+     "alignment": "Chaotic evil"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "9",
+      "value": 9
+     },
+     "movement": "6",
+     "hitDice": {
+      "text": "2",
+      "value": 2
+     },
+     "thac0": {
+      "text": "16",
+      "value": 16
+     },
+     "attacks": "1",
+     "damage": "1-2",
+     "specialAttacks": "Suffocation",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "T to M",
+     "morale": "Elite (13-14)",
+     "xp": {
+      "text": "175",
+      "value": 175
+     }
+    }
+   },
+   {
+    "name": "Flannel Beast",
+    "source": "Dragon Issue #252",
+    "ecology": {
+     "climateTerrain": "Any (mostly indoors)",
+     "frequency": "Rare",
+     "organization": "Solitary",
+     "activityCycle": "Any (mostly night)",
+     "diet": "Nil",
+     "intelligence": "Average",
+     "treasure": "Nil",
+     "alignment": "Chaotic evil"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "9",
+      "value": 9
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "4",
+      "value": 4
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "1",
+     "damage": "1-3",
+     "specialAttacks": "Poison suffocation",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M",
+     "morale": "Elite (13-14)",
+     "xp": {
+      "text": "420",
+      "value": 420
+     }
+    }
+   },
+   {
+    "name": "Sheet",
+    "source": "Dragon Issue #252",
+    "ecology": {
+     "climateTerrain": "Any (mostly indoors)",
+     "frequency": "Rare",
+     "organization": "Solitary",
+     "activityCycle": "Any (mostly night)",
+     "diet": "Nil",
+     "intelligence": "Average",
+     "treasure": "Nil",
+     "alignment": "Chaotic evil"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "9",
+      "value": 9
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "6",
+      "value": 6
+     },
+     "thac0": {
+      "text": "13",
+      "value": 13
+     },
+     "attacks": "3",
+     "damage": "1-4/1-4/1-2",
+     "specialAttacks": "Poison suffocation",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M",
+     "morale": "Elite (13-14)",
+     "xp": {
+      "text": "1,400",
+      "value": 1400
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "Death linens are beings of living cloth, usually sheets, pillows, and other items associated with beds. They have been infected with latent psychic forces born of nightmares.",
+   "sections": {
+    "combat": "The killer pillow has 2 Hit Dice and can crinkle its surface into a sort of face, with which it \"bites\" for 1-2 hp damage. If it strikes with a roll of 18 or better, it wraps itself around the head of any creature up to size L and begins suffocating him or her, inflicting an automatic 1-4 hp damage per round. The victim (or another helping him or her) must make a Strength check on 3d6 to dislodge it, or else attack it. Any attack on a pillow that is smothering someone is also considered an attack on the victim, although at -2 to hit, and doing only half damage.\n\nIf a character goes to sleep on a killer pillow, the pillow's first hit is automatic, and it begins smothering immediately. The sleeping victim is actually affected by a weak suggestion spell; the character must save vs. magic once per round to see if he or she awakens. If not...\n\n## Habitat/Society\n\nKiller pillows are \"born\" by accident and do not seek out other pillows or death linens. Although solitary by nature, they may not be the only death linens in a building (especially a large structure, like a castle), since the linens in general are created by similar circumstances.\n\n## Ecology\n\nKiller pillows have no place in the natural order of things. They need no nourishment and attack because they are literally bad dreams in physical form. Some wizards have learned to create killer pillows from deathbed linens and control them; these are often sent as \"gifts\" to people they would like to see killed. Threads from any death linen can be used in sleep, charm, or suggestion spells.",
+    "habitatSociety": "Killer pillows are \"born\" by accident and do not seek out other pillows or death linens. Although solitary by nature, they may not be the only death linens in a building (especially a large structure, like a castle), since the linens in general are created by similar circumstances.\n\n## Ecology\n\nKiller pillows have no place in the natural order of things. They need no nourishment and attack because they are literally bad dreams in physical form. Some wizards have learned to create killer pillows from deathbed linens and control them; these are often sent as \"gifts\" to people they would like to see killed. Threads from any death linen can be used in sleep, charm, or suggestion spells.",
+    "ecology": "Killer pillows have no place in the natural order of things. They need no nourishment and attack because they are literally bad dreams in physical form. Some wizards have learned to create killer pillows from deathbed linens and control them; these are often sent as \"gifts\" to people they would like to see killed. Threads from any death linen can be used in sleep, charm, or suggestion spells."
+   },
+   "fullText": "When lying in bed at night, wondering what those strange creeks and pops are in the darkness, who hasn't felt just a little more secure by drawing up the covers? Even the security of bedclothes is taken from us by death linens.\n\nDeath linens are beings of living cloth, usually sheets, pillows, and other items associated with beds. They have been infected with latent psychic forces born of nightmares. They are normally active at night, but they can lurk in cupboards or laundries and assault people at any time. They come in a variety of sizes that can be divided into three broad categories:\n\n## Killer Pillow\n\nThe killer pillow is a fluffy and inviting-looking animated pillow that humps along like a huge amoeba. It can jump up to 20 feet once per turn in an attempt to catch a victim, but normally it lies dormant, hoping a victim chooses to rest on it.\n\n## Combat\n\nThe killer pillow has 2 Hit Dice and can crinkle its surface into a sort of face, with which it \"bites\" for 1-2 hp damage. If it strikes with a roll of 18 or better, it wraps itself around the head of any creature up to size L and begins suffocating him or her, inflicting an automatic 1-4 hp damage per round. The victim (or another helping him or her) must make a Strength check on 3d6 to dislodge it, or else attack it. Any attack on a pillow that is smothering someone is also considered an attack on the victim, although at -2 to hit, and doing only half damage.\n\nIf a character goes to sleep on a killer pillow, the pillow's first hit is automatic, and it begins smothering immediately. The sleeping victim is actually affected by a weak suggestion spell; the character must save vs. magic once per round to see if he or she awakens. If not...\n\n## Habitat/Society\n\nKiller pillows are \"born\" by accident and do not seek out other pillows or death linens. Although solitary by nature, they may not be the only death linens in a building (especially a large structure, like a castle), since the linens in general are created by similar circumstances.\n\n## Ecology\n\nKiller pillows have no place in the natural order of things. They need no nourishment and attack because they are literally bad dreams in physical form. Some wizards have learned to create killer pillows from deathbed linens and control them; these are often sent as \"gifts\" to people they would like to see killed. Threads from any death linen can be used in sleep, charm, or suggestion spells.\n\n## Flannel Beast\n\nThe flannel beast often hides in pantries and closets where towels, bedclothes, and linens are kept. It resembles a stack of towels or rags (90% undetectable by visual inspection) until it moves, whereupon it looks more like a tattered ferret or snake.\n\n## Combat\n\nThe flannel beast has 4 Hit Dice. It bites for 1-3 hp damage, and its fangs are coated with a powerful (type E) venom. It can wrap its long body around a victim and suffocate him as does a killer pillow, while simultaneously trying to bite.\n\n## Habitat/Society\n\nLike all the death linens, flannel beasts are loners. They can sometimes be found in tombs or sepulchers, having formed from winding sheets.\n\n## Ecology\n\nLike killer pillows, flannel beasts have no place in nature. They attack living creatures but do not eat them. Certain wizards and clerics have learned to create and control flannel beasts; these are usually employed as assassins or tomb guardians.\n\n## Sheet\n\nThe sheet takes on a disturbingly humanoid form when it strikes, moving at a surprisingly swift pace, and it gyrates and flops as it moves, a most disturbing spectacle. Anyone seeing a humanoid death linen must make a Fear check. Unlike its lesser cousins, which prefer to stay indoors, it thinks nothing of chasing prey across the countryside.\n\n## Combat\n\nThe sheet (6 Hit Dice) strikes twice in combat with its ragged fists for 1-4 points of damage. It can suffocate if it hits with an 18 or better. It can also bite for 1-2 hp damage, and its fangs, too, are poisonous (Type C).\n\n## Habitat/Society\n\nSheets are apt to roam the countryside than their smaller cousins. They need no nourishment; they assault or avoid living creatures for reasons known only to themselves.\n\n## Ecology\n\nLike other varieties of death linen, the sheet holds no place in the natural order. Certain magical items have been created to control such beings, especially whistles inscribed with magical runes. Bits of them can be used in rites to create zombies and other undead beings.\n\nAll death linens have vulnerabilities that PCs can exploit: Fire causes double damage to them. A gallon or more of water sloshed on a death linen affects it as the slow spell, If a character trikes it with a roll of 19 or 20, the creature is stunned for one round, and it will flop to the floor in an inert pile. Any attacks made in the following round automatically hit.\n\nEven after it is reduced to 0 hit points, a death linen's life force might enter another pillow or sheet in the next 1–12 months a 10% chance per month. After all, we all sleep, and we often have nightmares, which strengthen the strange beings. If a slain death linen does not reappear within one year, the life-foce has dissipated."
+  },
+  "categories": [
+   "Creatures",
+   "Dragon Magazine Creatures"
   ]
  },
  {
@@ -11789,6 +13070,203 @@
   "categories": [
    "Creatures",
    "A Guide to Transylvania Creatures"
+  ]
+ },
+ {
+  "id": "dinosaur_xi",
+  "name": "Dinosaur XI",
+  "aliases": [
+   "Deinosuchus",
+   "Dinosaur, Deinosuchus",
+   "Dinosaur, Kronosaurus",
+   "Dinosaur, Shonisaurus",
+   "Dinosaur, Velociraptor",
+   "Kronosaurus",
+   "Shonisaurus",
+   "Velociraptor"
+  ],
+  "collection": "Other Campaigns / Magazines",
+  "sources": [
+   {
+    "book": "Dragon Magazine 187",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Deinosuchus",
+    "source": "Dragon Magazine 187",
+    "ecology": {
+     "climateTerrain": "Subtropical/tropical, freshwater",
+     "frequency": "Rare",
+     "organization": "Solitary",
+     "activityCycle": "Day",
+     "diet": "Carnivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-3",
+     "armorClass": {
+      "text": "4",
+      "value": 4
+     },
+     "movement": "12, Sw 15 (20 sprint)",
+     "hitDice": {
+      "text": "17",
+      "value": 17
+     },
+     "thac0": {
+      "text": "5",
+      "value": 5
+     },
+     "attacks": "1 bite or 1 tail swipe",
+     "damage": "6d8 or 3d10",
+     "specialAttacks": "Ambush",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "G (49')",
+     "morale": "Elite (14)",
+     "xp": {
+      "text": "10,000",
+      "value": 10000
+     }
+    }
+   },
+   {
+    "name": "Kronosaurus",
+    "source": "Dragon Magazine 187",
+    "ecology": {
+     "climateTerrain": "Subtropical/tropical, any water",
+     "frequency": "Rare",
+     "organization": "Solitary",
+     "activityCycle": "Day",
+     "diet": "Carnivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "SW15",
+     "hitDice": {
+      "text": "17",
+      "value": 17
+     },
+     "thac0": {
+      "text": "5",
+      "value": 5
+     },
+     "attacks": "1 bite",
+     "damage": "7d8",
+     "specialAttacks": "Swallow whole",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "G (42')",
+     "morale": "Champion (16)",
+     "xp": {
+      "text": "11,000",
+      "value": 11000
+     }
+    }
+   },
+   {
+    "name": "Shonisaurus",
+    "source": "Dragon Magazine 187",
+    "ecology": {
+     "climateTerrain": "Subtropical/tropical, any water",
+     "frequency": "Rare",
+     "organization": "Solitary",
+     "activityCycle": "Day",
+     "diet": "Carnivore",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "SW15",
+     "hitDice": {
+      "text": "18",
+      "value": 18
+     },
+     "thac0": {
+      "text": "5",
+      "value": 5
+     },
+     "attacks": "1 bite",
+     "damage": "5d8",
+     "specialAttacks": "Swallow whole",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "G (49')",
+     "morale": "Elite (13)",
+     "xp": {
+      "text": "12,000",
+      "value": 12000
+     }
+    }
+   },
+   {
+    "name": "Velociraptor",
+    "source": "Dragon Magazine 187",
+    "ecology": {
+     "climateTerrain": "Subtropical/tropical, any land",
+     "frequency": "Uncommon",
+     "organization": "Pack",
+     "activityCycle": "Night",
+     "diet": "Carnivore",
+     "intelligence": "Low (6)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1d6 +10",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "20 (45 sprint)",
+     "hitDice": {
+      "text": "3 + 3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "16",
+      "value": 16
+     },
+     "attacks": "2 foreclaws, 1 bite, 2 rear claws",
+     "damage": "1-2/1-2/1-6/2-8/2-8",
+     "specialAttacks": "Ambush",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M (6' tall)",
+     "morale": "Fanatic (18)",
+     "xp": {
+      "text": "270",
+      "value": 270
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "This is a huge crocodile, nearly 50' long, that was a contemporary of the last dinosaurs. The skull of this beast was 6' long.",
+   "sections": {},
+   "fullText": "## Deinosuchus\n\nThis is a huge crocodile, nearly 50' long, that was a contemporary of the last dinosaurs. The skull of this beast was 6' long. Like modern species, Deinosuchus lived along lakes and rivers. It fed on small dinosaurs, possibly of up to duckbill size, attacking from ambush. It could make a tail swipe against up to four man-sized opponents to its rear for 3d10 hp damage. Deinosuchus can move at a sprint of 20, but for only one round; it does this out of ambush, giving it a –1 bonus on surprise rolls.\n\n## Kronosaurus\n\nThis was the largest of the plesiosaur family, but it looked little like its relatives. Kronosaurus had a short, thick neck and a huge flat skull similar to that of a crocodile. At 9' long, Kronosaurus's skull was larger than that of Tyrannosaurus rex.\n\nThe total length of Kronosaurus was 42', but the body was massive and thick, not elongated as in Plesiosaurus. This beast looked much like a crocodile with flippers. It fed on large fish and squid. Creatures up to man-size will be swallowed whole on a roll of four or more over what it needs to hit.\n\n## Shonisaurus\n\nThis was the giant of the ichthyosaur family, a group of marine reptiles that resembled long-snouted dolphins with vertical tail fins like a fish's Shonisaurus had a huge guppy-shaped body with powerful elongated jaws; overall, Shonisaurus was 49' long. Oddly, the front and rear pairs of paddles were of equal length—an unusual feature in aquatic vertebrates.\n\nThe jaws of Shonisaurus are too narrow to swallow man-sized prey whole, although smaller-than-man-size creatures will be swallowed whole on a roll of two or more over the number needed to hit. The bite does great damage.\n\n## Velociraptor\n\nThis vicious carnivore is deadly. A smaller relative of Deinonychus, Velociraptor also lives in packs and hunts with great cunning. They move with blinding speed; like a cheetah, Velociraptor can travel at MV 45 for three rounds, then must rest at a maximum speed of 20.\n\nVelociraptor holds nothing back when it attacks. It uses its bite, both front paws, and a ripping sickle claw on each back leg. If both front paws hit the victim, the rear claws strike at +2 to hit.\n\nThis dinosaur is as intelligent as an ape, and it uses this cunning in hunting to set up feints, lures, and surrounding tactics (it excels at ambushes, giving it a -2 modifier to surprise prey)."
+  },
+  "categories": [
+   "Creatures",
+   "Dragon Magazine Creatures",
+   "Dungeon Magazine Creatures"
   ]
  },
  {
@@ -15671,6 +17149,248 @@
    "Creatures",
    "Plants",
    "Dragon Magazine Creatures"
+  ]
+ },
+ {
+  "id": "fish_of_the_great_glacier",
+  "name": "Fish of the Great Glacier",
+  "aliases": [
+   "Black Burner",
+   "Bloatfish",
+   "Crystal Sipper",
+   "Fish, Great Glacier, Black Burner",
+   "Fish, Great Glacier, Bloatfish",
+   "Fish, Great Glacier, Crystal Sipper",
+   "Fish, Great Glacier, Icetail",
+   "Fish, Great Glacier, Spiny Sleeper",
+   "Icetail",
+   "Spiny Sleeper"
+  ],
+  "collection": "Other Campaigns / Magazines",
+  "sources": [
+   {
+    "book": "FR14 The Great Glacier (9351)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Bloatfish",
+    "source": "FR14 The Great Glacier (9351)",
+    "ecology": {
+     "climateTerrain": "Arctic oceans, rivers of the Great Glacier",
+     "frequency": "Rare",
+     "organization": "School",
+     "activityCycle": "Any",
+     "diet": "Scavenger",
+     "intelligence": "Non-(0)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "10-40",
+     "armorClass": {
+      "text": "9",
+      "value": 9
+     },
+     "movement": "Sw 6",
+     "hitDice": {
+      "text": "1 hp",
+      "value": 0
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "Nil",
+     "damage": "Nil",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "T (1-2' long)",
+     "morale": "Unreliable (2)",
+     "xp": {
+      "text": "7",
+      "value": 7
+     }
+    }
+   },
+   {
+    "name": "Black Burner",
+    "source": "FR14 The Great Glacier (9351)",
+    "ecology": {
+     "climateTerrain": "Arctic oceans, rivers of the Great Glacier",
+     "frequency": "Uncommon",
+     "organization": "Solitary or small school",
+     "activityCycle": "Any",
+     "diet": "Scavenger",
+     "intelligence": "Non-(0)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1 or 3-12 (3d4)",
+     "armorClass": {
+      "text": "8",
+      "value": 8
+     },
+     "movement": "Sw 9",
+     "hitDice": {
+      "text": "1-2 hp",
+      "value": 0
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "Nil",
+     "damage": "Nil",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "T (1-2' long)",
+     "morale": "Unreliable (2)",
+     "xp": {
+      "text": "7",
+      "value": 7
+     }
+    }
+   },
+   {
+    "name": "Spiny Sleeper",
+    "source": "FR14 The Great Glacier (9351)",
+    "ecology": {
+     "climateTerrain": "Arctic oceans, rivers of the Great Glacier",
+     "frequency": "Very rare",
+     "organization": "School",
+     "activityCycle": "Any",
+     "diet": "Scavenger",
+     "intelligence": "Non-(0)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "10-40",
+     "armorClass": {
+      "text": "10",
+      "value": 10
+     },
+     "movement": "Sw 15",
+     "hitDice": {
+      "text": "½ hp",
+      "value": null
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "Nil",
+     "damage": "Nil",
+     "specialAttacks": "Nil",
+     "specialDefenses": "See below",
+     "magicResistance": "Nil",
+     "size": "T (1-2' long)",
+     "morale": "Unreliable (2)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   },
+   {
+    "name": "Icetail",
+    "source": "FR14 The Great Glacier (9351)",
+    "ecology": {
+     "climateTerrain": "Arctic oceans, rivers of the Great Glacier",
+     "frequency": "Very rare",
+     "organization": "School",
+     "activityCycle": "Any",
+     "diet": "Scavenger",
+     "intelligence": "Non-(0)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "10-60",
+     "armorClass": {
+      "text": "10",
+      "value": 10
+     },
+     "movement": "1, SW 6",
+     "hitDice": {
+      "text": "½ hp",
+      "value": null
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "Nil",
+     "damage": "Nil",
+     "specialAttacks": "Nil",
+     "specialDefenses": "See below",
+     "magicResistance": "Nil",
+     "size": "T (6” long)",
+     "morale": "Unreliable (2)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    }
+   },
+   {
+    "name": "Crystal Sipper",
+    "source": "FR14 The Great Glacier (9351)",
+    "ecology": {
+     "climateTerrain": "Arctic oceans, rivers of the Great Glacier",
+     "frequency": "Very rare",
+     "organization": "School",
+     "activityCycle": "Any",
+     "diet": "Scavenger",
+     "intelligence": "Non-(0)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "10-40",
+     "armorClass": {
+      "text": "9",
+      "value": 9
+     },
+     "hitDice": {
+      "text": "½ hp",
+      "value": null
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "Nil",
+     "damage": "Nil",
+     "specialAttacks": "See below",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "T (1” long)",
+     "morale": "Unreliable (2)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "The species discussed below are all 2 feet or less in length; the tiny crystal nipper rarely exceeds a quarter of an inch. All thrive in the icy waters of the Great Glacier.",
+   "sections": {
+    "combat": "None of these fish are aggressive; all swim from danger as fast as possible. Even the deadly crystal nipper and spiny sleeper are passive, posing a threat only to the careless or unlucky.",
+    "habitatSociety": "All of these fish tend to organize themselves into schools of various size. None are particularly territorial, swimming freely throughout the rivers and seas of the Great Glacier. All reproduce by laying thousands of tiny eggs.",
+    "ecology": "The fish subsist on waste matter, plankton, or whatever other organic matter they can scavenge. All are edible by humans and quite delicious, though some, such as the spiny sleeper, must be handled with caution."
+   },
+   "fullText": "The oceans and rivers of the Great Glacier teem with a wide variety of aquatic life, including several unique species of fish.\n\nThe species discussed below are all 2 feet or less in length; the tiny crystal nipper rarely exceeds a quarter of an inch. All thrive in the icy waters of the Great Glacier.\n\n## Combat\n\nNone of these fish are aggressive; all swim from danger as fast as possible. Even the deadly crystal nipper and spiny sleeper are passive, posing a threat only to the careless or unlucky.\n\n## Habitat/Society\n\nAll of these fish tend to organize themselves into schools of various size. None are particularly territorial, swimming freely throughout the rivers and seas of the Great Glacier. All reproduce by laying thousands of tiny eggs.\n\n## Ecology\n\nThe fish subsist on waste matter, plankton, or whatever other organic matter they can scavenge. All are edible by humans and quite delicious, though some, such as the spiny sleeper, must be handled with caution.\n\n## Bloatfish\n\nThe bloatfish resembles a white manta ray with a balloon-like organ swelling from its belly. The diameter of the balloon organ is equal to or slightly larger than the length of the fish. The balloon organ is always filled with water, and because of the fish's unique body chemistry, the water is always fresh. Fishers lucky enough to catch a bloatfish sometimes carry the frozen corpse with them, sipping fresh water from its balloon organ by puncturing a hole in the side of the fish. When the balloon organ is empty, the fish makes a satisfying meal.\n\n## Black Burner\n\nThe black burner is not a fish. It is actually a small marine mammal. With its chubby black body, puckered blowhole, and wide mouth, the black burner looks exactly like a miniature whale. The black burner has skin instead of scales, and secretes oil through tiny pores. Oil covers the entire surface of the black burner, preventing it from freezing when removed from the water. If the corpse of the black burner is ignited, it burns steadily for 3-12 (3d4) hours, providing light and warmth equivalent to a small camp fire. Alternately, about a cup of oil, which can be burned later as fuel, can be drained from a black burner corpse.\n\n## Spiny Sleeper\n\nTiny silver spines cover the body of this plump fish, which has a white belly and long whiskers like a catfish. If a character (or creature) handles the sleeper carelessly (for instance it a character not wearing gloves or other protection fails a Dexterity check), a spine may pierce his flesh, injecting him with a powerful toxin. If the affected character (or creature) fails to save vs. poison, he immediately suffers the effects similar to a temporal stasis spell, and an ice-like glaze forms over his body. Neutralize poison or a similar spell negates the effect, as does certain herbal treatments known by some Ulutiun healers.\n\n## Icetail\n\nTo the casual observer, the icetail doesn't look like a live fish at all, but a fish skeleton with a few shreds of bluish tissue hanging from its ribs. Closer inspection, however, reveals the creature to have an actual body, complete with head, fins, and tail, all as transparent as glass. The icefish is also cold to the touch – so cold, in fact, that if a character touches a still-living icefish with his bare flesh, he suffers 1 point of damage. A dead icefish acquires the temperature of the immediate environment. Icefish may be cooked and eaten (or eaten raw, though their uncooked flesh is extremely bitter), but if they aren't thoroughly cooked for at least six hours, the eater risks extreme indigestion (the eater must make a successful Constitution check or suffer stomach cramps for the next 24 hours, making all attack rolls and ability checks at a -2 penalty; movement rates are also reduced by half).\n\n## Crystal Nipper\n\nA distant cousin of the rot grub, the crystal nipper looks like a tiny eel made of blue crystal. It is instinctively drawn to warm bodies and attempts to burrow into any area of exposed flesh; a victim has the same risk of death as if attacked by a rot grub (death in 1-3 turns unless flame is applied to the wound, causing 1-6 points of damage, or cure disease is cast). The biggest danger from the nipper results from its ability to survive out of the water for short periods of time. At night, nippers sometimes surface and crawl onto the shore, advancing towards any nearby warm bodies (such as sleeping campers) at a movement rate of 1. Because of the nipper's anesthetizing secretions, sleeping victims may not realize they have been attacked by a nipper until it's too late. Fortunately, nippers can only survive out of water for an hour, so campers sleeping some distance away from a body of water where nippers are thought to exist are usually safe. Tiny blue worm corpses scattered near the shore of a river or lake is a sure sign of nippers in the area."
+  },
+  "categories": [
+   "Creatures",
+   "The Great Glacier Creatures"
   ]
  },
  {
@@ -27568,6 +29288,1048 @@
   "categories": [
    "Creatures",
    "Polyhedron Magazine Creatures"
+  ]
+ },
+ {
+  "id": "minimal_mammal",
+  "name": "Minimal Mammal",
+  "aliases": [],
+  "collection": "Other Campaigns / Magazines",
+  "sources": [
+   {
+    "book": "MC2 Monstrous Compendium Volume II (2103)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Ape, Gorilla",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "3",
+     "damage": "1/1/1-2",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    },
+    "note": "No rending"
+   },
+   {
+    "name": "Ape, Carnivorous",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "1+2",
+      "value": 1
+     },
+     "thac0": {
+      "text": "18",
+      "value": 18
+     },
+     "attacks": "3",
+     "damage": "1/1/1-3",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    },
+    "note": "Rending for 1-2"
+   },
+   {
+    "name": "Baboon",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "¼",
+      "value": null
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "1",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "7",
+      "value": 7
+     }
+    },
+    "note": "–"
+   },
+   {
+    "name": "Badger",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "¼+1",
+      "value": null
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "1-2",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "7",
+      "value": 7
+     }
+    },
+    "note": "–"
+   },
+   {
+    "name": "Bear, Black",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "1-1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "3",
+     "damage": "1/1/1-2",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    },
+    "note": "No hug"
+   },
+   {
+    "name": "Bear, Brown",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "1+3",
+      "value": 1
+     },
+     "thac0": {
+      "text": "18",
+      "value": 18
+     },
+     "attacks": "3",
+     "damage": "1-2/1-2/1-2",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    },
+    "note": "Hug 1-3"
+   },
+   {
+    "name": "Bear, Cave",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "2+2",
+      "value": 2
+     },
+     "thac0": {
+      "text": "16",
+      "value": 16
+     },
+     "attacks": "3",
+     "damage": "1-2/1-2/1-3",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    },
+    "note": "Hug 2-5"
+   },
+   {
+    "name": "Boar, Wild",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "1-1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "1-4",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    },
+    "note": "–"
+   },
+   {
+    "name": "Boar, Warthog",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "1-1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "2",
+     "damage": "1-2/1-2",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    },
+    "note": "–"
+   },
+   {
+    "name": "Buffalo",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "1+2",
+      "value": 1
+     },
+     "thac0": {
+      "text": "18",
+      "value": 18
+     },
+     "attacks": "2",
+     "damage": "1-2/1-2",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    },
+    "note": "–"
+   },
+   {
+    "name": "Bull",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "2",
+     "damage": "1-2/1-2",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    },
+    "note": "–"
+   },
+   {
+    "name": "Camel, Wild",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "1-1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "1",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    },
+    "note": "–"
+   },
+   {
+    "name": "Dog, War",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "½+1",
+      "value": null
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "1-2",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "7",
+      "value": 7
+     }
+    },
+    "note": "–"
+   },
+   {
+    "name": "Dog, Wild",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "¼",
+      "value": null
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "1",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "7",
+      "value": 7
+     }
+    },
+    "note": "–"
+   },
+   {
+    "name": "Elephant, African",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "2+4",
+      "value": 2
+     },
+     "thac0": {
+      "text": "16",
+      "value": 16
+     },
+     "attacks": "5",
+     "damage": "1-4/1-4/1-3/1-2/1-2",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    },
+    "note": "–"
+   },
+   {
+    "name": "Elephant, Asian",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "2+6",
+      "value": 2
+     },
+     "thac0": {
+      "text": "16",
+      "value": 16
+     },
+     "attacks": "5",
+     "damage": "2-5/2-5/1-4/1-3/1-3",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    },
+    "note": "–"
+   },
+   {
+    "name": "Hippopotamus",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "1+2",
+      "value": 1
+     },
+     "thac0": {
+      "text": "18",
+      "value": 18
+     },
+     "attacks": "1",
+     "damage": "1-4 or 3-6",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    },
+    "note": "–"
+   },
+   {
+    "name": "Horse, Wild",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "½+1",
+      "value": null
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "1",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "7",
+      "value": 7
+     }
+    },
+    "note": "–"
+   },
+   {
+    "name": "Hyena",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "1-1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "1-2",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    },
+    "note": "–"
+   },
+   {
+    "name": "Jaguar",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "3",
+     "damage": "1/1/1-2",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    },
+    "note": "Surprised only on 1; rear claws 1/1"
+   },
+   {
+    "name": "Leopard",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "3",
+     "damage": "1/1/1-2",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    },
+    "note": "Surprised only on 1; rear claws 1/1"
+   },
+   {
+    "name": "Lion",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "1+3",
+      "value": 1
+     },
+     "thac0": {
+      "text": "18",
+      "value": 18
+     },
+     "attacks": "3",
+     "damage": "1/1/1-3",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    },
+    "note": "Surprised only on 1; rear claws 1/1"
+   },
+   {
+    "name": "Lion, Mountain",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "1-1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "3",
+     "damage": "1/1/1-2",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    },
+    "note": "Surprised only on 1; rear claws 1/1"
+   },
+   {
+    "name": "Lynx",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "¼",
+      "value": null
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "1",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "7",
+      "value": 7
+     }
+    },
+    "note": "Surprised only on 1"
+   },
+   {
+    "name": "Mammoth",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "3+4",
+      "value": 3
+     },
+     "thac0": {
+      "text": "16",
+      "value": 16
+     },
+     "attacks": "5",
+     "damage": "3-6/3-6/2-5/1-3/1-3",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "120",
+      "value": 120
+     }
+    },
+    "note": "–"
+   },
+   {
+    "name": "Rhinoceros",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "2+1",
+      "value": 2
+     },
+     "thac0": {
+      "text": "16",
+      "value": 16
+     },
+     "attacks": "1",
+     "damage": "1-2 or 1-4",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    },
+    "note": "Charge 2-4 or 2-8"
+   },
+   {
+    "name": "Stag",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "1-1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1 or 2",
+     "damage": "1-2 or 1/1",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "15",
+      "value": 15
+     }
+    },
+    "note": "–"
+   },
+   {
+    "name": "Tiger",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "2+1",
+      "value": 2
+     },
+     "thac0": {
+      "text": "16",
+      "value": 16
+     },
+     "attacks": "3",
+     "damage": "1-2/1-2/1-3",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    },
+    "note": "Surprised only on 1; rear claws 1-2/1-2"
+   },
+   {
+    "name": "Wolf",
+    "source": "MC2 Monstrous Compendium Volume II (2103)",
+    "ecology": {
+     "frequency": "Very Rare",
+     "alignment": "Neutral (chaotic)"
+    },
+    "combat": {
+     "numberAppearing": "As full size but 50% likely for twice the number rolled",
+     "armorClass": {
+      "text": "As full size +2 (worse)",
+      "value": null
+     },
+     "movement": "⅔ of full size",
+     "hitDice": {
+      "text": "½",
+      "value": 0
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "1-2",
+     "specialAttacks": "+1 to surprise for carnivores",
+     "specialDefenses": "-1 to attacker's surprise",
+     "magicResistance": "+2 to most saves; +4 vs. charm effects; no bonus vs. poison, death",
+     "morale": "Unreliable to Average (2-10)",
+     "xp": {
+      "text": "7",
+      "value": 7
+     }
+    },
+    "note": "–"
+   }
+  ],
+  "description": {
+   "summary": "Minimals fight in the same manner as the normal breeds. Some of the carnivores are even more aggressive.",
+   "sections": {
+    "combat": "Minimals fight in the same manner as the normal breeds. Some of the carnivores are even more aggressive.",
+    "habitatSociety": "Minimals (the popular contraction for “small animals”) were created by means of spells similar to those used to create giant reptiles, insects, and the like. Minimals tend to be found only in isolated or enclosed regions. There they are 80% likely to be the only types of mammals around. They seldom exist in areas with large carnivores, since they would be quickly wiped out.\n\nAny type of minimal is 50% likely to be found with greater frequency than that given for normal-sized species. Their smaller size decreases their Armor Class by 2 and the movement rate by 1/3 (rounded up). The species listed above are the most commonly known. Other minimals probably exist in other isolated areas.\n\nMinimals are sometimes found with small humanoids (brownie, pixies, etc.) This is more likely if the locale is isolated.\n\nMinimals that can be domesticated are valued by short humanoids, such as halflings, as pets of this size are easier for them to control.",
+    "ecology": "Minimals are the result of deliberate tampering with nature by magical means. Aside from their smaller size, they have the same characteristics and needs as their normal-sized kin. Unlike most enlarged monsters, the diminutive minimals have increased usefulness and survivability since they require less food and territory. Minimal hides and skins are worth 2/3 that of the normal-sized species."
+   },
+   "fullText": "Minimals are half-sized breeds of otherwise normal animals. They have the same physical and behavioral traits as their fullsized relatives, although most are not as dangerous.\n\n## Combat\n\nMinimals fight in the same manner as the normal breeds. Some of the carnivores are even more aggressive.\n\n## Habitat/Society\n\nMinimals (the popular contraction for “small animals”) were created by means of spells similar to those used to create giant reptiles, insects, and the like. Minimals tend to be found only in isolated or enclosed regions. There they are 80% likely to be the only types of mammals around. They seldom exist in areas with large carnivores, since they would be quickly wiped out.\n\nAny type of minimal is 50% likely to be found with greater frequency than that given for normal-sized species. Their smaller size decreases their Armor Class by 2 and the movement rate by 1/3 (rounded up). The species listed above are the most commonly known. Other minimals probably exist in other isolated areas.\n\nMinimals are sometimes found with small humanoids (brownie, pixies, etc.) This is more likely if the locale is isolated.\n\nMinimals that can be domesticated are valued by short humanoids, such as halflings, as pets of this size are easier for them to control.\n\n## Ecology\n\nMinimals are the result of deliberate tampering with nature by magical means. Aside from their smaller size, they have the same characteristics and needs as their normal-sized kin. Unlike most enlarged monsters, the diminutive minimals have increased usefulness and survivability since they require less food and territory. Minimal hides and skins are worth 2/3 that of the normal-sized species."
+  },
+  "categories": [
+   "Creatures",
+   "Compendium Volume Two Creatures"
   ]
  },
  {
@@ -46679,6 +49441,193 @@
    "Creatures",
    "Sentient Creatures",
    "Dragon Magazine Creatures"
+  ]
+ },
+ {
+  "id": "xakhun_spider",
+  "name": "Xakhun Spider",
+  "aliases": [],
+  "collection": "Other Campaigns / Magazines",
+  "sources": [
+   {
+    "book": "Dragon Magazine #244",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Doomspider (Large)",
+    "source": "Dragon Magazine #244",
+    "ecology": {
+     "climateTerrain": "Any non-arctic",
+     "frequency": "Very rare",
+     "organization": "Solitary",
+     "activityCycle": "Any",
+     "diet": "Omnivore",
+     "intelligence": "Semi- (2-4)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "8",
+      "value": 8
+     },
+     "movement": "9, Wb 9",
+     "hitDice": {
+      "text": "1+1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "1",
+     "specialAttacks": "Fireball",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "S (2' diameter)",
+     "morale": "Average (8)",
+     "xp": {
+      "text": "270",
+      "value": 270
+     }
+    }
+   },
+   {
+    "name": "Drop Spider (Huge)",
+    "source": "Dragon Magazine #244",
+    "ecology": {
+     "climateTerrain": "Any non-arctic",
+     "frequency": "Rare",
+     "organization": "Platoon (pack)",
+     "activityCycle": "Any",
+     "diet": "Carnivore",
+     "intelligence": "Low (5-7)",
+     "treasure": "Nil",
+     "alignment": "Chaotic evil"
+    },
+    "combat": {
+     "numberAppearing": "2-20",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "18, Wb 12",
+     "hitDice": {
+      "text": "2+2",
+      "value": 2
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "1-6",
+     "specialAttacks": "Poison, webs",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "M (5' diameter)",
+     "morale": "Elite (14)",
+     "xp": {
+      "text": "420",
+      "value": 420
+     }
+    }
+   },
+   {
+    "name": "Spider Rigger (Giant)",
+    "source": "Dragon Magazine #244",
+    "ecology": {
+     "climateTerrain": "Any non-arctic",
+     "frequency": "Very rare",
+     "organization": "Solitary",
+     "activityCycle": "Any",
+     "diet": "Omnivore",
+     "intelligence": "Average (8-10)",
+     "treasure": "Nil",
+     "alignment": "Neutral evil"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "4",
+      "value": 4
+     },
+     "movement": "12, Wb 12",
+     "hitDice": {
+      "text": "4+4",
+      "value": 4
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "1",
+     "damage": "1-8",
+     "specialAttacks": "Poison, webs",
+     "specialDefenses": "+4 to saves vs. gas",
+     "magicResistance": "Nil",
+     "size": "L (7' diameter)",
+     "morale": "Steady (12)",
+     "xp": {
+      "text": "975",
+      "value": 975
+     }
+    }
+   },
+   {
+    "name": "Leaping Sword Spider (Sword, variant)",
+    "source": "Dragon Magazine #244",
+    "ecology": {
+     "climateTerrain": "Any non-arctic",
+     "frequency": "Rare",
+     "organization": "Platoon (pack)",
+     "activityCycle": "Any",
+     "diet": "Carnivore",
+     "intelligence": "Low (5-7)",
+     "treasure": "Nil",
+     "alignment": "Chaotic evil"
+    },
+    "combat": {
+     "numberAppearing": "2-5",
+     "armorClass": {
+      "text": "3",
+      "value": 3
+     },
+     "movement": "6, Wb 9",
+     "hitDice": {
+      "text": "3+3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1 + special",
+     "damage": "2-8 (bite) plus\n1-10 per leg",
+     "specialAttacks": "Leap, webs",
+     "specialDefenses": "See below",
+     "magicResistance": "Nil",
+     "size": "M (5' diameter)",
+     "morale": "Elite (14)",
+     "xp": {
+      "text": "1,400",
+      "value": 1400
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "As an extension of their worship of Lolth, the Xakhun revere spiders, for they are all the denoness' children. Four types of spiders are most commonly encountered aboard Xakhun windships.",
+   "sections": {},
+   "fullText": "As an extension of their worship of Lolth, the Xakhun revere spiders, for they are all the denoness' children. Four types of spiders are most commonly encountered aboard Xakhun windships. The usual complement for a Xan Kraban is as follows: one doomspider (the captain's \"pet\"), one spider rigger (for maintaining and repairing a ship's rigging), and either 1d6+4 drop spiders or 1d4+1 leaping sword spiders. For reasons that defy explanation, the drop spiders and sword spiders do not get along and cannot coexist aboard the same vessel without poisoning and dismembering each other. If there are any spiders aboard a windship, there must also be a trained Xakhun spidermaiden to command and control the sometimes ornery arachnids.\n\n## Doomspider (large variety)\n\nThe doomspider (known to foes of the Xakhun as the \"Vengeance of Lolth\") is the most innocuous-and perhaps the most dangerous-arachnid aboard any Xakhun vessel. This furry black spider's bite inflicts 1 hp damage and is not poisonous. However, the creature has a pair of internal sacks each holding about a gallon of non-volatile resin. The spider can, at will, relax an internal sphincter that allows the chemicals to combine, triggering a decidedly volatile reaction that not only consumes the spider but triggers the equivalent of a delayed blast fireball, inflicting 8d6+8 hp damage to all within 20 feet. The doomspider is intelligent enough to fathom basic commands, but it obeys only its chosen mistress (usually the windship captain). Although doomspiders await their mistresses' command before mixing their internal chemicals, at least one Xakhun captain has been incinerated by her own pet-perhaps the result of offending Lolth in some fashion. Once the chemicals are mixed, the explosive process cannot be halted; the explosion occurs the following round-just enough time for the captain to make good her escape via magic.\n\nKilling a doomspider has the same effect, triggering an explosion one round after the creature's death.\n\nWhen not commanded to \"self-destruct,\" the doomspider is a relatively docile arachnid. It bites only those who attack it or its mistress. If its mistress is slain, a doomspider usually explodes 1d4 rounds afterward. The trick is to throw it off the ship before the inevitable occurs.\n\n## Drop Spider (huge variety)\n\nDrop spiders are web-spinning huge spiders specially trained to launch themselves off the deck and lower themselves via web strands onto ships, groundlings, or anything else passing beneath the windship. Even if a drop spider's web strand is severed unexpectedly, the spider can often (80%) react quickly enough to shoot another strand, reattaching itself to the Xakhun vessel before the end of the same round, so long as it remains within 30 feet of the windship. Moreover, the spider can withstand falls of any distance due to a unique cartilage structure in its legs. Thus, a drop spider could fall hundreds of feet and land on the ground without injury. However, for every 100 feet fallen, the drop spider must spend one round \"stabilizing\" itself. During this period of recovery, the spider cannot attack and suffers a -4 penalty to Armor Class.\n\nDrop spiders have a thin mesh between their legs that enables them to glide toward designated targets with greater accuracy. They do not plummet uncontrollably, instead spiraling downward, seeking the best place to land and attack.\n\nDrop spiders bite their prey, injecting Type D poison. In creating these beasts, the Xakhun also tampered with the venom. Not only does the affected victim suffer damage, but the poison causes severe disorientation. Anyone failing a save vs. poison succumbs to this \"residual effect\" immediately, suffering a -2 penalty to attack rolls and saving throws. This effect is not cumulative with multiple bites.\nDrop spiders can shoot their webs either to secure a line to climb (or descend) or to entangle a foe. In the latter case, treat the drop spider's web as that of a large spider, except that the drop spider's web is a single strand with a range of 30 feet.\n\n## Spider Rigger (giant variety)\n\nSpider riggers are essentially giant spiders that have been trained to maintain and repair the rigging of the Xan Kraban windships. They are as relentless in this task as normal giant spiders are at devouring prey. The spider rigger is more intelligent and responsive than its brutal kin, however, and it takes enough pride in its handiwork to attack bitterly any foe who deliberately severs the rigging or otherwise hampers the maneuverability of the vessel. Since the spider rigger plays such an important role aboard ship, it is the most important member of the Xakhun crew (next to the captain, of course) and is closely guarded.\n\nSpider riggers have the same poisonous bite and web-spinning ability common to all giant spiders. They are immune to the dizzying effects of uhl vapor and receive +4 to their saves vs. other gas-based attacks and spells.\n\n## Leaping Sword Spider (sword variety)\n\nThese are smaller versions of the sword spider (see the MONSTROUS MANUAL™ tome, page 326). The Xakhun breed them smaller to fit aboard the confined Xakhun windships. Each spider can leap as far as 60 feet horizontally, impaling its prey with up to eight legs. Only one attack roll is made for the creature. If the attack is successful, the victim is struck by a number of legs based on its size: size S, three legs; size M, four legs, size L, five legs; size H, six legs; size G, all eight legs. Each leg inflicts 1-10 hp damage.\n\nAll upward attacks against the leaping sword spider receive a -4 penalty to the attack roll due to the impaling blades that protect the spider. The leaping spider's bite is not poisonous, but it can bite its victim in the same round it jabs with its sword-like legs.\n\nOf all the Xakhun spiders, leaping sword spiders are the most difficult to train. If not treated well by their handlers, they are known to vent their irritation upon the crew and, sometimes, upon the ship itself. Unless the spidermaiden can regain control with a successful spider handling proficiency check, the untenable spiders must be destroyed.\n\nAlthough sword spiders are ill-tempered and pose an obvious threat to the delicate Xakhun windships, they are inordinately stealthy, always moving carefully about deck without slashing the ship's rigging. In the rare event a leaping spider goes berserk, the spider rigger is usually quick to put it down before any serious damage is done.\n\nHabitat/Society: The Xakhun spiders exist to bolster the fighting capability of the Xan Krabans. They normally \"reside\" in the crew compartment of the windship until called upon to attack nearby ships and enemies.\n\nAs mentioned previously, drop spiders and leaping sword spiders do not get along and cannot inhabit the same vessel. All spider types are raised with an inbred respect for the spider rigger and never conceive of attacking one, even if the spider rigger attacks it. The doomspider is basically ignored by the other spider varieties.\n\nSince spiders are sacred to Lolth and the Xakhun, they are well guarded and shepherded. The Xakhun do not mistreat their spiders nor dispatch them without any thought to their retrieval. A Xakhun ship that loses its entire contingent of spiders (or never had one to begin with) has disgraced itself in the eyes of Lolth somehow. Xakhun are uncomfortable serving aboard a vessel devoid of spiders, believing the ship to be cursed.\n\nEcology: Lolth created these spiders to serve the drow in general as well as the Xakhun specifically. They are therefore found in drow cities and enclaves among the myriad other denizens and arachnids, usually at the beck and call of powerful drow priestesses. The chemical sacks of a paralyzed or held doomspider can be safely removed (although this process inevitably kills the creature) and then be used to create a powerful, portable explosive. Since the chemicals are individually safe, they can be transported in separate containers without fear of miscibility. The sacks and pads of the various web-spinning spiders can be used to create potions of climbing and slippers of spider climbing, while the legs of the sword spiders can be fashioned into ornate long swords (albeit with no special properties).\n\nIf Lolth believes that a Xakhun captain is mistreating her spiders, the demoness might command the captain's doomspider to explode in a manner that leaves the captain dead and the majority of the crew alive so that the survivors might consider the cause of their captain's misfortune.\n\n## Important Note\n\nXakhun who have turned their backs on Lolth and have become privateers (or player characters) faithful to Eilistraee are unable to command or control any of Lolth's \"children.\" In fact, spiders of all varieties attack these Xakhun on sight. Because the outcast Xakhun are hated so fiercely by Lolth's minions, they cannot benefit from the presence of spider riggers, web rigging, reinforced webbing in their windships, and so forth. Instead, they must rely more on conventional materials such as rope or sinew for the rigging and various earthly glues and pastes for sealing holes in the ship's membrane."
+  },
+  "categories": [
+   "Creatures",
+   "Ragon Magazine Creatures"
   ]
  },
  {
