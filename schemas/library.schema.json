@@ -2085,7 +2085,8 @@
           "items": {
             "$ref": "#/$defs/WizardSpellbookEntry"
           },
-          "description": "`wizardSpellbook` fica no `PlayerCharacter` (não na Folha de Magias) pelo mesmo motivo de `sphereAccess`: é um traço PERMANENTE do personagem, não algo que só existe enquanto o dia de jogo dura."
+          "description": "`wizardSpellbook` fica no `PlayerCharacter` (não na Folha de Magias) pelo mesmo motivo de `sphereAccess`: é um traço PERMANENTE do personagem, não algo que só existe enquanto o dia de jogo dura.",
+          "default": []
         },
         "wizardSchool": {
           "anyOf": [
@@ -2772,7 +2773,8 @@
         },
         "orderKey": {
           "type": "integer",
-          "description": "Posição do slot dentro do próprio círculo — só existe pra dar ao `sortSlots()` um critério de desempate que NÃO seja o `id`. Optional pelo motivo de sempre: folha salva antes desta versão não tem essa chave; ausência vira `0` pra todo mundo, o que é inofensivo (ver comentário em `sortSlots`). Corrige o bug relatado pelo usuário (2026-09-28): \"ao criar uma nova priest spell sheet, as magias aparecem em ordem totalmente aleatória\" — `SpellSheet.nextDay()` dá um `id` NOVO e aleatório pra cada slot de propósito (dois dias não podem ter slots com a mesma identidade), mas o desempate do sort usava justamente esse `id`, então a ordem visual do círculo virava loteria a cada dia novo. `orderKey` nunca é regenerado por `nextDay()` — só o `id` muda — então a ordem sobrevive à criação da folha nova."
+          "description": "Posição do slot dentro do próprio círculo — só existe pra dar ao `sortSlots()` um critério de desempate que NÃO seja o `id`. Optional pelo motivo de sempre: folha salva antes desta versão não tem essa chave; ausência vira `0` pra todo mundo, o que é inofensivo (ver comentário em `sortSlots`). Corrige o bug relatado pelo usuário (2026-09-28): \"ao criar uma nova priest spell sheet, as magias aparecem em ordem totalmente aleatória\" — `SpellSheet.nextDay()` dá um `id` NOVO e aleatório pra cada slot de propósito (dois dias não podem ter slots com a mesma identidade), mas o desempate do sort usava justamente esse `id`, então a ordem visual do círculo virava loteria a cada dia novo. `orderKey` nunca é regenerado por `nextDay()` — só o `id` muda — então a ordem sobrevive à criação da folha nova.",
+          "default": 0
         }
       }
     },
