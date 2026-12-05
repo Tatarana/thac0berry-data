@@ -1111,6 +1111,248 @@
   ]
  },
  {
+  "id": "gremlin",
+  "name": "Gremlin",
+  "aliases": [
+   "Galltrit",
+   "Gremlin, Fremlin",
+   "Gremlin, Galltrit"
+  ],
+  "collection": "Greyhawk",
+  "sources": [
+   {
+    "book": "Monstrous Manual (2140)",
+    "page": null
+   },
+   {
+    "book": "MC5 Monstrous Compendium Greyhawk Adventures Appendix (2107)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Gremlin",
+    "source": "Monstrous Manual (2140)\nMC5 Monstrous Compendium Greyhawk Adventures Appendix (2107)",
+    "ecology": {
+     "climateTerrain": "Any land",
+     "frequency": "Very rare",
+     "organization": "Pack",
+     "activityCycle": "Night",
+     "diet": "Omnivore",
+     "intelligence": "Very (11-12)",
+     "treasure": "Q,X",
+     "alignment": "Chaotic evil"
+    },
+    "combat": {
+     "numberAppearing": "1-6",
+     "armorClass": {
+      "text": "4",
+      "value": 4
+     },
+     "movement": "6, Fl 18 (B)",
+     "hitDice": {
+      "text": "4",
+      "value": 4
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1",
+     "damage": "1-4",
+     "specialAttacks": "Nil",
+     "specialDefenses": "+1 weapon needed to hit",
+     "magicResistance": "25%",
+     "size": "T (18\")",
+     "morale": "Unsteady (5-7)",
+     "xp": {
+      "text": "650",
+      "value": 650
+     }
+    }
+   },
+   {
+    "name": "Fremlin",
+    "source": "Monstrous Manual (2140)\nMC5 Monstrous Compendium Greyhawk Adventures Appendix (2107)",
+    "ecology": {
+     "climateTerrain": "Any land",
+     "frequency": "Very rare",
+     "organization": "Pack",
+     "activityCycle": "Day",
+     "diet": "Herbivore",
+     "intelligence": "Average (8-10)",
+     "treasure": "X",
+     "alignment": "Chaotic neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-4",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "6, Fl 12 (B)",
+     "hitDice": {
+      "text": "3+6",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1",
+     "damage": "1-4",
+     "specialAttacks": "Nil",
+     "specialDefenses": "+1 weapon needed to hit",
+     "magicResistance": "Nil",
+     "size": "T (1')",
+     "morale": "Unsteady (5-7)",
+     "xp": {
+      "text": "270",
+      "value": 270
+     }
+    }
+   },
+   {
+    "name": "Galltrit",
+    "source": "Monstrous Manual (2140)\nMC5 Monstrous Compendium Greyhawk Adventures Appendix (2107)",
+    "ecology": {
+     "climateTerrain": "Any land",
+     "frequency": "Very rare",
+     "organization": "Pack",
+     "activityCycle": "Night",
+     "diet": "Blood",
+     "intelligence": "Average (8-10)",
+     "treasure": "Q",
+     "alignment": "Chaotic evil"
+    },
+    "combat": {
+     "numberAppearing": "1-4",
+     "armorClass": {
+      "text": "2",
+      "value": 2
+     },
+     "movement": "6, Fl 18 (B)",
+     "hitDice": {
+      "text": "2 hp",
+      "value": 0
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "1-2",
+     "specialAttacks": "Blood drain",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "T (6\")",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    }
+   },
+   {
+    "name": "Mite",
+    "source": "Monstrous Manual (2140)\nMC5 Monstrous Compendium Greyhawk Adventures Appendix (2107)",
+    "ecology": {
+     "climateTerrain": "Subterranean",
+     "frequency": "Rare",
+     "organization": "Tribe",
+     "activityCycle": "Any",
+     "diet": "Omnivore",
+     "intelligence": "Low (5-7)",
+     "treasure": "K (C)",
+     "alignment": "Lawful evil"
+    },
+    "combat": {
+     "numberAppearing": "6-24",
+     "armorClass": {
+      "text": "8",
+      "value": 8
+     },
+     "movement": "3",
+     "hitDice": {
+      "text": "1-1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "1-3",
+     "specialAttacks": "Nil",
+     "specialDefenses": "Nil",
+     "magicResistance": "Nil",
+     "size": "T (2')",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "35",
+      "value": 35
+     }
+    }
+   },
+   {
+    "name": "Snyad",
+    "source": "Monstrous Manual (2140)\nMC5 Monstrous Compendium Greyhawk Adventures Appendix (2107)",
+    "ecology": {
+     "climateTerrain": "Subterranean",
+     "frequency": "Uncommon",
+     "organization": "Family",
+     "activityCycle": "Any",
+     "diet": "Omnivore",
+     "intelligence": "Low (5-7)",
+     "treasure": "J (I)",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-8",
+     "armorClass": {
+      "text": "-4",
+      "value": -4
+     },
+     "movement": "21",
+     "hitDice": {
+      "text": "1-1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "Nil",
+     "damage": "Nil",
+     "specialAttacks": "Nil",
+     "specialDefenses": "See below",
+     "magicResistance": "See below",
+     "size": "T (2')",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "65",
+      "value": 65
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "Often mistaken for imps, gremlins are small, winged goblinoids. There are many varieties of gremlins, and most are chaotic and mischievous.",
+   "sections": {
+    "combat": "Gremlins are worthless in real combat; at every opportunity they flee rather than fight face-to-face. What gremlins like to do best is cause trouble. The angrier their victims are, the happier the gremlins. Their favorite tactic is to set up a trap to humiliate opponents and maybe even cause them to damage a valued possession or hurt a loved one. If the opponent gets hurt as well, that's just fine. For example, the gremlin may set a trip wire across a doorway that pulls down a fragile vase onto the victim's head. A building infested by a gremlin pack can be reduced to shambles in a single night.\n\nIn melee, gremlins have only their weak bite for attacks (1d4 points of damage). They can fly quite well (MC B), but they usually stay close to the ground or well over their opponents' heads, where they are difficult to reach. They can be hit only by magical weapons, and are 25% resistant to magic. Despite these defenses, they are cowards and fight only if cornered.\n\n## Habitat/Society\n\nGremlins are magical creatures that originated in an unknown plane of existence. They are highly susceptible to mutation and can interbreed with any goblinoid species. This has resulted in several different gremlin races, each with slightly different abilities and natures.\n\nGremlins travel in small packs, and they have a highly organized social order. Each gremlin knows who is above him in social rank, and who is below. As a rule, this is ordered by hit points, but an aggressive gremlin with lower hit points may be above larger gremlins in the social standing. Males and females are indistinguishable to all but other gremlins. Both sexes participate equally in all things. Offspring are left to fend for themselves from birth, which they are fully capable of doing. Within a month, the gremlin is a fully matured adult. Fortunately, they do not mate often.\n\nThese obnoxious creatures usually look for a building or estate to infest. Although they flee individual combat, they will not leave the building or grounds they infest until it is no longer fun (when everything is broken and the inhabitants have fled), or until their lives are in danger. Since the gremlins take great pains to not be seen, except as fleeting shadows, the inhabitants are frequently convinced that the place is haunted.",
+    "habitatSociety": "Gremlins are magical creatures that originated in an unknown plane of existence. They are highly susceptible to mutation and can interbreed with any goblinoid species. This has resulted in several different gremlin races, each with slightly different abilities and natures.\n\nGremlins travel in small packs, and they have a highly organized social order. Each gremlin knows who is above him in social rank, and who is below. As a rule, this is ordered by hit points, but an aggressive gremlin with lower hit points may be above larger gremlins in the social standing. Males and females are indistinguishable to all but other gremlins. Both sexes participate equally in all things. Offspring are left to fend for themselves from birth, which they are fully capable of doing. Within a month, the gremlin is a fully matured adult. Fortunately, they do not mate often.\n\nThese obnoxious creatures usually look for a building or estate to infest. Although they flee individual combat, they will not leave the building or grounds they infest until it is no longer fun (when everything is broken and the inhabitants have fled), or until their lives are in danger. Since the gremlins take great pains to not be seen, except as fleeting shadows, the inhabitants are frequently convinced that the place is haunted.",
+    "ecology": "Gremlins are not a natural part of the ecology. Their immunity to normal weapons protects them from normal predators. Unmolested, they live for centuries."
+   },
+   "fullText": "## Gremlin\n\nOften mistaken for imps, gremlins are small, winged goblinoids. There are many varieties of gremlins, and most are chaotic and mischievous. Their skin color ranges from brown to black to gray, frequently in a mottled blend. Their ears are very large and pointed, giving them a 65% chance to hear noise. A pair of bat-like wings enables them to fly or glide. Gremlins never wear clothing or ornamentation.\n\n## Combat\n\nGremlins are worthless in real combat; at every opportunity they flee rather than fight face-to-face. What gremlins like to do best is cause trouble. The angrier their victims are, the happier the gremlins. Their favorite tactic is to set up a trap to humiliate opponents and maybe even cause them to damage a valued possession or hurt a loved one. If the opponent gets hurt as well, that's just fine. For example, the gremlin may set a trip wire across a doorway that pulls down a fragile vase onto the victim's head. A building infested by a gremlin pack can be reduced to shambles in a single night.\n\nIn melee, gremlins have only their weak bite for attacks (1d4 points of damage). They can fly quite well (MC B), but they usually stay close to the ground or well over their opponents' heads, where they are difficult to reach. They can be hit only by magical weapons, and are 25% resistant to magic. Despite these defenses, they are cowards and fight only if cornered.\n\n## Habitat/Society\n\nGremlins are magical creatures that originated in an unknown plane of existence. They are highly susceptible to mutation and can interbreed with any goblinoid species. This has resulted in several different gremlin races, each with slightly different abilities and natures.\n\nGremlins travel in small packs, and they have a highly organized social order. Each gremlin knows who is above him in social rank, and who is below. As a rule, this is ordered by hit points, but an aggressive gremlin with lower hit points may be above larger gremlins in the social standing. Males and females are indistinguishable to all but other gremlins. Both sexes participate equally in all things. Offspring are left to fend for themselves from birth, which they are fully capable of doing. Within a month, the gremlin is a fully matured adult. Fortunately, they do not mate often.\n\nThese obnoxious creatures usually look for a building or estate to infest. Although they flee individual combat, they will not leave the building or grounds they infest until it is no longer fun (when everything is broken and the inhabitants have fled), or until their lives are in danger. Since the gremlins take great pains to not be seen, except as fleeting shadows, the inhabitants are frequently convinced that the place is haunted.\n\n## Ecology\n\nGremlins are not a natural part of the ecology. Their immunity to normal weapons protects them from normal predators. Unmolested, they live for centuries.\n\n## Fremlin\n\nThese friendly gremlins are quite harmless. They tend to be plump, whiny, and lazy, but otherwise look like small, slate colored gremlins. Occasionally, they become tolerable companions, if they take a liking to someone and are well fed and entertained. Even in this case, they never assist in combat and may in fact hinder it by giving away the location of hiding characters or making other such blunders.\n\n## Galltrit\n\nThese nasty little stone-gray creatures live in areas of dung, carrion, or offal. Because of their small size and coloration, they are detected only on a 1 in 8 chance (1 in 6 for elves). They attack anything that disturbs them. Galltrit attempt to gain surprise and bite (with a +3 bonus to the attack roll if they have surprise) somewhere unobtrusive. An anesthetic in their saliva prevents their victims from feeling the bite, rather like a vampire bat.\n\nOnce locked on, galltrits suck 1 hit point of blood per round for a full turn, if undisturbed. If challenged in any way, the galltrits flee. This loss of blood reduces the victim's Constitution by 1 point for every 4 hit points of blood lost. If the victim loses 3 or more points of Constitution, usually due to multiple galltrits, he faints from the sudden blood loss. It takes two full turns to awaken and two weeks to regain the lost Constitution points.\n\n## Mite\n\nMites are tiny, mischievous, wingless gremlins that waylay dungeon adventurers for fun and profit. Mites have hairless, warty skin varying in color from light gray to bright violet. Their heads are triangular, with bat-like ears and a long, hooked nose. Male mites sport a bone ridge down the center of their skulls and short goatee beards. Many wear filthy rags stolen from previous victims. Their voices are high-pitched and twittery, conveying only the simplest ideas to each other; nongremlin races cannot make sense of their language.\n\nMites try to catch lone travelers and stragglers using pit traps (1d6 points of damage to the victim), nets (successful saving throw vs. paralysis or the victim is caught), and trip wires (successful Dexterity check or the victim falls prone). Mites swarm over prone or netted victims, and pummel them with weighted clubs (2% cumulative chance, per club, of stunning the victim, but only if the victim is in armor worse than splint mail). The mites bind their unconscious victims head and foot, and drag them into their lair. Once inside the lair, the victims are teased and chattered at for one to four days until the mites get bored. The mites then stun their victim again, steal all their possessions and deposit them at a random place – often one that causes the victims great discomfort or embarrassment.\n\nMite lairs consist of dozens of interconnecting corridors built above and below main dungeon corridors. Numerous entrances connect the mite tunnels to the dungeon, but all are hidden by carefully placed stones (check for secret doors to find a mite tunnel entrance). Mite corridors are tiny by human and demi-human standards; man-sized and larger creatures suffer a -4 attack roll penalty and a +4 Armor Class penalty when fighting in a mite tunnel.\n\nMites are small and quick. They scurry to and fro through their tunnels, stopping briefly to spy on the main tunnel, always chattering and twittering to themselves.\n\nDeep inside the mite tunnel system is a single, large chamber with a low-ceiling. The mite king lives here, sitting on his tiny throne, dressed in baggy clothes stolen from previous victims. The mite king is a fierce (by mite standards) warrior with 1+1 Hit Dice. His bite causes 1d4 points of damage. Also in the chamber are 4d6 mite females and 4d6 mite children. The women have 1-2 Hit Dice and bite for 1-2 points of damage. The children are non-combatants.\n\nThe chamber itself is filthy and strewn with captured weapons, armor, and clothes. Coins and such are carelessly thrown about, but mites love bright, shiny gems. These are kept by the king, who is allowed to play with them anytime he wants. Mites are mischievous and curious. They pore for hours over every little stolen item, poking and prodding, bending and tasting, until either they grow bored, or, more likely, the item breaks. They delight in wearing clothes several dozen sizes too large. Mites are fond of bones, and they sometimes drag the skulls of great monsters into their lair.\n\nMites hunt vermin and other pests, but they love to eat iron rations which they consider a delicacy. Mites are viewed as bite-sized snacks by most monsters. Evil giants sometimes feature them as appetizers.\n\n## Snyad\n\nSnyads are distant relatives of mites. Their love of treasure often compels them to steal from humans and demihumans. Snyads resemble mites, but they are slightly larger (21/2 feet tall), have full, though messy, heads of hair, and are light brown in color.\n\nSnyads speak no known language but seem to communicate with mites successfully. These two creatures sometimes team up, with the mites distracting the victim, while the snyads dart in and grab things. Snyads steal with great skill, surprising their targets 90% of the time, often snatching items directly from a person's hand (the victim gets a successful Wisdom check to hold onto the item), then zipping back into their holes and hiding until the pursuers leave. Spotting the entrance to a snyad lair requires a successful search roll: a 1-in-3 chance for elves and a 1-in-4 chance for all others.\n\nSnyads never attack, relying on their amazingly quick reflexes to escape combat. They are not particularly strong, and any human or demi-human character with a Strength greater than 11 can capture a snyad with a successful attack roll. Captured snyads kick and scream, squirming and twisting to get away, but never bite, (for fear that the captor might bite back). Because of their high Dexterity, snyads gain a +3 bonus to their saving throws vs. non-area-effect spells. Snyads live in immediate families, marrying for life."
+  },
+  "categories": [
+   "Creatures",
+   "Monstrous Manual Creatures",
+   "Greyhawk Appendix Creatures",
+   "Sentient Creatures"
+  ]
+ },
+ {
   "id": "greyhawk_dragon",
   "name": "Greyhawk Dragon",
   "aliases": [
@@ -3032,6 +3274,299 @@
   },
   "categories": [
    "Creatures",
+   "Greyhawk Appendix Creatures"
+  ]
+ },
+ {
+  "id": "sprite",
+  "name": "Sprite",
+  "aliases": [
+   "Atomie",
+   "Grig",
+   "Sea Sprite",
+   "Sprite (MM)",
+   "Sprite, Atomie",
+   "Sprite, Grig",
+   "Sprite, Sea",
+   "Sprite, Sea Sprite"
+  ],
+  "collection": "Greyhawk",
+  "sources": [
+   {
+    "book": "Monstrous Manual (2140)",
+    "page": null
+   },
+   {
+    "book": "MC2 Monstrous Compendium Volume One (2102)",
+    "page": null
+   },
+   {
+    "book": "MC5 Monstrous Compendium Greyhawk Adventures Appendix (2107)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Sprite",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume One (2102)\nMC5 Monstrous Compendium Greyhawk Adventures Appendix (2107)",
+    "ecology": {
+     "climateTerrain": "Meadows and woods",
+     "frequency": "Rare",
+     "organization": "Tribe",
+     "activityCycle": "Day",
+     "diet": "Omnivore",
+     "intelligence": "Very (11-12)",
+     "treasure": "C",
+     "alignment": "Neutral (good)"
+    },
+    "combat": {
+     "numberAppearing": "10-100",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "9, Fl 18 (B)",
+     "hitDice": {
+      "text": "1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "By weapon",
+     "specialAttacks": "See below",
+     "specialDefenses": "See below",
+     "magicResistance": "Nil",
+     "size": "S (2' tall)",
+     "morale": "Steady (11-12)",
+     "xp": {
+      "text": "270",
+      "value": 270
+     }
+    }
+   },
+   {
+    "name": "Sea Sprite",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume One (2102)\nMC5 Monstrous Compendium Greyhawk Adventures Appendix (2107)",
+    "ecology": {
+     "climateTerrain": "Tropical coral reefs",
+     "frequency": "Rare",
+     "organization": "Community",
+     "activityCycle": "Day",
+     "diet": "Omnivore",
+     "intelligence": "Very (11-12)",
+     "treasure": "(D)",
+     "alignment": "Chaotic neutral"
+    },
+    "combat": {
+     "numberAppearing": "5-40 (5d8)",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "6, Sw 24",
+     "hitDice": {
+      "text": "1",
+      "value": 1
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "By weapon",
+     "specialAttacks": "See below",
+     "specialDefenses": "See below",
+     "magicResistance": "Nil",
+     "size": "T (2' tall)",
+     "morale": "Elite (13-14)",
+     "xp": {
+      "text": "270",
+      "value": 270
+     }
+    }
+   },
+   {
+    "name": "Pixie",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume One (2102)\nMC5 Monstrous Compendium Greyhawk Adventures Appendix (2107)",
+    "ecology": {
+     "climateTerrain": "Temperate forests",
+     "frequency": "Very rare",
+     "organization": "Community",
+     "activityCycle": "Night",
+     "diet": "Herbivore",
+     "intelligence": "Exceptional (15-16)",
+     "treasure": "R,S,T,X",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "5-20",
+     "armorClass": {
+      "text": "5",
+      "value": 5
+     },
+     "movement": "6, Fl 12 (B)",
+     "hitDice": {
+      "text": "½",
+      "value": 0
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "By weapon",
+     "specialAttacks": "See below",
+     "specialDefenses": "See below",
+     "magicResistance": "25%",
+     "size": "S (2½' tall)",
+     "morale": "Steady (11)",
+     "xp": {
+      "text": "650",
+      "value": 650
+     }
+    }
+   },
+   {
+    "name": "Nixie",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume One (2102)\nMC5 Monstrous Compendium Greyhawk Adventures Appendix (2107)",
+    "ecology": {
+     "climateTerrain": "Temperate lakes",
+     "frequency": "Rare",
+     "organization": "Tribe",
+     "activityCycle": "Day",
+     "diet": "Fish",
+     "intelligence": "Very (12)",
+     "treasure": "Q (C)",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "20-80 (2d4×10)",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "6, Sw (12)",
+     "hitDice": {
+      "text": "½",
+      "value": 0
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "1",
+     "damage": "By weapon",
+     "specialAttacks": "Charm",
+     "specialDefenses": "See below",
+     "magicResistance": "25%",
+     "size": "S (4' tall)",
+     "morale": "Average (8-10)",
+     "xp": {
+      "text": "270",
+      "value": 270
+     }
+    }
+   },
+   {
+    "name": "Atomie",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume One (2102)\nMC5 Monstrous Compendium Greyhawk Adventures Appendix (2107)",
+    "ecology": {
+     "climateTerrain": "Temperate forests",
+     "frequency": "Rare",
+     "organization": "Tribe",
+     "activityCycle": "Night",
+     "diet": "Herbivore",
+     "intelligence": "Average to very (8-12)",
+     "treasure": "M (X)",
+     "alignment": "Chaotic neutral"
+    },
+    "combat": {
+     "numberAppearing": "30-120 (3d4×10)",
+     "armorClass": {
+      "text": "4",
+      "value": 4
+     },
+     "movement": "12, Fl 24 (A)",
+     "hitDice": {
+      "text": "½",
+      "value": 0
+     },
+     "thac0": {
+      "text": "18 (see below)",
+      "value": 18
+     },
+     "attacks": "2",
+     "damage": "By weapon",
+     "specialAttacks": "See below",
+     "specialDefenses": "See below",
+     "magicResistance": "20%",
+     "size": "T (1' tall)",
+     "morale": "Steady (11-12)",
+     "xp": {
+      "text": "270",
+      "value": 270
+     }
+    }
+   },
+   {
+    "name": "Grig",
+    "source": "Monstrous Manual (2140)\nMC2 Monstrous Compendium Volume One (2102)\nMC5 Monstrous Compendium Greyhawk Adventures Appendix (2107)",
+    "ecology": {
+     "climateTerrain": "Temperate forests",
+     "frequency": "Very rare",
+     "organization": "Band",
+     "activityCycle": "Night",
+     "diet": "Herbivore",
+     "intelligence": "Low to average (5-10)",
+     "treasure": "M (X,Y)",
+     "alignment": "Neutral (good)"
+    },
+    "combat": {
+     "numberAppearing": "2-12",
+     "armorClass": {
+      "text": "2",
+      "value": 2
+     },
+     "movement": "6, leap 12",
+     "hitDice": {
+      "text": "½+1",
+      "value": null
+     },
+     "thac0": {
+      "text": "20",
+      "value": 20
+     },
+     "attacks": "3 (darts) or 2 (swords)",
+     "damage": "By weapon",
+     "specialAttacks": "See below",
+     "specialDefenses": "See below",
+     "magicResistance": "30%",
+     "size": "T (1½' tall)",
+     "morale": "Steady (11-12)",
+     "xp": {
+      "text": "270",
+      "value": 270
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "Sprites are shy and reclusive faerie people, related to other faerie-folk, like brownies and leprechauns. There are several varieties, including pixies and nixies.",
+   "sections": {
+    "combat": "Sprites hate evil and ugliness, and are capable of stout militancy, should their secluded homes be invaded by orcs or worse. They fight with long, slim swords which do damage as a human-sized dagger, or their own special bows. Bows have a range half that of a human short bow and do only half as much damage (1-3 points). The tips of their arrows are coated with a special ointment concocted by the sprites. Any creature struck by the drugged arrows, regardless of level, race, or magic resistance, must make a saving throw vs. poison or fall into a deep sleep lasting 1d6 hours. Normally sprites do nothing more than take their victims to safe a place very far away (often confiscating their weapons in the process), though evil creatures may be slain.\n\n## Habitat/Society\n\nSprites prefer to avoid other intelligent beings and live in places where they can have many celebrations, parties, and gatherings. They gather on most moonlit nights for singing and dancing, land sprites in the glens, and water sprites in the surf. Land sprites live in sylvan woodlands, they monitor and protect forests and secluded glens. Water sprites protect their watery territories equally well.\n\nMost land-dwelling species of sprite are immortal, and never die unless killed. The sprites' diminutive size and their dangerous environments keep sprite populations low.",
+    "habitatSociety": "Sprites prefer to avoid other intelligent beings and live in places where they can have many celebrations, parties, and gatherings. They gather on most moonlit nights for singing and dancing, land sprites in the glens, and water sprites in the surf. Land sprites live in sylvan woodlands, they monitor and protect forests and secluded glens. Water sprites protect their watery territories equally well.\n\nMost land-dwelling species of sprite are immortal, and never die unless killed. The sprites' diminutive size and their dangerous environments keep sprite populations low.",
+    "ecology": "Sprite sleep ointment is concocted from forest mushrooms. The ointment must be left to cure in the sun for seven days. Sprites hollow out tree stumps to serve as containers for this rare substance.\n\nSprites keep watch on their fellow sprites, so they know who to invite to their frequent gatherings. A deserted meadow or glen is never empty for more than a decade before a new clan of sprites moves in."
+   },
+   "fullText": "## Sprite\n\nSprites are shy and reclusive faerie people, related to other faerie-folk, like brownies and leprechauns. There are several varieties, including pixies and nixies. Most have small, semitransparent wings, and elven features. Normal sprites have distinctly elven features and live in meadows and wooded glens. The wingless sea sprites make their homes on colorful coral reefs, living in harmony with the sea creatures, protecting the reefs' delicate environment, and frolicking in the waves. The naturally invisible pixies are perhaps the most intelligent and mischievous of the faeries; they dwell in idyllic woodlands and delight in harassing travelers with their pranks. Nixies are water sprites that live in freshwater lakes, and, while they harbor no grudges against humankind, they delight in enslaving men as their beasts of burden. Other sylvan creatures related to sprites include the swift atomies and the mischievous grigs, both forest-dwellers.\n\n## Combat\n\nSprites hate evil and ugliness, and are capable of stout militancy, should their secluded homes be invaded by orcs or worse. They fight with long, slim swords which do damage as a human-sized dagger, or their own special bows. Bows have a range half that of a human short bow and do only half as much damage (1-3 points). The tips of their arrows are coated with a special ointment concocted by the sprites. Any creature struck by the drugged arrows, regardless of level, race, or magic resistance, must make a saving throw vs. poison or fall into a deep sleep lasting 1d6 hours. Normally sprites do nothing more than take their victims to safe a place very far away (often confiscating their weapons in the process), though evil creatures may be slain.\n\n## Habitat/Society\n\nSprites prefer to avoid other intelligent beings and live in places where they can have many celebrations, parties, and gatherings. They gather on most moonlit nights for singing and dancing, land sprites in the glens, and water sprites in the surf. Land sprites live in sylvan woodlands, they monitor and protect forests and secluded glens. Water sprites protect their watery territories equally well.\n\nMost land-dwelling species of sprite are immortal, and never die unless killed. The sprites' diminutive size and their dangerous environments keep sprite populations low.\n\n## Sprite (standard)\n\nSprites usually speak only their own language, common, and elven, but seem to get along with woodland mammals and other creatures anyway. Humans often mistake sprites for butterflies at a distance, and it is guessed that the majority of forest creatures also think of the fair sprites in this way.\n\n## Combat\n\nSprites can become invisible at will and detect good/evil within 50 yards, so they are hard to deceive, evade, or capture. When invisible, sprites get +2 to attack rolls against opponents, who suffer a -4 penalty to hit the sprites.\n\n## Habitat/Society\n\nSprites are very flighty, and find even elves much too serious about most woodland affairs. Only druids deal with sprites regularly. Some druids even receive a little of their training in the company of a few sprites. Most sprites love druids, for their neutral alignment and love for nature make them see the forest in much the same way. On rare occasions, sprites associate with rangers as well.\n\nSprites are loosely tribal, electing the best warrior among the group (male or female) as the group spokesperson. This leader is recognized as the one who makes major decisions and bargains with druids and elves. Sprites rarely wait for their leader's decision, often attacking an evil creature before the leader can issue any command.\n\n## Ecology\n\nSprite sleep ointment is concocted from forest mushrooms. The ointment must be left to cure in the sun for seven days. Sprites hollow out tree stumps to serve as containers for this rare substance.\n\nSprites keep watch on their fellow sprites, so they know who to invite to their frequent gatherings. A deserted meadow or glen is never empty for more than a decade before a new clan of sprites moves in.\n\n## Sea Sprites\n\nSea sprites have fine, cheerful faces, with rounded cheeks and wide, fish-like eyes. Their hair is the color and texture of seaweed, and reaches down to the gills on their necks, which enable sea sprites to breathe water as well as air. Their skin is light blue, smooth, and slick. Sea sprites have no wings, but webbing grows between their toes and fingers. Sea sprites wear bright, eelskin jerkins, and often adorn themselves with ornaments crafted from treasures found in the ocean.\n\n## Combat\n\nAbout half of the sea sprites encountered carry special crossbows. In the hands of sea sprites, these crossbows function like light crossbows above and below water. Sea sprites coat their crossbow bolts in sprite sleep ointment.\n\nSea sprites hate and fear sahuagin, and kill those they put to sleep. Air breathers are left on a nearby beach provided they have neither harmed nor attempted to harm the coral reef.\n\nSea sprites can turn invisible at will and detect good/evil within 50 yards. Three times per day, a sea sprite may cast slow, by touch, at the 5th level of ability. Once per day, a sea sprite can cast airy water as a 10th-level spellcaster.\n\nSea sprites are 45% likely to be accompanied by 1d6 large carnivorous fish, such as barracudas. These fish act as guards and pets, attacking any creature that threatens the sprites.\n\n## Habitat/Society\n\nSea sprites live in natural caves in coral reefs, or amid large wrecks. Though sea sprites can breathe air, they rarely set foot on land. Their homes are cheerfully decorated with a mishmash of seashells, bones, pearls, free-swimming and colorful pet fish, and artifacts taken from sunken ships. Sea sprites live in small communities of four or five families.While each community is led by the eldest male, the true power often rests in the hands of his mate.\n\n## Ecology\n\nSea sprites eat seaweeds, small crustaceans, and fish. They raise fish and never deplete the reefs where they live. The only natural enemies of sea sprites are sahuagin. Sea sprites usually live for several centuries. They sometimes trade with sea elves but never mix socially with them.\n\n## Pixie\n\nPixies stand about 2 1/2 feet tall. When visible, they resemble small elves, but with longer ears. Pixies have two silver wings, like those of moths. They wear bright clothing, often with a cap and a pair of shoes with curled and pointed toes. Pixies speak their own language, Common, and the language of sprites.\n\n## Combat\n\nPixies carry sprite-sized swords and bows. They use three types of arrows, and shoot them with a +4 bonus to the attack roll. Besides standard sprite sleep-arrows, pixies use a war arrow, which inflicts 1d4+1 points of damage, and an arrow which does no physical harm to the target. Those hit by this arrow must make a successful saving throw vs. spell, or suffer complete loss of memory which can be restored only by a heal or a limited wish.\n\nPixies can, once per day, use each of the following magical powers, as if they were 8th-level mages: polymorph self, know alignment, dispel magic, dancing lights, and ESP. They can also do the following once per day: become visible for as long as they desire; create illusions with both audial and visual components; and cause confusion by touch. Their illusions require no concentration and last until magically dispelled. A creature attacked with confusion must make a successful saving throw vs. spell, or suffer its effects until a remove curse is applied. One pixie in 10 can use Otto's irresistible dance, also once per day.\n\nBecause pixies are normally invisible, opponents suffer a -4 penalty to attack rolls. A successful dispel magic against 8th-level magic makes any pixies, in its area of effect, visible for one round, then they automatically become invisible again. They attack while invisible without penalty.\n\n## Habitat/Society\n\nPixies live in deep forest caves, dancing in moonlit glades to the music of crickets and frogs. They are pranksters and they love to lead travelers astray. They use their illusion powers to accomplish this, hence the expression “pixie-led” for one who has lost his way. They like to frighten maidens, rap on walls, blow out candles, and play in water.\n\nPixies love to trick misers into giving away their treasure, especially by convincing them that something horrible will happen to them if they do not. Pixies carry no treasure, but sometimes have a hoard in their lair to impress visitors. Pixies use treasure to taunt greedy people, and then play merciless pranks on them until they abandon their search for the pixies' fortune. If the victim shows no greed and exhibits a good sense of humor about their pranks, the pixies may allow that individual to choose one item from their hoard.\n\nPixies dwell together in a community of clans or families that seem to mimic human customs. Each family has a last name, and family and community loyalty is very important to pixies. Their life span is about 300 years.\n\n## Ecology\n\nPixies eat fruits and nectar. The most famous by-product of pixies is pixie dust, also known as dust of disappearance. Crushing 50 pixie wings into a fine powder creates one dose of dust of disappearance. Naturally, pixies frown on this use of their wings.\n\n## Nixie\n\nNixies have webbed fingers and toes, pointed ears, and wide silver eyes. Most are slim and comely, and they have lightly scaled, pale green skin and dark green hair. Females are attractive, often twining shells and pearl strings in their thick hair, and they modestly dress in tight-fitting wraps woven from colorful seaweeds.\n\nMales wear loincloths of the same materials. Nixies can breathe both water and air; travel on land is possible, but they prefer not to leave their lakes. Nixies speak their own language and the Common tongue.\n\n## Combat\n\nIf one or more humans approach within 30 feet of a group of nixies, the nixies pool their magic to create a powerful charm spell, one such spell per every 10 nixies. The victim must make a saving throw vs. spell at -2 on the die roll. Before a charmed humans enters the water, there is a 75% chance that a dispel magic will break the charm. Once the victim is in the water, the chance of dispelling the magic drops to 10%.\n\nNixies keep each charmed slave for one full year, forcing him to do all their heavy labor, but thereafter the charm wears off and the victim is set free. During this enslavement, the nixies keep a water breathing spell on the human captive. Nixies can cast this spell on any creature, or dispel it, once per day; the spell's duration is one day.\n\nMale nixies carry daggers and javelins. The javelins are used to spear things in the water, or can be thrown. A group of 10 nixies can use a large fishing net against adversaries who are in the water with them. Nixies make one net attack against AC 10 to ensnare a single man-sized creature, -2 AC for each additional victim, up to five total victims (and AC 0). Nixies sometimes employ guardian fish in battle.\n\nEven with 25% magic resistance, nixies fear fire and very bright lights, so a flaming sword or a light spell keeps them at bay. Nixies try to negate a continual light spell by summoning small fish to crowd around the light and dim it.\n\n## Habitat/Society\n\nNixie dwellings are woven from living seaweed and difficult to detect (5% chance within 20 feet, impossible from farther away). Nixies keep giant fish as guards, either 1-2 gar (20%) or 2-5 pike (80%); these are taught to obey simple commands. Small bright, ornamental fish are kept as pets and trained to perform elaborate tricks. Trout, bass, and catfish are herded as food. Nixies can also summon 10-100 small fish, which takes 1-3 rounds.\n\nNixie tribes have 20-80 members, about one third are youth. Families have 4-8 members, and the tribe usually includes 10-15 families, all related through common ancestors. A nixie tribe controls an area with a radius of 3–5 miles; when a tribe gets too large, 2-3 families split off to form a new tribe. Nixies live for several centuries.\n\nNixie tribes are ruled by the Acquar (water mother), a hereditary position held by a direct descendant of the original founding ancestor. She decides major disputes and chooses the most apt warrior to be the S'oquar, the warlord responsible for hunting and defense. The Acquar is advised by a council of elders, whose spokesperson is called the L'uquar, the keeper of the tribe's oral history. Treasures, whether the spoils of war or the results of work or luck, are divided equally by the Acquar. Intertribal rivalries are often fierce, and females are sometimes kidnapped as brides, for nixies are polygamists, keeping 2-3 wives. Nixies worship water and nature powers.\n\n## Ecology\n\nLakes with nixie tribes are kept clean and well stocked; often, human slaves work to improve the environment through the removal of trash and obstructions. Nixie artifacts include jewelry of shells, pearls and opals, silk from water spiders, and potions of water breathing.\n\n## Atomie\n\nAtomies avoid most serious-minded creatures, but mix freely with grigs, and are 20% likely to be found in their company. The lightest and quickest of all the sprites, atomies are less than 1-foot tall. Atomies have four dragonfly-like wings. Their features are elven, their skin is pale with a hint of woodland green. Atomie clothing is innately magical, bright and festive while at the same time blending with woodland surroundings.\n\nAtomies have twice the hearing range of humans, and they have infravision to 90 feet. Their voices are high-pitched, almost a bee-like buzz. Atomies speak their own language and often the languages of sprites, pixies, and some broken Common. They can also speak with plants and animals.\n\n## Combat\n\nAtomies attack as 3rd-level fighters. About 20% of atomies carry tiny crossbows and spears. Atomie crossbows have a 3-foot range and inflict 1d3 points of damage. Atomie spears cause 1d4 points of damage. The remaining atomies are armed with either spears (40%) or sprite swords (40%). Atomies have the following magical abilities, usable once per round at 5th-level ability: blink, invisibility, pass plant, speak with animals, and summon insects.\n\nAtomies are surprised only on a 1; opponents suffer a -6 penalty to surprise rolls. Upon hearing an intruder, atomies hide and try to make the intruder go away, using false lights, clattering voices, and pesky, summoned insects. Repeat intruders are warned with crossbow bolts. If combat is inevitable, or the intruders are orcs, the atomies regroup and attack. Atomies with spears fly in and dive on surprised opponents (usually aiming at their posteriors). Diving attacks inflict double damage (2d4).\n\n## Habitat/Society\n\nAtomies live in the upper branches of old hardwood trees (usually oaks), one family per tree. Each family hollows out a series of tiny rooms, decorating with walnut chairs, woven pine needle rugs, acorn dishes, and the like. A network of balconies, landings, and rope bridges connects the dwellings, forming a village high above the forest floor. A typical atomie village houses 3d4×10 adults and 4d6 children.\n\nAtomies seldom bother with outsiders, even standard sprites (whom they view as tedious and too serious), but they will sometimes help a lost child. A rescued child is well cared for and entertained before being returned to the outside world.\n\nThe concept of pets is unknown, but atomies often grow mushroom “friends” in their living rooms.\n\nAtomies have loose leadership, choosing a chieftain based on storytelling and singing ability.\n\n## Ecology\n\nAtomies are herbivores and find the eating habits of their cousins repulsive. They favor nuts above fruit, and prefer honey when they can trick bees into giving them some.\n\nAtomies make a perfect, bite-sized morsels for most creatures, and sometimes fall prey to evil animals, such as worgs.\n\nAtomies view magic as a force connected with life and are fascinated by inanimate magical items. Atomies collect magical items and display them in their homes or communities. Non-magical treasures are considered clutter and are either thrown away or given to forest creatures who value such things.\n\n## Grigs\n\nGrigs are mischievous and lighthearted. They have no fear of big people and take great joy in playing tricks upon them.\n\nA grig has the head, torso, and arms of a sprite, with the wings, antennae, and legs of a cricket. They can leap great distances. Grigs have light blue skin, forest green hair, and brown hairy legs. They usually wear tunics or brightly colored vests with buttons made from tiny gems. Grigs speak atomie, brownie, pixie, sprite, and Common. They have double normal hearing range and 180-foot infravision. The origin of the grigs remains a mystery.\n\n## Combat\n\nFierce (by sprite standards), each grig carries six small darts and a sprite sword. Grigs gain a +2 bonus to attack rolls with darts. Darts and swords do normal damage when used by grigs, but only 1 point of damage when used by non-grigs.\n\nGrigs have the following spell-like abilities, usable once per round at 6th-level ability: change self, entangle, invisibility, pyrotechnics, trip, and ventriloquism. Grigs move silently in woodlands; they are surprised only on a 1, while opponents suffer a -6 penalty to surprise rolls. Some grigs throw darts, while others leap to attack, and one grig fiddler (grigs never go anywhere without a fiddle), plays a song with the same effect as Otto's irresistible dance. All non-sprites within 30 feet of the fiddler must make a successful saving throw vs. spell or dance until the grig ceases playing. Grigs can play for hours.\n\n## Habitat/Society\n\nGrigs roam the forests in small bands. They have no permanent homes but often sleep in the limbs of treants, or near unicorns (who protect grigs even unto death).\n\nGrigs are cautious but trusting. They delight in playing pranks on big people. Common ploys include stealing food, collapsing a tent, and using ventriloquism to make objects talk. Once a prank is set, the grigs sit back and watch, laughing at the unfortunate person. People who make fools of themselves are apt to be plagued by harmless jokes until they reach the forest edge. At that point, one of the grigs comes out of hiding and makes amends with a gift, either a harmless bauble such as a 1d6×100 gp gem (25%) or a precious jar of really fresh honey (75%).\n\n## Ecology\n\nGrigs live on nuts, berries and honey, like their atomie cousins."
+  },
+  "categories": [
+   "Creatures",
+   "Sprites",
+   "Monstrous Manual Creatures",
+   "Compendium Volume One Creatures",
    "Greyhawk Appendix Creatures"
   ]
  },

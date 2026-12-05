@@ -138,6 +138,286 @@
   ]
  },
  {
+  "id": "animal_ghost",
+  "name": "Animal Ghost",
+  "aliases": [
+   "Ghost, Animal, Bear",
+   "Ghost, Animal, Mountain Lion",
+   "Ghost, Animal, Stag",
+   "Ghost, Animal, Wild Boar",
+   "Ghost, Animal, Wild Horse",
+   "Ghost, Animal, Wolf"
+  ],
+  "collection": "Ravenloft",
+  "sources": [
+   {
+    "book": "Monstrous Compendium Ravenloft Appendix III: Creatures of Darkness (2153)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Bear",
+    "source": "Monstrous Compendium Ravenloft Appendix III: Creatures of Darkness (2153)",
+    "ecology": {
+     "climateTerrain": "Temperate land",
+     "frequency": "Very rare",
+     "organization": "Solitary",
+     "activityCycle": "Night",
+     "diet": "None",
+     "intelligence": "Semi- (2-4)",
+     "treasure": "R",
+     "alignment": "Lawful evil"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "0 or 8",
+      "value": null
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "5+5",
+      "value": 5
+     },
+     "thac0": {
+      "text": "15",
+      "value": 15
+     },
+     "attacks": "3",
+     "damage": "1d3/1d3/1d6",
+     "specialAttacks": "Age",
+     "specialDefenses": "Ethereal",
+     "magicResistance": "Nil",
+     "size": "L (9' tall)",
+     "morale": "Fearless (19-20)",
+     "xp": {
+      "text": "2,000",
+      "value": 2000
+     }
+    }
+   },
+   {
+    "name": "Boar, Wild",
+    "source": "Monstrous Compendium Ravenloft Appendix III: Creatures of Darkness (2153)",
+    "ecology": {
+     "climateTerrain": "Temperate land",
+     "frequency": "Very rare",
+     "organization": "Solitary",
+     "activityCycle": "Night",
+     "diet": "None",
+     "intelligence": "Semi- (2-4)",
+     "treasure": "R",
+     "alignment": "Lawful evil"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "0 or 8",
+      "value": null
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "3+3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1",
+     "damage": "3d4",
+     "specialAttacks": "Age",
+     "specialDefenses": "Ethereal",
+     "magicResistance": "Nil",
+     "size": "M (5' long)",
+     "morale": "Fearless (19-20)",
+     "xp": {
+      "text": "1,400",
+      "value": 1400
+     }
+    }
+   },
+   {
+    "name": "Horse, Wild",
+    "source": "Monstrous Compendium Ravenloft Appendix III: Creatures of Darkness (2153)",
+    "ecology": {
+     "climateTerrain": "Any nonmountainous",
+     "frequency": "Very rare",
+     "organization": "Solitary",
+     "activityCycle": "Night",
+     "diet": "None",
+     "intelligence": "Animal (1)",
+     "treasure": "R",
+     "alignment": "Lawful evil"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "0 or 8",
+      "value": null
+     },
+     "movement": "24",
+     "hitDice": {
+      "text": "2+2",
+      "value": 2
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "1d3",
+     "specialAttacks": "Age",
+     "specialDefenses": "Ethereal",
+     "magicResistance": "Nil",
+     "size": "L (8-9' long)",
+     "morale": "Fearless (19-20)",
+     "xp": {
+      "text": "975",
+      "value": 975
+     }
+    }
+   },
+   {
+    "name": "Lion, Mtn.",
+    "source": "Monstrous Compendium Ravenloft Appendix III: Creatures of Darkness (2153)",
+    "ecology": {
+     "climateTerrain": "Warm or temperate",
+     "frequency": "Very rare",
+     "organization": "Solitary",
+     "activityCycle": "Night",
+     "diet": "None",
+     "intelligence": "Semi- (2-4)",
+     "treasure": "R",
+     "alignment": "Lawful evil"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "0 or 8",
+      "value": null
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "3+1",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "3",
+     "damage": "1d3/1d3/1d6",
+     "specialAttacks": "Age",
+     "specialDefenses": "Ethereal",
+     "magicResistance": "Nil",
+     "size": "M (4-5' long)",
+     "morale": "Fearless (19-20)",
+     "xp": {
+      "text": "1,400",
+      "value": 1400
+     }
+    }
+   },
+   {
+    "name": "Stag",
+    "source": "Monstrous Compendium Ravenloft Appendix III: Creatures of Darkness (2153)",
+    "ecology": {
+     "climateTerrain": "Temperate land",
+     "frequency": "Very rare",
+     "organization": "Solitary",
+     "activityCycle": "Night",
+     "diet": "None",
+     "intelligence": "Animal (1)",
+     "treasure": "R",
+     "alignment": "Lawful evil"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "0 or 8",
+      "value": null
+     },
+     "movement": "24",
+     "hitDice": {
+      "text": "3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1 or 2",
+     "damage": "1d3/1d3 or 2d4",
+     "specialAttacks": "Age",
+     "specialDefenses": "Ethereal",
+     "magicResistance": "Nil",
+     "size": "L (8' tall)",
+     "morale": "Fearless (19-20)",
+     "xp": {
+      "text": "1,400",
+      "value": 1400
+     }
+    }
+   },
+   {
+    "name": "Wolf",
+    "source": "Monstrous Compendium Ravenloft Appendix III: Creatures of Darkness (2153)",
+    "ecology": {
+     "climateTerrain": "Non-tropical land",
+     "frequency": "Very rare",
+     "organization": "Solitary/Pack",
+     "activityCycle": "Night",
+     "diet": "None",
+     "intelligence": "Low (5-7)",
+     "treasure": "R",
+     "alignment": "Lawful evil"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "0 or 8",
+      "value": null
+     },
+     "movement": "18",
+     "hitDice": {
+      "text": "3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1",
+     "damage": "1d4+1",
+     "specialAttacks": "Age",
+     "specialDefenses": "Ethereal",
+     "magicResistance": "Nil",
+     "size": "S (3-4' long)",
+     "morale": "Fearless (19-20)",
+     "xp": {
+      "text": "1,400",
+      "value": 1400
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "Ghost animals retain the basic forms they had while living, but may show gaping wounds, look emaciated, glow with an eerie luminescence, or appear faint and transparent.",
+   "sections": {
+    "combat": "Like other ghosts, these undead animals are incorporeal. Though usually encountered only by those in a like state, the residue of their being is visible to non-ethereal creatures and is so frightening that those viewing it must immediately make a fear check. Succumbing to this fear causes the victim to temporarily lose one point of Strength, in addition to the other effects of the failed check. Priests of 5th level or paladins of 8th level are immune to this effect and all other characters of at least 7th level receive a +2 bonus to their fear checks.\n\nThose who do not retreat promptly upon encountering the ghost are likely to be attacked by it. After spending one round to assume a semicorporeal form, the animal attacks as it would have while alive. In this state, however, its claws, fangs, or other natural weapons will not harm the living. The ethereal touch of such an animal causes those hit by it to age 5-20 (5d4) years.\n\nWhile semicorporeal, a ghost animal has an Armor Class of 0 and can be struck only by silver or magical weapons. Spells cast upon the creature will affect it normally. Semicorporeal ghost animals can be turned by priests as if they were spectres and may be harmed by holy water, which does 2d4 points of damage per vial.\n\nWhen in its ethereal state, the ghost animal can only be combated by another in the Ethereal plane. If this is the case, it has an Armor Class of 8. They can be attacked by spells, but only if the caster is also ethereal.Any living thing killed by a ghost animal is drained of its life essence and is dead beyond the power of normal magic to revive. No force other than a wish can breathe life into someone slain in this manner.",
+    "habitatSociety": "In most cases, ghost animals are confined to a small area. Usually, this is place where they died, though they may haunt their former lair, or that of the person that killed them. Occasionally, the ghost animal's range extends to the territory the creature once roamed or claimed.\n\nMost animal ghosts have specific reasons for their hauntings. They are prone to seek revenge on those who ended their lives or were cruel to them. They are very dangerous, as they often do not distinguish between the specific person who slew them and an innocent traveler passing through the area.",
+    "ecology": "The fear that animal ghosts engender has nothing to do with their appearance or the fact that they are dead. The fear they cause and their ability to age a victim through touch are manifestations of their supernatural power. Bravery is not enough to protect someone from their powers.\n\nAny treasure found with a ghost animal is usually that of former victims, for the creature has no interest in such things itself."
+   },
+   "fullText": "Animal ghosts are the spirits of woodland creatures that died under some unusual circumstance. In the case of pets, they may have been killed while attempting to serve their masters. For wild beasts, it may be that they died while in a panic or other emotionally charged state. Whatever the cause of their unlife, they are doomed to roam the place of their death, haunting those who killed them of seeking to complete an unfinished task. They instinctively hate all life and have an undying hunger that can only be satisfied by drawing the essence from those still living.\n\nGhost animals retain the basic forms they had while living, but may show gaping wounds, look emaciated, glow with an eerie luminescence, or appear faint and transparent.\n\nThey still bark, growl, hiss, or make whatever other sounds they did in life, although these now have a haunting, spectral quality to them.\n\n## Combat\n\nLike other ghosts, these undead animals are incorporeal. Though usually encountered only by those in a like state, the residue of their being is visible to non-ethereal creatures and is so frightening that those viewing it must immediately make a fear check. Succumbing to this fear causes the victim to temporarily lose one point of Strength, in addition to the other effects of the failed check. Priests of 5th level or paladins of 8th level are immune to this effect and all other characters of at least 7th level receive a +2 bonus to their fear checks.\n\nThose who do not retreat promptly upon encountering the ghost are likely to be attacked by it. After spending one round to assume a semicorporeal form, the animal attacks as it would have while alive. In this state, however, its claws, fangs, or other natural weapons will not harm the living. The ethereal touch of such an animal causes those hit by it to age 5-20 (5d4) years.\n\nWhile semicorporeal, a ghost animal has an Armor Class of 0 and can be struck only by silver or magical weapons. Spells cast upon the creature will affect it normally. Semicorporeal ghost animals can be turned by priests as if they were spectres and may be harmed by holy water, which does 2d4 points of damage per vial.\n\nWhen in its ethereal state, the ghost animal can only be combated by another in the Ethereal plane. If this is the case, it has an Armor Class of 8. They can be attacked by spells, but only if the caster is also ethereal.Any living thing killed by a ghost animal is drained of its life essence and is dead beyond the power of normal magic to revive. No force other than a wish can breathe life into someone slain in this manner.\n\n## Habitat/Society\n\nIn most cases, ghost animals are confined to a small area. Usually, this is place where they died, though they may haunt their former lair, or that of the person that killed them. Occasionally, the ghost animal's range extends to the territory the creature once roamed or claimed.\n\nMost animal ghosts have specific reasons for their hauntings. They are prone to seek revenge on those who ended their lives or were cruel to them. They are very dangerous, as they often do not distinguish between the specific person who slew them and an innocent traveler passing through the area.\n\n## Ecology\n\nThe fear that animal ghosts engender has nothing to do with their appearance or the fact that they are dead. The fear they cause and their ability to age a victim through touch are manifestations of their supernatural power. Bravery is not enough to protect someone from their powers.\n\nAny treasure found with a ghost animal is usually that of former victims, for the creature has no interest in such things itself."
+  },
+  "categories": [
+   "Creatures",
+   "Ravenloft Appendix III Creatures"
+  ]
+ },
+ {
   "id": "aquatic_remnant",
   "name": "Aquatic Remnant",
   "aliases": [
@@ -3003,6 +3283,204 @@
   "categories": [
    "Creatures",
    "Ravenloft Appendix III Creatures"
+  ]
+ },
+ {
+  "id": "elemental_ravenloft",
+  "name": "Elemental (Ravenloft)",
+  "aliases": [
+   "Blood Elemental",
+   "Elemental, Ravenloft, Blood",
+   "Elemental, Ravenloft, Grave",
+   "Elemental, Ravenloft, Mist",
+   "Elemental, Ravenloft, Pyre",
+   "Grave Elemental",
+   "Mist Elemental",
+   "Pyre Elemental"
+  ],
+  "collection": "Ravenloft",
+  "sources": [
+   {
+    "book": "MC10 Monstrous Compendium Ravenloft Appendix I (2122)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Pyre",
+    "source": "MC10 Monstrous Compendium Ravenloft Appendix I (2122)",
+    "ecology": {
+     "climateTerrain": "Any Ravenloft land",
+     "frequency": "Very rare",
+     "organization": "Solitary",
+     "activityCycle": "Any",
+     "diet": "Special",
+     "intelligence": "Low (5-7)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "0",
+      "value": 0
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "8, 12, or 16",
+      "value": null
+     },
+     "thac0": {
+      "text": "8 HD: 1312 HD: 9\n16 HD: 5",
+      "value": null
+     },
+     "attacks": "1",
+     "damage": "3d8",
+     "specialAttacks": "See below",
+     "specialDefenses": "See below",
+     "magicResistance": "Nil",
+     "size": "8 HD: L (8' tall)\n12 HD: L (12' tall)\n16 HD: H (16' tall)",
+     "morale": "8 HD: Champion (15-16)\n12 HD: Champion (15-16)\n16 HD: Fanatic (17-18)",
+     "xp": {
+      "text": "8 HD: 3,000\n12 HD: 7,000\n16 HD: 11,000",
+      "value": null
+     }
+    }
+   },
+   {
+    "name": "Blood",
+    "source": "MC10 Monstrous Compendium Ravenloft Appendix I (2122)",
+    "ecology": {
+     "climateTerrain": "Any Ravenloft",
+     "frequency": "Very Rare",
+     "organization": "Solitary",
+     "activityCycle": "Any",
+     "diet": "Special",
+     "intelligence": "Low (5-7)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "0",
+      "value": 0
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "8, 12, or 16",
+      "value": null
+     },
+     "thac0": {
+      "text": "8 HD: 13\n12 HD: 9\n16 HD: 5",
+      "value": null
+     },
+     "attacks": "1",
+     "damage": "3d6",
+     "specialAttacks": "See below",
+     "specialDefenses": "See below",
+     "magicResistance": "Nil",
+     "size": "8 HD: L (8' tall)\n12 HD: L (12' tall)\n16 HD: H (16' tall)",
+     "morale": "8 HD: Champion (15-16)\n12 HD: Champion (15-16)\n16 HD: Fanatic (17-18)",
+     "xp": {
+      "text": "8 HD: 3,000\n12 HD: 7,000\n16 HD: 11,000",
+      "value": null
+     }
+    }
+   },
+   {
+    "name": "Mist",
+    "source": "MC10 Monstrous Compendium Ravenloft Appendix I (2122)",
+    "ecology": {
+     "climateTerrain": "Any Ravenloft",
+     "frequency": "Very rare",
+     "organization": "Solitary",
+     "activityCycle": "Any",
+     "diet": "Special",
+     "intelligence": "Low (5-7)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "0",
+      "value": 0
+     },
+     "movement": "Fl 36 (A)",
+     "hitDice": {
+      "text": "8, 12, or 16",
+      "value": null
+     },
+     "thac0": {
+      "text": "8 HD: 13\n12 HD: 9\n16 HD: 5",
+      "value": null
+     },
+     "attacks": "1",
+     "damage": "2-20 (2d10)",
+     "specialAttacks": "Infuse evil",
+     "specialDefenses": "See below",
+     "magicResistance": "Nil",
+     "size": "8 HD: L (8' tall)\n12 HD: L (12' tall)\n16 HD: H (16' tall)",
+     "morale": "8 HD: Champion (15-16)\n12 HD: Champion (15-16)\n16 HD: Fanatic (17-18)",
+     "xp": {
+      "text": "8 HD: 4,000\n12 HD: 8,000\n16 HD: 12,000",
+      "value": null
+     }
+    }
+   },
+   {
+    "name": "Grave",
+    "source": "MC10 Monstrous Compendium Ravenloft Appendix I (2122)",
+    "ecology": {
+     "climateTerrain": "Any Ravenloft Graveyard",
+     "frequency": "Very rare",
+     "organization": "Solitary",
+     "activityCycle": "Any",
+     "diet": "Special",
+     "intelligence": "Low (5-7)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "0",
+      "value": 0
+     },
+     "movement": "6",
+     "hitDice": {
+      "text": "8, 12, or 16",
+      "value": null
+     },
+     "thac0": {
+      "text": "8 HD: 13\n12 HD: 9\n16 HD: 5",
+      "value": null
+     },
+     "attacks": "1",
+     "damage": "4-40 (4d10)",
+     "specialAttacks": "Sink",
+     "specialDefenses": "See below",
+     "magicResistance": "Nil",
+     "size": "8 HD: L (8' tall)\n12 HD: L (12' tall)\n16 HD: H (16' tall)",
+     "morale": "8 HD: Champion (15-16)\n12 HD: Champion (15-16)\n16 HD: Fanatic (17-18)",
+     "xp": {
+      "text": "8 HD: 3,000\n12 HD: 7,000\n16 HD: 11,000",
+      "value": null
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "The wild and dancing pyre elemental is drawn from the flames of a funeral pyre or some large burning associated with a burial rite.",
+   "sections": {
+    "combat": "A pyre elemental attacks those it encounters with unmatched savagery, taking delight in the destruction and death it causes. Anyone who is struck by one of the lashing streams of fire that it wields whip-like in combat suffers 3d8 points of damage. Their armor (including shields and magical items of protection) must make saving throws vs. magical fire. Suits of armor that fail their saves have their armor class reduced in effectiveness one step. Thus, a suit of brigandine armor that fails its saving throw is reduced from AC 6 to AC 7. Shields and magical devices that improve the wearer's armor class which fail their saves are destroyed."
+   },
+   "fullText": "## Pyre Elemental\n\nThe wild and dancing pyre elemental is drawn from the flames of a funeral pyre or some large burning associated with a burial rite.\n\nA pyre elemental appears as a slender column of intense flame with tendrils of fire licking away from it like the waving arms of a dancer.\n\n## Combat\n\nA pyre elemental attacks those it encounters with unmatched savagery, taking delight in the destruction and death it causes. Anyone who is struck by one of the lashing streams of fire that it wields whip-like in combat suffers 3d8 points of damage. Their armor (including shields and magical items of protection) must make saving throws vs. magical fire. Suits of armor that fail their saves have their armor class reduced in effectiveness one step. Thus, a suit of brigandine armor that fails its saving throw is reduced from AC 6 to AC 7. Shields and magical devices that improve the wearer's armor class which fail their saves are destroyed.\n\n## Blood Elemental\n\nA blood elemental can be called forth only from a large quantity of blood or from water drawn from the lungs of drowned men. Because of the difficulty in obtaining these materials, they are the rarest of the Ravenloft elementals.\n\nBlood elementals appear as roughly humanoid creatures composed entirely of blood. They leave a trail of drying blood on the ground behind them and fill the air around them with the smells of salt and iron. A pair of fluid tentacles whip about the creature and allow it to manipulate objects and attack enemies.\n\n## Combat\n\nA blood elemental will attack in one of two ways. The first, and most common means of attack is a blow from one of its tentacles. Each such strike inflicts 3d6 points of damage. Further, the victim of such an attack must make a saving throw versus spells or have a portion of his own blood drawn forth from his body and added to that of the elemental. The amount of blood lost in this way is equal to the damage done by the initial blow. Thus, an attack that inflicts 12 points of damage is followed by a potential blood drain that inflicts an additional 12 points of damage. Hit points lost to the blood drain are added directly to the elemental's own hit point total (to a maximum of 8 hit points per Hit Die). When striking at a target that has no blood of its own (a golem, say), the blood elemental cannot employ its blood drain attack and suffers a -2 penalty per die on all damage rolls (to a minimum of 1 point per die).\n\nIn any round that the elemental chooses not to attack, it may attempt to smother an opponent. To do so, the elemental makes a normal attack roll to hurl itself onto the target of the attack. If it succeeds, the victim of the attack must make a saving throw versus death or find that the elemental has filled his nose, mouth, and lungs with blood. The victim of this attack has a very good chance of drowning (as described in the AD&D; Player's Handbook). On the next round, the elemental is free to move away from this victim and attack another character, leaving the first target for dead. Attacks on the elemental while it is smothering do full damage to the elemental and half damage to the victim (who is unable to lash out at the elemental while being smothered).\n\nCuriously, although they are a variant on water elementals, blood elementals are unable to enter or cross open water. If forced into such a situation, they begin to dissipate – suffering 1d10 points of damage per round-until such time as they break contact with the water.\n\n## Mist Elemental\n\nA mist elemental is a relative of the traditional air elemental who has been formed from the essences of the Ravenloft Mists themselves. Once conjured, the mist elemental appears as a drifting cloud of white vapor that looks like nothing more than a patch of fog. Because of this, a mist elemental that is moving about in a region of fog or mist is treated as if it were invisible.\n\n## Combat\n\nWhen a mist elemental chooses to attack, it does so with its chilling, evil touch. Moving with a speed one would never expect from a being that seems to drift about at the mercy of the wind, the elemental moves toward (and then through) its target. In so doing, the creature has the ability to employ one of two attack modes. The first is a simple, straight-forward attack that inflicts 2d20 points of damage from the creature's chilling presence.\n\nIn lieu of inflicting damage, however, the mist elemental may seek to infuse evil into the victim. When it does so, the creature seems to enter the body of the victim and then pass on through it without harm. However, anyone subject to such an attack must save vs. spells or have their alignment shifted to chaotic evil. In addition, a character who has been infused is also charmed by the elemental and will not act against it. The elemental may not infuse evil twice in a row. That is, it may not infuse evil again until after it attacks and attempts to inflict damage. This attack may be against the same character or another one. All of the normal penalties associated with an involuntary alignment change are in effect following an attack by a mist elemental. In order to regain their original alignment and break the charm upon them, infused characters must receive a remove curse spell cast by an individual of their true alignment.\n\n## Grave Elemental\n\nThe grave elemental is a variant earth elemental that is drawn from the soil of a graveyard or similar resting place of the dead. It appears as a towering, man-shaped mass of earth with bones and the shattered remnants of coffins protruding from it.\n\n## Combat\n\nA grave elemental cannot travel through water, but can move effortlessly through earth and stone. It often uses the latter ability to allow it to lurk beneath the surface of the ground while would-be victims draw near. When they are right above it, it explodes upward and attacks, imposing a -4 penalty on all surprise rolls made by its adversaries.\n\nWhen grave elementals engage in combat, their preferred means of attack is simply a blow from their mighty fists. The damage they inflict with such an attack is dependant on their size, with 8 HD elementals delivering 4d8 points of damage, 12 HD elementals delivering 4d10 points of damage, and the massive 16 HD elementals inflicting a crushing 4d12 points of damage. Grave elementals are less effective when striking at targets who are sir- or waterborne. Obviously, they cannot employ their sink power (see below) against such creatures and any physical damage they inflict on them is reduced by 2 points per die (to a minimum of 1 point per die).\n\nIn lieu of attacking with brute force, they may employ a magical power that functions as the sink spell of a wizard whose level is equal to their Hit Dice. They may cast this spell but once per hour and may only use it against creatures or objects standing on an earth or stone surface. Although this is an innate power and has no casting time or components, the elemental is unable to undertake any other action in the round that it attempts to sink an opponent.\n\nGrave elementals share the earth elemental's ability to lash out at buildings with earthen or stone foundations. Their attacks against such structures can be devastating and are far more effective than those made by other creatures of similar power due to the elemental's affinity for the building materials used."
+  },
+  "categories": [
+   "Creatures",
+   "Ravenloft Appendix I Creatures"
   ]
  },
  {
@@ -6144,6 +6622,167 @@
   ]
  },
  {
+  "id": "insectoid_exoskeleton",
+  "name": "Insectoid (Exoskeleton)",
+  "aliases": [
+   "Exoskeleton, Giant Ant",
+   "Exoskeleton, Giant Tick",
+   "Exoskeleton, Stag Beetle",
+   "Insectoid",
+   "Insectoid Skeletons, Giant Ant",
+   "Insectoid Skeletons, Giant Tick",
+   "Insectoid Skeletons, Stag Beetle",
+   "Skeleton, Insectoid, Giant Ant",
+   "Skeleton, Insectoid, Giant Tick",
+   "Skeleton, Insectoid, Stag Beetle"
+  ],
+  "collection": "Ravenloft",
+  "sources": [
+   {
+    "book": "Monstrous Compendium Ravenloft Appendix III: Creatures of Darkness (2153)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Giant Ant",
+    "source": "Monstrous Compendium Ravenloft Appendix III: Creatures of Darkness (2153)",
+    "ecology": {
+     "climateTerrain": "Ravenloft",
+     "frequency": "Rare",
+     "organization": "Band",
+     "activityCycle": "Any",
+     "diet": "None",
+     "intelligence": "Non- (0)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "2d6",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "18",
+     "hitDice": {
+      "text": "2",
+      "value": 2
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "1d6",
+     "specialAttacks": "Nil",
+     "specialDefenses": "See below",
+     "magicResistance": "Nil",
+     "size": "M (3' long)",
+     "morale": "Fearless (19-20)",
+     "xp": {
+      "text": "120",
+      "value": 120
+     }
+    }
+   },
+   {
+    "name": "Giant Tick",
+    "source": "Monstrous Compendium Ravenloft Appendix III: Creatures of Darkness (2153)",
+    "ecology": {
+     "climateTerrain": "Ravenloft",
+     "frequency": "Rare",
+     "organization": "Solitary",
+     "activityCycle": "Any",
+     "diet": "None",
+     "intelligence": "Non- (0)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "4",
+      "value": 4
+     },
+     "movement": "3",
+     "hitDice": {
+      "text": "4",
+      "value": 4
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1",
+     "damage": "1d6",
+     "specialAttacks": "See below",
+     "specialDefenses": "See below",
+     "magicResistance": "Nil",
+     "size": "M (6' long)",
+     "morale": "Fearless (19-20)",
+     "xp": {
+      "text": "650",
+      "value": 650
+     }
+    }
+   },
+   {
+    "name": "Stag Beetle",
+    "source": "Monstrous Compendium Ravenloft Appendix III: Creatures of Darkness (2153)",
+    "ecology": {
+     "climateTerrain": "Ravenloft",
+     "frequency": "Rare",
+     "organization": "Solitary",
+     "activityCycle": "Any",
+     "diet": "None",
+     "intelligence": "Non- (0)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "3",
+      "value": 3
+     },
+     "movement": "6",
+     "hitDice": {
+      "text": "7",
+      "value": 7
+     },
+     "thac0": {
+      "text": "13",
+      "value": 13
+     },
+     "attacks": "3",
+     "damage": "4d4/1d10 (×2) or 2d10",
+     "specialAttacks": "Charge",
+     "specialDefenses": "See below",
+     "magicResistance": "Nil",
+     "size": "L (10' long)",
+     "morale": "Fearless (19-20)",
+     "xp": {
+      "text": "1,400",
+      "value": 1400
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "Insectoid skeletons are, from a distance, easy to mistake for their still-living brethren. However, upon closer examination it quickly becomes obvious that these creatures are no longer living.",
+   "sections": {
+    "combat": "Most insectoid skeletons retain the physical attacks they had while living. The exception to this is that they do not retain any venom or poison they might have had in life, although a stinger could still do piercing damage.\n\nThere are many different types of insectoid skeletons. All such skeletons are immune to the effects of sleep, charm, hold, and fear spells, as well as all cold-based attacks. Edged and piercing weapons do only half damage to them, since they no longer have vital organs to pierce or blood to spill.",
+    "habitatSociety": "These undead insects have no true habitat or society. They are only capable of understanding the simplest of orders and are thus normally employed as guards, advance warriors, or as tireless excavators, pack animals, and the like.",
+    "ecology": "Insectoid skeletons are created with the use of a special version of the animate dead spell. It is believed that this spell was created by a drew necromancer, but the truth of that supposition is unknown."
+   },
+   "fullText": "These nightmarish automatons are the animated exoskeletons of dead insects. Evil priests and wizards, bent on manipulating nature for their own nefarious purposes, create these chitinous monstrosities with animate dead spells in a process almost identical to that used in the creation of normal skeletons.\n\nInsectoid skeletons are, from a distance, easy to mistake for their still-living brethren. However, upon closer examination it quickly becomes obvious that these creatures are no longer living. As a rule, their eyes and bellies are missing, and their exoskeletons are often chipped or cracked in several places. Most insectoid skeletons make harsh clicking and grinding sounds when they move.\n\nInsectoid skeletons cannot speak or comprehend spoken languages. Simple orders from their master, however, are instantly understood and obeyed.\n\n## Combat\n\nMost insectoid skeletons retain the physical attacks they had while living. The exception to this is that they do not retain any venom or poison they might have had in life, although a stinger could still do piercing damage.\n\nThere are many different types of insectoid skeletons. All such skeletons are immune to the effects of sleep, charm, hold, and fear spells, as well as all cold-based attacks. Edged and piercing weapons do only half damage to them, since they no longer have vital organs to pierce or blood to spill.\n\n## Habitat/Society\n\nThese undead insects have no true habitat or society. They are only capable of understanding the simplest of orders and are thus normally employed as guards, advance warriors, or as tireless excavators, pack animals, and the like.\n\n## Ecology\n\nInsectoid skeletons are created with the use of a special version of the animate dead spell. It is believed that this spell was created by a drew necromancer, but the truth of that supposition is unknown.\n\n## Giant Ant\n\nSkeletal giant ants are always animated in groups. Such groups of undead ants most commonly attack by swarming their victims, with no fewer than three ants attacking a single creature. In combat these monsters attack with their mandibles, doing 1-6 points of damage per attack.\n\n## Giant Tick\n\nThe carapace of a giant tick skeleton is unique among the undead exoskeletons in that it is still capable of storing fluid within its chitinous form. Such creatures attack their victim with their mandibles, digging into the unfortunate's flesh and draining his blood at a rate of 1d6 hit points per round.\n\nOnce a tick has successfully hit, it can automatically drain blood from its victim, doing an additional 1d6 points of damage each round. Unlike living ticks, the skeletal tick can drain more than its own hit points worth of blood. Indeed, as the vital fluid merely pours out of the creature and onto the ground once it has filled the carapace, there is no limit to the “appetite” of this foul thing. Fortunately, this creature does not transmit the diseases its living counterparts do.\n\nFor every 10 points of blood within its carapace, a skeletal tick may spit a stream of blood up to 10 yards. If the tick hits its target the target must make a saving throw vs. paralysis or be blinded for 2-8 (2d4) rounds.\n\n## Stag Beetle\n\nThe undead stag beetle attacks with its pair of 8-foot-long horns and its hideous mandibles, doing 1d10, 1d10 and 4d4 points of damage respectively. If the monster can get up a running charge of at least 25 feet it does an additional 2d10 points of damage as it tramples its opponent."
+  },
+  "categories": [
+   "Creatures",
+   "Ravenloft Appendix III Creatures"
+  ]
+ },
+ {
   "id": "ivory_figurine",
   "name": "Ivory Figurine",
   "aliases": [
@@ -6766,6 +7405,244 @@
   "categories": [
    "NPCs",
    "Ravenloft Appendix II NPCs"
+  ]
+ },
+ {
+  "id": "living_tatoo",
+  "name": "Living Tatoo",
+  "aliases": [
+   "Living Tattoo, Dark Man",
+   "Living Tattoo, Living Spear",
+   "Living Tattoo, Panther",
+   "Living Tattoo, Raven",
+   "Living Tattoo, Winged Snake"
+  ],
+  "collection": "Ravenloft",
+  "sources": [
+   {
+    "book": "Monstrous Compendium Ravenloft Appendix III: Creatures of Darkness (2153)",
+    "page": null
+   }
+  ],
+  "variants": [
+   {
+    "name": "Dark Man",
+    "source": "Monstrous Compendium Ravenloft Appendix III: Creatures of Darkness (2153)",
+    "ecology": {
+     "climateTerrain": "Nightmare Lands",
+     "frequency": "Very rare",
+     "organization": "Bonded",
+     "activityCycle": "Any",
+     "diet": "Nil",
+     "intelligence": "Low (5-7)",
+     "treasure": "Nil",
+     "alignment": "Chaotic neutral"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "7",
+      "value": 7
+     },
+     "movement": "12",
+     "hitDice": {
+      "text": "3+3",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1",
+     "damage": "2-5",
+     "specialAttacks": "Strength drain",
+     "specialDefenses": "+1 or better;spell immunity",
+     "magicResistance": "Nil",
+     "size": "M (6')",
+     "morale": "Steady (11-12)",
+     "xp": {
+      "text": "420",
+      "value": 420
+     }
+    }
+   },
+   {
+    "name": "Living Spear",
+    "source": "Monstrous Compendium Ravenloft Appendix III: Creatures of Darkness (2153)",
+    "ecology": {
+     "climateTerrain": "Nightmare Lands",
+     "frequency": "Rare",
+     "organization": "Bonded",
+     "activityCycle": "Any",
+     "diet": "Nil",
+     "intelligence": "Animal (1)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1-2",
+     "armorClass": {
+      "text": "1",
+      "value": 1
+     },
+     "movement": "Nil",
+     "hitDice": {
+      "text": "2+2",
+      "value": 2
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "2-7 (1d6+1)",
+     "specialAttacks": "Poison",
+     "specialDefenses": "+1 or better;\nspell immunity",
+     "magicResistance": "Nil",
+     "size": "M (4-5')",
+     "morale": "Steady (11-12)",
+     "xp": {
+      "text": "420",
+      "value": 420
+     }
+    }
+   },
+   {
+    "name": "Panther",
+    "source": "Monstrous Compendium Ravenloft Appendix III: Creatures of Darkness (2153)",
+    "ecology": {
+     "climateTerrain": "Nightmare Lands",
+     "frequency": "Rare",
+     "organization": "Bonded",
+     "activityCycle": "Any",
+     "diet": "Nil",
+     "intelligence": "Semi- (2-4)",
+     "treasure": "Nil",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "15",
+     "hitDice": {
+      "text": "3+2",
+      "value": 3
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "3",
+     "damage": "1-3/1-3/1-8",
+     "specialAttacks": "Surprise, rear claw rake",
+     "specialDefenses": "+1 or better,\nsurprised on 1",
+     "magicResistance": "Nil",
+     "size": "M (5-6')",
+     "morale": "Steady (11-12)",
+     "xp": {
+      "text": "270",
+      "value": 270
+     }
+    }
+   },
+   {
+    "name": "Raven",
+    "source": "Monstrous Compendium Ravenloft Appendix III: Creatures of Darkness (2153)",
+    "ecology": {
+     "climateTerrain": "Nightmare Lands",
+     "frequency": "Rare",
+     "organization": "Bonded",
+     "activityCycle": "Any",
+     "diet": "Nil",
+     "intelligence": "Very (11-12)",
+     "treasure": "Nil",
+     "alignment": "Neutral good"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "6",
+      "value": 6
+     },
+     "movement": "1, Fl 36 (B)",
+     "hitDice": {
+      "text": "2+2",
+      "value": 2
+     },
+     "thac0": {
+      "text": "19",
+      "value": 19
+     },
+     "attacks": "1",
+     "damage": "3-6 (1d4+2)",
+     "specialAttacks": "Detect lie",
+     "specialDefenses": "+1 or better,\nresist illusions",
+     "magicResistance": "Nil",
+     "size": "S (3')",
+     "morale": "Elite (13-14)",
+     "xp": {
+      "text": "420",
+      "value": 420
+     }
+    }
+   },
+   {
+    "name": "Winged Snake",
+    "source": "Monstrous Compendium Ravenloft Appendix III: Creatures of Darkness (2153)",
+    "ecology": {
+     "climateTerrain": "Nightmare Lands",
+     "frequency": "Very Rare",
+     "organization": "Bonded",
+     "activityCycle": "Any",
+     "diet": "Nil",
+     "intelligence": "Average (8-10)",
+     "treasure": "Feathers",
+     "alignment": "Neutral"
+    },
+    "combat": {
+     "numberAppearing": "1",
+     "armorClass": {
+      "text": "5",
+      "value": 5
+     },
+     "movement": "12, Fl 18 (B)",
+     "hitDice": {
+      "text": "4+4",
+      "value": 4
+     },
+     "thac0": {
+      "text": "17",
+      "value": 17
+     },
+     "attacks": "1",
+     "damage": "1-4",
+     "specialAttacks": "Poison, spark shower",
+     "specialDefenses": "+1 or better,\nresist electricity",
+     "magicResistance": "Nil",
+     "size": "M (4-5')",
+     "morale": "Elite (13-14)",
+     "xp": {
+      "text": "975",
+      "value": 975
+     }
+    }
+   }
+  ],
+  "description": {
+   "summary": "Living tattoos come in many varieties, but the powers of the creature and the role that it is to play in its owner's life are always reflected in the shape of the tattoo.",
+   "sections": {
+    "combat": "A living tattoo will always work with its bearer. aiding the character to the best of its ability and even fighting to the death if necessary. Because the tattoo is a free-willed creature, it is responsive to the wishes and commands of its master, but not under any magical obligation to obey them.\n\nA living tattoo can separate from its bearer at will, becoming a distinct, three-dimensional physical being. A living tattoo can only use its abilities when in full physical form.\n\nThe exact nature of a living tattoo's combat abilities vary with the design of the creature. Exact details on some of the more common types are provided at the conclusion of this entry.\n\nNo matter what form they take, living tattoos can only be hit by magical weapons of +1 or better enchantment.\n\nOnce bonded to a living tattoo, the character's life force is fundamentally tied to the spirit's. If the tattoo dies the character must make a system shock check or perish as well from the terrible psychic shock of his spirit-companion's death.\n\nWhen a living tattoo loses hit points a character can will the creature one of his own. This process, however, is irreversible. Once the character gives up a hit point it is lost to him forever. Such a sacrifice irnmediately raises the living tattoo to full hit points. Note that this process does not grant the living tattoo an additional permanent hit point.",
+    "habitatSociety": "The living tattoo is utterly bonded to its bearer. It cares nothing for other people or beings except to note how such individuals and beings affect its partner.\n\nOnly the shamans of the Abber nomads know the secret of calling and bonding living tattoos. No Abber nomad has ever told the secret of this process to an outsider, although these shamans can occasionally be persuaded to bond one of the spirit beings to an outsider. Normally, the outsider must perform some service for the Abber nomads in order to earn such an honor.\n\nThe form a living tattoo can take is limited only by the creative and artistic skills of the shaman who designs it. The role the living tattoo is meant to play in the life of its bearer often determines the design. A hunting companion may not make a good guardian, while a guardian may not serve well as an advisor.\n\nThe Abber nomads view the bearing of a living tattoo as both an honor and a responsibility.\n\nOnce the design has been determined the shaman carefully cuts into the skin of his subject with an ink filled thorn or sharpened bone. The process is painful and laborious and the larger tattoos can take up to twelve hours to create. Once the design is complete the subject joins the shaman on the shifting plains of the Nightmare Lands. There the two call to the spirits, importuning one to take up residence in the tattoo. During such prayers the character promises to value the spirit's life as he does his own.\n\nThe character's entreaty will be answered within one day or not at all. The character must make either an Ability check on either his Wisdom or a Strength, whichever is higher. If this is successful a spirit answers the character's summons and takes up residence in the tattoo. Failure indicates no spirit has answered the call; although the character will always have the tattoo, it will never house a spirit.\n\nThere is a 5% chance that an evil spirit will enter the tattoo. This spirit has all the abilities of a normal living tattoo, however it will betray its bearer at the first opportunity. Such tattoos are not truly bonded to their bearers and are merely freed upon the bearer's demise. The DM should make a separate, secret roll to determine if the spirit entering the tattoo is of this type.",
+    "ecology": "A living tattoo can spend up to one month detached from its bearer. The tattoo will fade away and die if it refrains away any longer. as the spirit-being requires contact with its bearer's spiritual essence in order to survive. This contact is the only food a living tattoo requires.\n\nWhenever a living tattoo is away from its bearer the only sign of the tattoo's presence is a slight tracing of scars that form the outline of the tattoo. Should the bearer survive the death of a tattoo, the entire area of the tattoo blackens and burns, leaving an angry red scar in its place."
+   },
+   "fullText": "One of the most worthy and stalwart companions found in the Land of the Mists, a living tattoo is actually a spirit convinced to leave the swirling chaos of the Nightmare Lands for a more stable existence in the mystically prepared shelter of a magical tattoo. Only the Abber nomads have mastered the process by which these spirits are lured and captured.\n\nLiving tattoos come in many varieties, but the powers of the creature and the role that it is to play in its owner's life are always reflected in the shape of the tattoo. For example, a hunter who desires a tattoo that will help him track prey might have one fashioned in the image of a wolf or keen-sighted eagle.\n\nEven while separated, both the bearer and the tattoo are instantly aware of each other's thoughts and feelings and can act almost as one in battle. If either bearer or tattoo is wounded, the other feels the pain as well. The tattoo is able to communicate in whatever way a natural creature of its type would and also has mastery of the languages that its bearer speaks.\n\n## Combat\n\nA living tattoo will always work with its bearer. aiding the character to the best of its ability and even fighting to the death if necessary. Because the tattoo is a free-willed creature, it is responsive to the wishes and commands of its master, but not under any magical obligation to obey them.\n\nA living tattoo can separate from its bearer at will, becoming a distinct, three-dimensional physical being. A living tattoo can only use its abilities when in full physical form.\n\nThe exact nature of a living tattoo's combat abilities vary with the design of the creature. Exact details on some of the more common types are provided at the conclusion of this entry.\n\nNo matter what form they take, living tattoos can only be hit by magical weapons of +1 or better enchantment.\n\nOnce bonded to a living tattoo, the character's life force is fundamentally tied to the spirit's. If the tattoo dies the character must make a system shock check or perish as well from the terrible psychic shock of his spirit-companion's death.\n\nWhen a living tattoo loses hit points a character can will the creature one of his own. This process, however, is irreversible. Once the character gives up a hit point it is lost to him forever. Such a sacrifice irnmediately raises the living tattoo to full hit points. Note that this process does not grant the living tattoo an additional permanent hit point.\n\n## Habitat/Society\n\nThe living tattoo is utterly bonded to its bearer. It cares nothing for other people or beings except to note how such individuals and beings affect its partner.\n\nOnly the shamans of the Abber nomads know the secret of calling and bonding living tattoos. No Abber nomad has ever told the secret of this process to an outsider, although these shamans can occasionally be persuaded to bond one of the spirit beings to an outsider. Normally, the outsider must perform some service for the Abber nomads in order to earn such an honor.\n\nThe form a living tattoo can take is limited only by the creative and artistic skills of the shaman who designs it. The role the living tattoo is meant to play in the life of its bearer often determines the design. A hunting companion may not make a good guardian, while a guardian may not serve well as an advisor.\n\nThe Abber nomads view the bearing of a living tattoo as both an honor and a responsibility.\n\nOnce the design has been determined the shaman carefully cuts into the skin of his subject with an ink filled thorn or sharpened bone. The process is painful and laborious and the larger tattoos can take up to twelve hours to create. Once the design is complete the subject joins the shaman on the shifting plains of the Nightmare Lands. There the two call to the spirits, importuning one to take up residence in the tattoo. During such prayers the character promises to value the spirit's life as he does his own.\n\nThe character's entreaty will be answered within one day or not at all. The character must make either an Ability check on either his Wisdom or a Strength, whichever is higher. If this is successful a spirit answers the character's summons and takes up residence in the tattoo. Failure indicates no spirit has answered the call; although the character will always have the tattoo, it will never house a spirit.\n\nThere is a 5% chance that an evil spirit will enter the tattoo. This spirit has all the abilities of a normal living tattoo, however it will betray its bearer at the first opportunity. Such tattoos are not truly bonded to their bearers and are merely freed upon the bearer's demise. The DM should make a separate, secret roll to determine if the spirit entering the tattoo is of this type.\n\n## Ecology\n\nA living tattoo can spend up to one month detached from its bearer. The tattoo will fade away and die if it refrains away any longer. as the spirit-being requires contact with its bearer's spiritual essence in order to survive. This contact is the only food a living tattoo requires.\n\nWhenever a living tattoo is away from its bearer the only sign of the tattoo's presence is a slight tracing of scars that form the outline of the tattoo. Should the bearer survive the death of a tattoo, the entire area of the tattoo blackens and burns, leaving an angry red scar in its place.\n\n## Dark Man\n\nThe dark man is almost identical in powers, appearance and abilities to a shadow. It is not evil, however, reflecting only the outward aspects of a true shadow and not its spiritual depravity.\n\nThe physical tattoo of a dark man is designed by pricking a series of gray and black dyes into the subject's skin. The tattoo covers the bearer's entire back, from the crown of his head to the backs of his heels. Many bearers of this tattoo keep the back of their head shaved out of respect for their companion spirit.\n\nExcept in bright light, the dark man is 70% undetectable due to its shadowy appearance. The dark man most often attacks from behind, attempting to grab its opponent and drain his strength. Every time the dark man scores a successful hit it does 1d4+1 points of damage and drains 1 point of strength. The dark man is immune to sleep, charm, and hold spells.\n\n## Living Spear\n\nThe physical tattoo of a living spear is normally drawn across either the bearer's back or chest. It is possible for a character to bear two living spears, although this is a rare honor accorded to only the noblest of warriors or huntsmen.\n\nAlthough living spears can be thrown in battle, they prefer to remain in the hands of their bearer. Living spears enjoy battle greatly. A living spear does 1d6-1 points of damage per hit. In addition, three times per day the spear can excrete a small amount of poison. Anyone hit by a poisoned spear must make a saving throw vs. poison. Anyone failing this roll suffers a -2 penalty on all attack rolls and saving throws for the next 2d6 rounds as his body is wracked with pain. Living spears are immune to all mind-affecting spells.\n\n## Panther\n\nThis tattoo is normally drawn across the bearer's back, with the front paws of the panther draped across the bearer's shoulders and its tail trailing around the bearer's waist. The panther is most often considered a hunting spirit.\n\nIn battle, the panther attacks as a normal great cat, using its claws and sharp teeth, doing 1d3, 1d3, and 1d8 points of damage respectively. If both its forepaws hit the panther can rake with its two rear claws doing another 1d4 points of damage each. Panthers are alert creatures who can only be surprised on a 1.\n\nMore than other tattoos, panthers prefer to remain physically separate from their bearer. This is due to their desire to guard their bearer. Panthers trust no other living being save their bearer.\n\n## Raven\n\nThe raven tattoo is always drawn across the bearer's chest, with one wing swooping across the lower part of his face. This positioning represents the wisdom of head and heart the raven brings the bearer. The raven can detect lie at will and is ever-vigilant in protecting its bearers from the falsehoods of others.\n\nThe raven is a knowledge-spirit, yet it will fight to protect itself and its bearer. The raven attacks with its sharp beak doing 1d4+2 points of damage.\n\nThe raven-spirit is immune to illusionary magic of all kinds. The bond between the living tattoo and its bearer conveys this immunity to the bearer as long as the raven can witness the illusion, and thus see through it.\n\n## Winged Snake\n\nThe winged snake is a beautiful, multi-colored tattoo that normally is placed along the bearer's back with the snake wrapping around one arm or leg.\n\nIn battle the winged snake receives a -3 bonus to its initiative due to its speed. The poisonous bite of a tattoo-snake does 1d4 points of damage. The next round its acidic poison does an additional 1-8 points of damage to its foe. The winged serpent can also attack with its breath weapon, a small shower of burning sparks. The sparks do 2d4 points of damage to anyone within ten feet of the serpent. The winged serpent can use this attack only once per turn. Winged snakes are immune to electrical attacks."
+  },
+  "categories": [
+   "Creatures",
+   "Ravenloft Appendix III Creatures"
   ]
  },
  {

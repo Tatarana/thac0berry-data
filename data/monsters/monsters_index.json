@@ -390,6 +390,21 @@
   "file": "monsters_other_campaigns_magazines.json"
  },
  {
+  "id": "ahmoras",
+  "name": "Ahmoras",
+  "collection": "Other Campaigns / Magazines",
+  "variants": 2,
+  "climateTerrain": null,
+  "frequency": null,
+  "hitDice": "20",
+  "hitDiceMin": 16,
+  "hitDiceMax": 20,
+  "xpMin": 21000,
+  "xpMax": 23000,
+  "summary": "Ahmoras the dragon was one of Takhisis's finest if most erratic servants.",
+  "file": "monsters_other_campaigns_magazines.json"
+ },
+ {
   "id": "ahuizotl",
   "name": "Ahuizotl",
   "collection": "Other Campaigns / Magazines",
@@ -973,6 +988,51 @@
   "xpMax": 270,
   "summary": "Anguiliians (AN-gwill-ee-anz) resemble a cross between a human and an eel. They have sinuous bodies about 6 feet long, the upper section of which bears two fleshy appendages tipped with bony pincers.",
   "file": "monsters_other_campaigns_magazines.json"
+ },
+ {
+  "id": "animal_cenozoic",
+  "name": "Animal (Cenozoic)",
+  "collection": "Other Campaigns / Magazines",
+  "variants": 10,
+  "climateTerrain": "Savannah",
+  "frequency": "Uncommon",
+  "hitDice": "8",
+  "hitDiceMin": 5,
+  "hitDiceMax": 15,
+  "xpMin": 175,
+  "xpMax": 2000,
+  "summary": "The mammals' greatest asset is their flexibility. In time, they went far beyond the reptiles' capabilities and entered new environments, such as the high mountains and polar regions.",
+  "file": "monsters_other_campaigns_magazines.json"
+ },
+ {
+  "id": "animal_pleistocene",
+  "name": "Animal (Pleistocene)",
+  "collection": "MC Annuals",
+  "variants": 7,
+  "climateTerrain": "Plains",
+  "frequency": "Uncommon",
+  "hitDice": "3",
+  "hitDiceMin": 3,
+  "hitDiceMax": 14,
+  "xpMin": 65,
+  "xpMax": 8000,
+  "summary": "Axebeaks are flightless, carnivorous birds that stand four feet tall at the shoulder. Axebeak markings resemble those of an ostrich.",
+  "file": "monsters_mc_annuals.json"
+ },
+ {
+  "id": "animal_ghost",
+  "name": "Animal Ghost",
+  "collection": "Ravenloft",
+  "variants": 6,
+  "climateTerrain": "Temperate land",
+  "frequency": "Very rare",
+  "hitDice": "5+5",
+  "hitDiceMin": 2,
+  "hitDiceMax": 5,
+  "xpMin": 975,
+  "xpMax": 2000,
+  "summary": "Ghost animals retain the basic forms they had while living, but may show gaping wounds, look emaciated, glow with an eerie luminescence, or appear faint and transparent.",
+  "file": "monsters_ravenloft.json"
  },
  {
   "id": "animal_lord",
@@ -1573,6 +1633,51 @@
   "xpMax": 9000,
   "summary": "Archliches are a very rare form of undead. They are transformed human spellcasters of good alignment who have deliberately and carefully accomplished their Own transformation into undeath.",
   "file": "monsters_other_campaigns_magazines.json"
+ },
+ {
+  "id": "archomental_evil",
+  "name": "Archomental (Evil)",
+  "collection": "Planescape",
+  "variants": 5,
+  "climateTerrain": "Plane of Fire",
+  "frequency": "Unique",
+  "hitDice": "90 hp",
+  "hitDiceMin": null,
+  "hitDiceMax": null,
+  "xpMin": 25000,
+  "xpMax": 28000,
+  "summary": "Fact is, some folks refer to the archomentals as the Princes of Elemental Evil (or Good) or similar derivations of that name.",
+  "file": "monsters_planescape.json"
+ },
+ {
+  "id": "archomental_good",
+  "name": "Archomental (Good)",
+  "collection": "Planescape",
+  "variants": 4,
+  "climateTerrain": "Plane of Water",
+  "frequency": "Unique",
+  "hitDice": "90 hp",
+  "hitDiceMin": null,
+  "hitDiceMax": null,
+  "xpMin": 23000,
+  "xpMax": 29000,
+  "summary": "Note: For general information on archomentals, refer to the first few paragraphs of the entry for evil archomentals. But to minimize page-flipping, here's the dark of their common powers:",
+  "file": "monsters_planescape.json"
+ },
+ {
+  "id": "archon",
+  "name": "Archon",
+  "collection": "Planescape",
+  "variants": 7,
+  "climateTerrain": "Mount Celestia",
+  "frequency": "Common",
+  "hitDice": "½",
+  "hitDiceMin": 0,
+  "hitDiceMax": 20,
+  "xpMin": 975,
+  "xpMax": 23000,
+  "summary": "Seven types of archons populate the seven layers of Mount Celestia. Each has a radically different appearance (as is evidenced by the illustrations in this entry), though all radiate an aura of goodness, peace, and law.",
+  "file": "monsters_planescape.json"
  },
  {
   "id": "argenach",
@@ -2655,6 +2760,21 @@
   "file": "monsters_ravenloft.json"
  },
  {
+  "id": "bat_mm",
+  "name": "Bat",
+  "collection": "Forgotten Realms & Continents",
+  "variants": 6,
+  "climateTerrain": "Any land",
+  "frequency": "Common",
+  "hitDice": "1-2 hp",
+  "hitDiceMin": 0,
+  "hitDiceMax": 4,
+  "xpMin": 15,
+  "xpMax": 2000,
+  "summary": "With almost 2,000 different species of bats known, one can find wingspans from less than two inches across to 15 feet or more.",
+  "file": "monsters_forgotten_realms_continents.json"
+ },
+ {
   "id": "bat",
   "name": "Bat (Ravenloft)",
   "collection": "Ravenloft",
@@ -2805,6 +2925,21 @@
   "file": "monsters_planescape.json"
  },
  {
+  "id": "beetle",
+  "name": "Beetle",
+  "collection": "MC Annuals",
+  "variants": 3,
+  "climateTerrain": "Temperate forest",
+  "frequency": "Very rare",
+  "hitDice": "9",
+  "hitDiceMin": 3,
+  "hitDiceMax": 9,
+  "xpMin": 120,
+  "xpMax": 2000,
+  "summary": "Death watch beetles are jet black in color, except for a single patch of white (on the back of their carapaces) that resembles a human skull.",
+  "file": "monsters_mc_annuals.json"
+ },
+ {
   "id": "beetle_agony",
   "name": "Beetle, Agony",
   "collection": "Dark Sun",
@@ -2922,6 +3057,21 @@
   "xpMin": 9000,
   "xpMax": 9000,
   "summary": "The seldom-seen, near legendary thagar are fearsome predators, voracious eaters whose favorite meal is beholder flesh.",
+  "file": "monsters_other_campaigns_magazines.json"
+ },
+ {
+  "id": "beholder_minion",
+  "name": "Beholder Minion",
+  "collection": "Other Campaigns / Magazines",
+  "variants": 3,
+  "climateTerrain": null,
+  "frequency": null,
+  "hitDice": "hp 1",
+  "hitDiceMin": 4,
+  "hitDiceMax": 8,
+  "xpMin": 120,
+  "xpMax": 975,
+  "summary": "A victim touched by a gas spore is in serious danger; as mentioned, if he does not have a cure disease spell cast upon him within a day, he will die.",
   "file": "monsters_other_campaigns_magazines.json"
  },
  {
@@ -3163,6 +3313,66 @@
   "xpMax": 6000,
   "summary": "Bionoids are chitinous, bipedal humanoid insects with a glowing circular gem in the center of their forehead. Though their appearance strikes fear in those who view them, their demeanor belies their looks.",
   "file": "monsters_spelljammer.json"
+ },
+ {
+  "id": "bird",
+  "name": "Bird",
+  "collection": "Monstrous Manual Core",
+  "variants": 17,
+  "climateTerrain": null,
+  "frequency": null,
+  "hitDice": "1+1",
+  "hitDiceMin": 0,
+  "hitDiceMax": 9,
+  "xpMin": 15,
+  "xpMax": 2000,
+  "summary": "Blood hawk hunt in flocks and are fond of humanoids. They continue to attack humans even if the melee has gone against them.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
+  "id": "bird_krynn",
+  "name": "Bird (Krynn)",
+  "collection": "Dragonlance",
+  "variants": 4,
+  "climateTerrain": "Tropical, subtropical, and temperate/Plain",
+  "frequency": "Rare",
+  "hitDice": "3",
+  "hitDiceMin": 1,
+  "hitDiceMax": 4,
+  "xpMin": 35,
+  "xpMax": 270,
+  "summary": "Among Krynn's rich variety of bird life are the ostrich-like emre, the ominous kingfisher, the intelligent skyfisher, and the foraging 'wari.",
+  "file": "monsters_dragonlance.json"
+ },
+ {
+  "id": "bird_mystara",
+  "name": "Bird (Mystara)",
+  "collection": "Mystara & Savage Coast",
+  "variants": 6,
+  "climateTerrain": "Any temperate",
+  "frequency": "Common",
+  "hitDice": "1-2 hp",
+  "hitDiceMin": 0,
+  "hitDiceMax": 2,
+  "xpMin": 15,
+  "xpMax": 175,
+  "summary": "Magpies are notorious for stealing bright objects. Two varieties make their home in Mystara: common and giant.",
+  "file": "monsters_mystara_savage_coast.json"
+ },
+ {
+  "id": "bird_toril",
+  "name": "Bird (Toril)",
+  "collection": "Forgotten Realms & Continents",
+  "variants": 3,
+  "climateTerrain": "Subtropical/Plains",
+  "frequency": "Common",
+  "hitDice": "1 to 3",
+  "hitDiceMin": 4,
+  "hitDiceMax": 9,
+  "xpMin": 650,
+  "xpMax": 2000,
+  "summary": "These large avians are typified by the ostrich (3 HD), emu (2 HD), and rhea (1 HD).",
+  "file": "monsters_forgotten_realms_continents.json"
  },
  {
   "id": "bird_maidens",
@@ -4815,6 +5025,51 @@
   "file": "monsters_other_campaigns_magazines.json"
  },
  {
+  "id": "carnivorous_plant_athas",
+  "name": "Carnivorous Plant (Athas)",
+  "collection": "Dark Sun",
+  "variants": 4,
+  "climateTerrain": "Forest/Jungles",
+  "frequency": "Rare",
+  "hitDice": "9",
+  "hitDiceMin": 1,
+  "hitDiceMax": 10,
+  "xpMin": 650,
+  "xpMax": 2000,
+  "summary": "Blossomkiller is a very unique plant found in all the vegetated areas of Athas. The plant has many different features, including its stalk, roots, tendrils, and flowers.",
+  "file": "monsters_dark_sun.json"
+ },
+ {
+  "id": "carnivorous_plant_i_toril",
+  "name": "Carnivorous Plant I (Toril)",
+  "collection": "Forgotten Realms & Continents",
+  "variants": 3,
+  "climateTerrain": "Any/Warm land",
+  "frequency": "Rare",
+  "hitDice": "5-8",
+  "hitDiceMin": 4,
+  "hitDiceMax": 5,
+  "xpMin": 175,
+  "xpMax": 420,
+  "summary": "The retch plant, or globe palm, appears to be a typical palm tree, except that each constantly has 1d4 + 4 globe-like, coconut-sized fruit growing at its top. Each globe is membranous, taut, and blue, violet, or lilac in color.",
+  "file": "monsters_forgotten_realms_continents.json"
+ },
+ {
+  "id": "carnivorous_plant_ii_toril",
+  "name": "Carnivorous Plant II (Toril)",
+  "collection": "Forgotten Realms & Continents",
+  "variants": 3,
+  "climateTerrain": "Tropical/Forests",
+  "frequency": "Rare",
+  "hitDice": "4",
+  "hitDiceMin": 3,
+  "hitDiceMax": 4,
+  "xpMin": 175,
+  "xpMax": 270,
+  "summary": "Viper vines are thick (three inches in diameter), rope-like vines that are brownish green in color. They are a type of carnivorous plant indigenous to tropical forests, 90% indistinguishable from normal vines.",
+  "file": "monsters_forgotten_realms_continents.json"
+ },
+ {
   "id": "carp_giant",
   "name": "Carp, Giant",
   "collection": "Forgotten Realms & Continents",
@@ -5083,6 +5338,21 @@
   "xpMax": 420,
   "summary": "The nomadic centaur is a hardier relation of the more commonly known sylvan centaur. Found in the wide open spaces of plains and steppe, the nomadic centaur is less outgoing and social, preferring to deal with its own kind.",
   "file": "monsters_other_campaigns_magazines.json"
+ },
+ {
+  "id": "centipede",
+  "name": "Centipede",
+  "collection": "Monstrous Manual Core",
+  "variants": 4,
+  "climateTerrain": "Any",
+  "frequency": "Common",
+  "hitDice": "2 hp",
+  "hitDiceMin": 0,
+  "hitDiceMax": 9,
+  "xpMin": 35,
+  "xpMax": 1400,
+  "summary": "Giant centipedes are loathsome, crawling arthropods that arouse almost universal disgust from all intelligent creatures (even other monsters). They are endemic to most regions.",
+  "file": "monsters_monstrous_manual_core.json"
  },
  {
   "id": "centipede_spirit",
@@ -5715,6 +5985,21 @@
   "file": "monsters_ravenloft.json"
  },
  {
+  "id": "clockwork_horror",
+  "name": "Clockwork Horror",
+  "collection": "MC Annuals",
+  "variants": 6,
+  "climateTerrain": "Any nonaquatic",
+  "frequency": "Uncommon",
+  "hitDice": "2",
+  "hitDiceMin": 2,
+  "hitDiceMax": 7,
+  "xpMin": 65,
+  "xpMax": 6000,
+  "summary": "Clockwork horrors are a form of arcane apparatus. They look something like a mechanical spider (though they have only four legs).",
+  "file": "monsters_mc_annuals.json"
+ },
+ {
   "id": "clockwork_swordsman",
   "name": "Clockwork Swordsman",
   "collection": "MC Annuals",
@@ -6285,6 +6570,21 @@
   "file": "monsters_ravenloft.json"
  },
  {
+  "id": "creature_variations_storm_riders",
+  "name": "Creature Variations (Storm Riders)",
+  "collection": "Other Campaigns / Magazines",
+  "variants": 9,
+  "climateTerrain": null,
+  "frequency": null,
+  "hitDice": "6+1",
+  "hitDiceMin": 1,
+  "hitDiceMax": 10,
+  "xpMin": 175,
+  "xpMax": 4000,
+  "summary": "Variant creatures from FRA1 Storm Riders.",
+  "file": "monsters_other_campaigns_magazines.json"
+ },
+ {
   "id": "crimson_bones",
   "name": "Crimson Bones",
   "collection": "Other Campaigns / Magazines",
@@ -6720,6 +7020,36 @@
   "file": "monsters_dark_sun.json"
  },
  {
+  "id": "dangerous_plant",
+  "name": "Dangerous Plant",
+  "collection": "Forgotten Realms & Continents",
+  "variants": 8,
+  "climateTerrain": "Temperate forest",
+  "frequency": "Rare",
+  "hitDice": "25",
+  "hitDiceMin": 2,
+  "hitDiceMax": 25,
+  "xpMin": 120,
+  "xpMax": 18000,
+  "summary": "The choke creeper, or strangler vine, is a long, thick vine with many branch vines, each capable of attacking. The vine is olive green in color, and the main vine is almost 1–2 feet thick.",
+  "file": "monsters_forgotten_realms_continents.json"
+ },
+ {
+  "id": "dangerous_plant_mystara",
+  "name": "Dangerous Plant (Mystara)",
+  "collection": "Mystara & Savage Coast",
+  "variants": 4,
+  "climateTerrain": "Temperate to tropical forests, jungles, and swamps",
+  "frequency": "Rare",
+  "hitDice": "1-4 hit points",
+  "hitDiceMin": 2,
+  "hitDiceMax": 4,
+  "xpMin": 15,
+  "xpMax": 175,
+  "summary": "If desired, a DM may allow druids to identify dangerous plants before stumbling into them. This should involve an ability check or other die roll; the identification process should not be error free.",
+  "file": "monsters_mystara_savage_coast.json"
+ },
+ {
   "id": "dao",
   "name": "Dao (Zakhara)",
   "collection": "Other Campaigns / Magazines",
@@ -6870,6 +7200,21 @@
   "file": "monsters_mc_annuals.json"
  },
  {
+  "id": "darkness",
+  "name": "Darkness",
+  "collection": "Other Campaigns / Magazines",
+  "variants": 3,
+  "climateTerrain": null,
+  "frequency": null,
+  "hitDice": "2 (HP 8, 11)",
+  "hitDiceMin": 2,
+  "hitDiceMax": 8,
+  "xpMin": 270,
+  "xpMax": 8000,
+  "summary": "The powers of the darknesses depend on the level of the PCs, but they all share certain traits. The darknesses attack by touch, draining hit points from their victims and adding the drained points to their own hit point totals.",
+  "file": "monsters_other_campaigns_magazines.json"
+ },
+ {
   "id": "darkness_elemental",
   "name": "Darkness Elemental",
   "collection": "Other Campaigns / Magazines",
@@ -6975,6 +7320,21 @@
   "file": "monsters_mc_annuals.json"
  },
  {
+  "id": "deadly_pudding",
+  "name": "Deadly Pudding",
+  "collection": "Monstrous Manual Core",
+  "variants": 4,
+  "climateTerrain": "Any underground",
+  "frequency": "Uncommon",
+  "hitDice": "10",
+  "hitDiceMin": 8,
+  "hitDiceMax": 11,
+  "xpMin": 1400,
+  "xpMax": 2000,
+  "summary": "All deadly puddings are immune to acid, cold, and poison. Lightning bolts and blows from weapons divide them into smaller puddings, each able to attack exactly as the original pudding.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
   "id": "deadly_smog",
   "name": "Deadly Smog",
   "collection": "Other Campaigns / Magazines",
@@ -7033,6 +7393,21 @@
   "xpMax": 6000,
   "summary": "A death knight is the horrifying corruption of a paladin or lawful good warrior cursed by the gods to its terrible form as punishment for betraying the code of honor it held in life.",
   "file": "monsters_monstrous_manual_core.json"
+ },
+ {
+  "id": "death_linen",
+  "name": "Death Linen",
+  "collection": "Other Campaigns / Magazines",
+  "variants": 3,
+  "climateTerrain": "Any (mostly indoors)",
+  "frequency": "Rare",
+  "hitDice": "2",
+  "hitDiceMin": 2,
+  "hitDiceMax": 6,
+  "xpMin": 175,
+  "xpMax": 1400,
+  "summary": "Death linens are beings of living cloth, usually sheets, pillows, and other items associated with beds. They have been infected with latent psychic forces born of nightmares.",
+  "file": "monsters_other_campaigns_magazines.json"
  },
  {
   "id": "death_linen_sheet",
@@ -7183,6 +7558,21 @@
   "xpMax": 2000,
   "summary": "These rare, evil predators inhabit caverns deep beneath the world's surface. Deep glaurants are named for their strange gulping call, which they make deep in their throats when excited.",
   "file": "monsters_mystara_savage_coast.json"
+ },
+ {
+  "id": "deep_ocean_fish",
+  "name": "Deep Ocean Fish",
+  "collection": "MC Annuals",
+  "variants": 4,
+  "climateTerrain": "Ocean depths",
+  "frequency": "Uncommon",
+  "hitDice": "8",
+  "hitDiceMin": 6,
+  "hitDiceMax": 10,
+  "xpMin": 1400,
+  "xpMax": 5000,
+  "summary": "Combat for the angler fish generally consists of decoying the victim close enough to be attacked, with the teeth getting in one good bite (2d8 damage) and then simply holding the victim in place to be digested (1d8 damage per round).",
+  "file": "monsters_mc_annuals.json"
  },
  {
   "id": "deepspawn",
@@ -7575,6 +7965,186 @@
   "file": "monsters_forgotten_realms_continents.json"
  },
  {
+  "id": "dinosaur",
+  "name": "Dinosaur",
+  "collection": "Monstrous Manual Core",
+  "variants": 9,
+  "climateTerrain": "Any land",
+  "frequency": "Uncommon",
+  "hitDice": "9",
+  "hitDiceMin": 3,
+  "hitDiceMax": 24,
+  "xpMin": 175,
+  "xpMax": 16000,
+  "summary": "Many ornithischians have armor, horns, or both. They include ceratopsians, represented by triceratops; ornithopods, such as the hadrosaurs, represented by the lambeosaurus; ankylosaurus; and stegosaurus.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
+  "id": "dinosaur_i",
+  "name": "Dinosaur I",
+  "collection": "Forgotten Realms & Continents",
+  "variants": 5,
+  "climateTerrain": "Any land",
+  "frequency": "Uncommon",
+  "hitDice": "15",
+  "hitDiceMin": 2,
+  "hitDiceMax": 15,
+  "xpMin": 420,
+  "xpMax": 9000,
+  "summary": "One of the most vicious of predators, this monster can run across hard ground at great speed. In size, the allosaurus is between its two relatives, the smaller megalosaurus and the larger tyrannosaurus rex.",
+  "file": "monsters_forgotten_realms_continents.json"
+ },
+ {
+  "id": "dinosaur_ii",
+  "name": "Dinosaur II",
+  "collection": "Forgotten Realms & Continents",
+  "variants": 4,
+  "climateTerrain": "Any swamp",
+  "frequency": "Uncommon",
+  "hitDice": "36",
+  "hitDiceMin": 1,
+  "hitDiceMax": 36,
+  "xpMin": 10000,
+  "xpMax": 28000,
+  "summary": "The heaviest of all dinosaurs, this monster dwells in warm swamps and lakes. The brachiosaurus's long front feet are deadly—if it steps on something small, the giant beast inflicts 8dlO points of damage.",
+  "file": "monsters_forgotten_realms_continents.json"
+ },
+ {
+  "id": "dinosaur_iii",
+  "name": "Dinosaur III",
+  "collection": "Forgotten Realms & Continents",
+  "variants": 4,
+  "climateTerrain": "Any land",
+  "frequency": "Uncommon",
+  "hitDice": "8",
+  "hitDiceMin": 1,
+  "hitDiceMax": 24,
+  "xpMin": 35,
+  "xpMax": 14000,
+  "summary": "The ceratosaurus, or \"horn lizard,\" is a carnosaur—related to the allosaurus and tyrannosaurus rex, but smaller in size. Both heavy and fast, the ceratosaurus can move on all fours or on its two hind legs.",
+  "file": "monsters_forgotten_realms_continents.json"
+ },
+ {
+  "id": "dinosaur_iv",
+  "name": "Dinosaur IV",
+  "collection": "Forgotten Realms & Continents",
+  "variants": 5,
+  "climateTerrain": "Any land",
+  "frequency": "Rare",
+  "hitDice": "8 + 2",
+  "hitDiceMin": 8,
+  "hitDiceMax": 24,
+  "xpMin": 1400,
+  "xpMax": 16000,
+  "summary": "The weak skull of this monster prevents strong jaw muscle attachments, so it uses its taloned hind feet, especially its spurs, to inflict horrible wounds on its prey, while its snaky neck strikes to deliver biting damage.",
+  "file": "monsters_forgotten_realms_continents.json"
+ },
+ {
+  "id": "dinosaur_ix",
+  "name": "Dinosaur IX",
+  "collection": "Forgotten Realms & Continents",
+  "variants": 6,
+  "climateTerrain": "Any land",
+  "frequency": "Common",
+  "hitDice": "18",
+  "hitDiceMin": 6,
+  "hitDiceMax": 18,
+  "xpMin": 420,
+  "xpMax": 10000,
+  "summary": "Another of the ornithischians, the stegosaurus, or \"plated lizard,\" is a large, very stupid herbivorous dinosaur with aggressive defenses. It thrives nearly anywhere and is often found in plains or jungles.",
+  "file": "monsters_forgotten_realms_continents.json"
+ },
+ {
+  "id": "dinosaur_v",
+  "name": "Dinosaur V",
+  "collection": "Forgotten Realms & Continents",
+  "variants": 4,
+  "climateTerrain": "Any Ocean",
+  "frequency": "Uncommon",
+  "hitDice": "15",
+  "hitDiceMin": 1,
+  "hitDiceMax": 15,
+  "xpMin": 35,
+  "xpMax": 7000,
+  "summary": "If not for its long neck and unusual way of hunting, the average adventurer might not notice that the elasmosaurus is a reptile rather than a fish.",
+  "file": "monsters_forgotten_realms_continents.json"
+ },
+ {
+  "id": "dinosaur_vi",
+  "name": "Dinosaur VI",
+  "collection": "Forgotten Realms & Continents",
+  "variants": 4,
+  "climateTerrain": "Any land",
+  "frequency": "Common",
+  "hitDice": "12",
+  "hitDiceMin": 7,
+  "hitDiceMax": 18,
+  "xpMin": 420,
+  "xpMax": 10000,
+  "summary": "This unusual looking dinosaur is a hadrosaur, or \"duckbilled dinosaur,\" all of whom have differently shaped crests on their heads. Other crested dinosaurs include corythosaurus, parasaurolophus, prosaurolophus, and saurolophus.",
+  "file": "monsters_forgotten_realms_continents.json"
+ },
+ {
+  "id": "dinosaur_vii",
+  "name": "Dinosaur VII",
+  "collection": "Forgotten Realms & Continents",
+  "variants": 5,
+  "climateTerrain": "Any land",
+  "frequency": "Common",
+  "hitDice": "8",
+  "hitDiceMin": 2,
+  "hitDiceMax": 12,
+  "xpMin": 35,
+  "xpMax": 4000,
+  "summary": "This dinosaur, also known by the name \"centrosaurus,\" somewhat resembles a single-horned rhinoceros. Its head and neck are protected by a bony shield (AC 3), while its skin is very thick— although plated like that of the ankylosaurus.",
+  "file": "monsters_forgotten_realms_continents.json"
+ },
+ {
+  "id": "dinosaur_viii",
+  "name": "Dinosaur VIII",
+  "collection": "Forgotten Realms & Continents",
+  "variants": 5,
+  "climateTerrain": "Any land",
+  "frequency": "Common",
+  "hitDice": "8",
+  "hitDiceMin": 2,
+  "hitDiceMax": 20,
+  "xpMin": 35,
+  "xpMax": 650,
+  "summary": "The plateosaurus is related to the massospondylus and the smaller anchisaurus. Like these relatives, the plateosaurus usually moves about on all fours.",
+  "file": "monsters_forgotten_realms_continents.json"
+ },
+ {
+  "id": "dinosaur_x",
+  "name": "Dinosaur X",
+  "collection": "Forgotten Realms & Continents",
+  "variants": 4,
+  "climateTerrain": "Any land",
+  "frequency": "Uncommon",
+  "hitDice": "10",
+  "hitDiceMin": 10,
+  "hitDiceMax": 18,
+  "xpMin": 1400,
+  "xpMax": 12000,
+  "summary": "A fierce carnivore found mainly on the plains, the teratosaurus runs nimbly after any creature that appears to be edible. This creature hunts only on dry land—plains or forest.",
+  "file": "monsters_forgotten_realms_continents.json"
+ },
+ {
+  "id": "dinosaur_xi",
+  "name": "Dinosaur XI",
+  "collection": "Other Campaigns / Magazines",
+  "variants": 4,
+  "climateTerrain": "Subtropical/tropical, freshwater",
+  "frequency": "Rare",
+  "hitDice": "17",
+  "hitDiceMin": 3,
+  "hitDiceMax": 18,
+  "xpMin": 270,
+  "xpMax": 12000,
+  "summary": "This is a huge crocodile, nearly 50' long, that was a contemporary of the last dinosaurs. The skull of this beast was 6' long.",
+  "file": "monsters_other_campaigns_magazines.json"
+ },
+ {
   "id": "director",
   "name": "Director (Abomination)",
   "collection": "Monstrous Manual Core",
@@ -7783,6 +8353,21 @@
   "xpMax": 270,
   "summary": "Other than these differences, however, Athasian dolphins are much like other species. Their bodies are long, compact, and muscular.",
   "file": "monsters_mc_annuals.json"
+ },
+ {
+  "id": "domestic_animal_i_athas",
+  "name": "Domestic Animal I (Athas)",
+  "collection": "Dark Sun",
+  "variants": 4,
+  "climateTerrain": "Tablelands/Hinterlands",
+  "frequency": "Common",
+  "hitDice": "3",
+  "hitDiceMin": 2,
+  "hitDiceMax": 11,
+  "xpMin": 35,
+  "xpMax": 6000,
+  "summary": "Erdlus are large flightless, featherless birds covered with flaky scales that range in color from pale gray to deep red. An erdlu can weigh as much as 200 pounds and grow to a height of 7 feet.",
+  "file": "monsters_dark_sun.json"
  },
  {
   "id": "doom_guard",
@@ -8475,6 +9060,21 @@
   "file": "monsters_monstrous_manual_core.json"
  },
  {
+  "id": "dragonfly",
+  "name": "Dragonfly",
+  "collection": "Mystara & Savage Coast",
+  "variants": 5,
+  "climateTerrain": "Varies; see below",
+  "frequency": "Very rare",
+  "hitDice": "3",
+  "hitDiceMin": 3,
+  "hitDiceMax": 5,
+  "xpMin": 120,
+  "xpMax": 270,
+  "summary": "Five distinctive types of dragonfly inhabit Mystara: white, black, green, blue, and red. The color receals which species of dragon a creature takes after – that is, it defines the dragonfly's breath weapon (red, fire; blue, lightning; and so forth).",
+  "file": "monsters_mystara_savage_coast.json"
+ },
+ {
   "id": "dragonfly_turtle",
   "name": "Dragonfly Turtle",
   "collection": "Other Campaigns / Magazines",
@@ -8547,6 +9147,21 @@
   "xpMin": 28000,
   "xpMax": 28000,
   "summary": "The water drake is the most elusive of all drakes. This is due mostly to the hatred they hold for what humanity has done to Athas.",
+  "file": "monsters_dark_sun.json"
+ },
+ {
+  "id": "drake_mystara",
+  "name": "Drake (Mystara)",
+  "collection": "Dark Sun",
+  "variants": 4,
+  "climateTerrain": "Any",
+  "frequency": "Rare",
+  "hitDice": "3",
+  "hitDiceMin": 3,
+  "hitDiceMax": 6,
+  "xpMin": 270,
+  "xpMax": 975,
+  "summary": "In its true form, a drake resembles a small dragon with tiny wings and without front legs. The wings can support only slow flight for up to an hour at a time.",
   "file": "monsters_dark_sun.json"
  },
  {
@@ -9480,6 +10095,21 @@
   "file": "monsters_dark_sun.json"
  },
  {
+  "id": "elemental_ravenloft",
+  "name": "Elemental (Ravenloft)",
+  "collection": "Ravenloft",
+  "variants": 4,
+  "climateTerrain": "Any Ravenloft land",
+  "frequency": "Very rare",
+  "hitDice": "8, 12, or 16",
+  "hitDiceMin": null,
+  "hitDiceMax": null,
+  "xpMin": null,
+  "xpMax": null,
+  "summary": "The wild and dancing pyre elemental is drawn from the flames of a funeral pyre or some large burning associated with a burial rite.",
+  "file": "monsters_ravenloft.json"
+ },
+ {
   "id": "elemental_of_chaos_air_earth",
   "name": "Elemental of Chaos, Air/Earth",
   "collection": "Mystara & Savage Coast",
@@ -9538,6 +10168,21 @@
   "xpMax": 6000,
   "summary": "The elementals of law are intelligent creatures native to one of the four elemental planes.",
   "file": "monsters_mystara_savage_coast.json"
+ },
+ {
+  "id": "elemental_vermin",
+  "name": "Elemental Vermin",
+  "collection": "MC Annuals",
+  "variants": 4,
+  "climateTerrain": "Any",
+  "frequency": "Rare",
+  "hitDice": "2",
+  "hitDiceMin": 2,
+  "hitDiceMax": 2,
+  "xpMin": 175,
+  "xpMax": 175,
+  "summary": "Elemental vermin do not speak any languages, and their relatively low intelligence makes any sort of telepathic contact fairly unrewarding.",
+  "file": "monsters_mc_annuals.json"
  },
  {
   "id": "elemental_composite",
@@ -10350,6 +10995,21 @@
   "file": "monsters_spelljammer.json"
  },
  {
+  "id": "familiar_mystara",
+  "name": "Familiar (Mystara)",
+  "collection": "Mystara & Savage Coast",
+  "variants": 5,
+  "climateTerrain": "Any",
+  "frequency": "Very rare",
+  "hitDice": "3",
+  "hitDiceMin": 3,
+  "hitDiceMax": 3,
+  "xpMin": 975,
+  "xpMax": 2000,
+  "summary": "The five types of familiar correspond to the five spheres of the Immortals. Each of these spheres corresponds roughly to a particular alignment.",
+  "file": "monsters_mystara_savage_coast.json"
+ },
+ {
   "id": "familiar_undead",
   "name": "Familiar, Undead",
   "collection": "Ravenloft",
@@ -11040,6 +11700,21 @@
   "file": "monsters_planescape.json"
  },
  {
+  "id": "fish_mm",
+  "name": "Fish",
+  "collection": "Monstrous Manual Core",
+  "variants": 21,
+  "climateTerrain": null,
+  "frequency": null,
+  "hitDice": "1 to 3",
+  "hitDiceMin": 0,
+  "hitDiceMax": 8,
+  "xpMin": 7,
+  "xpMax": 2000,
+  "summary": "The first clue that a barracuda is in the area might be a sudden pain in the foot, as the marauder swims by and bites off a few tender toes. They are found in warm salt waters.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
   "id": "fish",
   "name": "Fish (Athas)",
   "collection": "MC Annuals",
@@ -11053,6 +11728,36 @@
   "xpMax": 3000,
   "summary": "Kreel are peaceful creatures, and they will only fight to defend themelves.",
   "file": "monsters_mc_annuals.json"
+ },
+ {
+  "id": "fish_toril",
+  "name": "Fish (Toril)",
+  "collection": "MC Annuals",
+  "variants": 4,
+  "climateTerrain": "Any ocean",
+  "frequency": "Rare",
+  "hitDice": "1-4 hp",
+  "hitDiceMin": 0,
+  "hitDiceMax": 18,
+  "xpMin": 35,
+  "xpMax": 14000,
+  "summary": "Floating eyes are one of the undersea wonders, a salt-water fish of very unusual nature.",
+  "file": "monsters_mc_annuals.json"
+ },
+ {
+  "id": "fish_of_the_great_glacier",
+  "name": "Fish of the Great Glacier",
+  "collection": "Other Campaigns / Magazines",
+  "variants": 5,
+  "climateTerrain": "Arctic oceans, rivers of the Great Glacier",
+  "frequency": "Rare",
+  "hitDice": "1 hp",
+  "hitDiceMin": 0,
+  "hitDiceMax": 0,
+  "xpMin": 7,
+  "xpMax": 35,
+  "summary": "The species discussed below are all 2 feet or less in length; the tiny crystal nipper rarely exceeds a quarter of an inch. All thrive in the icy waters of the Great Glacier.",
+  "file": "monsters_other_campaigns_magazines.json"
  },
  {
   "id": "fish_chandos",
@@ -11415,6 +12120,21 @@
   "file": "monsters_mystara_savage_coast.json"
  },
  {
+  "id": "formian",
+  "name": "Formian",
+  "collection": "MC Annuals",
+  "variants": 4,
+  "climateTerrain": "Arcadia",
+  "frequency": "Rare",
+  "hitDice": "1+1",
+  "hitDiceMin": 1,
+  "hitDiceMax": 9,
+  "xpMin": 35,
+  "xpMax": 5000,
+  "summary": "Similar to true ants, there are three basic types of formians: the worker, the warrior, and the myrmarch.",
+  "file": "monsters_mc_annuals.json"
+ },
+ {
   "id": "fossergrim",
   "name": "Fossergrim",
   "collection": "Other Campaigns / Magazines",
@@ -11653,6 +12373,21 @@
   "xpMax": 975,
   "summary": "Born of an arcane mixture of the worst features of the Zhakar dwarves and the most poisonous, chaotically-growing fungi in the dark reaches of the warrens, these hideous creatures have evolved to the point where they are mobile, and ready to expand their domains.",
   "file": "monsters_dragonlance.json"
+ },
+ {
+  "id": "fungus",
+  "name": "Fungus",
+  "collection": "Monstrous Manual Core",
+  "variants": 5,
+  "climateTerrain": "Subterranean",
+  "frequency": "Rare",
+  "hitDice": "3",
+  "hitDiceMin": 0,
+  "hitDiceMax": 6,
+  "xpMin": 120,
+  "xpMax": 1400,
+  "summary": "Ordinary fungi are well known to man: molds, yeast, mildew, mushrooms, and puffballs. These plants include both useful and harmful varieties.",
+  "file": "monsters_monstrous_manual_core.json"
  },
  {
   "id": "funno",
@@ -11925,6 +12660,21 @@
   "file": "monsters_monstrous_manual_core.json"
  },
  {
+  "id": "gargoyle_ii",
+  "name": "Gargoyle II",
+  "collection": "MC Annuals",
+  "variants": 4,
+  "climateTerrain": "Building or ruin",
+  "frequency": "Very rare",
+  "hitDice": "4+5",
+  "hitDiceMin": 4,
+  "hitDiceMax": 8,
+  "xpMin": 975,
+  "xpMax": 3000,
+  "summary": "The archer gargoyle is a malicious creation that looks like a cheerful cherub or, more rarely, a ferocious amazon. Its only sizable weapon or means of attack is a stubby bow and quiver of arrows, apparently carved as part of the statne.",
+  "file": "monsters_mc_annuals.json"
+ },
+ {
   "id": "gargoyle_guardgoyle",
   "name": "Gargoyle, Guardgoyle",
   "collection": "Other Campaigns / Magazines",
@@ -12163,6 +12913,36 @@
   "xpMax": 10000,
   "summary": "So far, only three major types of gemstone golems have been created in Faerûn – ruby, emerald, and diamond.",
   "file": "monsters_mc_annuals.json"
+ },
+ {
+  "id": "gen",
+  "name": "Gen",
+  "collection": "Forgotten Realms & Continents",
+  "variants": 4,
+  "climateTerrain": "Any",
+  "frequency": "Uncommon",
+  "hitDice": "½ master's level",
+  "hitDiceMin": null,
+  "hitDiceMax": null,
+  "xpMin": null,
+  "xpMax": null,
+  "summary": "Gen resemble the province they represent.",
+  "file": "monsters_forgotten_realms_continents.json"
+ },
+ {
+  "id": "genie",
+  "name": "Genie",
+  "collection": "Monstrous Manual Core",
+  "variants": 5,
+  "climateTerrain": "Air",
+  "frequency": "Very rare",
+  "hitDice": "7+3",
+  "hitDiceMin": 6,
+  "hitDiceMax": 13,
+  "xpMin": 3000,
+  "xpMax": 16000,
+  "summary": "The djinn are genies from the elemental plane of Air. It should be noted that “djinn” is the plural form of their name, while “djinni” is the singular.",
+  "file": "monsters_monstrous_manual_core.json"
  },
  {
   "id": "genie_tasked_administrator",
@@ -12825,6 +13605,21 @@
   "file": "monsters_mc_annuals.json"
  },
  {
+  "id": "giant_toad",
+  "name": "Giant Toad",
+  "collection": "Monstrous Manual Core",
+  "variants": 4,
+  "climateTerrain": "Non-arctic or subterranean",
+  "frequency": "Common",
+  "hitDice": "2+4",
+  "hitDiceMin": 2,
+  "hitDiceMax": 5,
+  "xpMin": 120,
+  "xpMax": 270,
+  "summary": "Their exact appearance varies from species to species, but these beasts are all just what their name implies, giant versions of toads. Coloration runs the gamut from weak brown to iron red, but their skin is always dry, rough to the touch, and warty.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
   "id": "giant_turtle",
   "name": "Giant Turtle",
   "collection": "MC Annuals",
@@ -13215,6 +14010,21 @@
   "file": "monsters_monstrous_manual_core.json"
  },
  {
+  "id": "gnome",
+  "name": "Gnome",
+  "collection": "Monstrous Manual Core",
+  "variants": 4,
+  "climateTerrain": "Hills",
+  "frequency": "Rare",
+  "hitDice": "1 (base)",
+  "hitDiceMin": 1,
+  "hitDiceMax": 3,
+  "xpMin": 65,
+  "xpMax": 420,
+  "summary": "Small cousins of the dwarves, gnomes are friendly but reticent, quick to help their friends but rarely seen by other races unless they want to be. They tend to dwell underground in hilly, wooded regions where they can pursue their interests in peace.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
   "id": "goatman",
   "name": "Goatman",
   "collection": "Mystara & Savage Coast",
@@ -13483,6 +14293,21 @@
   "xpMax": 17000,
   "summary": "The mechanical golem is a nightmare combination of magic and technology first woven together in the mind of a madman. They come in many sizes, but are generally man-like in shape.",
   "file": "monsters_ravenloft.json"
+ },
+ {
+  "id": "golem_savage_coast",
+  "name": "Golem (Savage Coast)",
+  "collection": "Mystara & Savage Coast",
+  "variants": 4,
+  "climateTerrain": "Mountains",
+  "frequency": "Rare",
+  "hitDice": "9 (60 hp)",
+  "hitDiceMin": 8,
+  "hitDiceMax": 30,
+  "xpMin": 2000,
+  "xpMax": 21000,
+  "summary": "The ee'aar build these glassteel golems for the express purpose of guarding sacred burial places up in the high mountains. Only ee'aar priests can create them, and they are always constructed in pairs.",
+  "file": "monsters_mystara_savage_coast.json"
  },
  {
   "id": "golem_brain",
@@ -14308,6 +15133,21 @@
   "xpMax": 35,
   "summary": "Like their close cousins, the gremlins, these diminutive humanoids are parasites and nuisances. They live under buildings and steal from the inhabitants.",
   "file": "monsters_ravenloft.json"
+ },
+ {
+  "id": "gremlin",
+  "name": "Gremlin",
+  "collection": "Greyhawk",
+  "variants": 5,
+  "climateTerrain": "Any land",
+  "frequency": "Very rare",
+  "hitDice": "4",
+  "hitDiceMin": 0,
+  "hitDiceMax": 4,
+  "xpMin": 35,
+  "xpMax": 650,
+  "summary": "Often mistaken for imps, gremlins are small, winged goblinoids. There are many varieties of gremlins, and most are chaotic and mischievous.",
+  "file": "monsters_greyhawk.json"
  },
  {
   "id": "greyhawk_dragon",
@@ -15495,6 +16335,81 @@
   "file": "monsters_mystara_savage_coast.json"
  },
  {
+  "id": "heraldic_servant_i",
+  "name": "Heraldic Servant I",
+  "collection": "Mystara & Savage Coast",
+  "variants": 4,
+  "climateTerrain": "Any",
+  "frequency": "Very rare",
+  "hitDice": "7+2",
+  "hitDiceMin": 4,
+  "hitDiceMax": 7,
+  "xpMin": 3000,
+  "xpMax": 3000,
+  "summary": "The aurochs looks very much like a buffalo or bison. Its body is covered in coarse brown hair, and it has horns and close-set, black eyes.",
+  "file": "monsters_mystara_savage_coast.json"
+ },
+ {
+  "id": "heraldic_servant_ii",
+  "name": "Heraldic Servant II",
+  "collection": "Mystara & Savage Coast",
+  "variants": 4,
+  "climateTerrain": "Any",
+  "frequency": "Very rare",
+  "hitDice": "7+7",
+  "hitDiceMin": 5,
+  "hitDiceMax": 7,
+  "xpMin": 2000,
+  "xpMax": 6000,
+  "summary": "This heraldic servant is a small dragon, standing six feet tall. This servant has iridescent green scales and the usual dragon features, including a large set of leathery wings.",
+  "file": "monsters_mystara_savage_coast.json"
+ },
+ {
+  "id": "heraldic_servant_iii",
+  "name": "Heraldic Servant III",
+  "collection": "Mystara & Savage Coast",
+  "variants": 4,
+  "climateTerrain": "Any",
+  "frequency": "Very rare",
+  "hitDice": "6+3",
+  "hitDiceMin": 4,
+  "hitDiceMax": 8,
+  "xpMin": 2000,
+  "xpMax": 7000,
+  "summary": "This servant is a very alert creature and is able to move fairly stealthily, even through a battlefield. It is only surprised on a roll of 1, and it possesses the ability to move silently (75%) as per the thief ability.",
+  "file": "monsters_mystara_savage_coast.json"
+ },
+ {
+  "id": "heraldic_servant_iv",
+  "name": "Heraldic Servant IV",
+  "collection": "Mystara & Savage Coast",
+  "variants": 4,
+  "climateTerrain": "Any",
+  "frequency": "Very rare",
+  "hitDice": "4+3",
+  "hitDiceMin": 4,
+  "hitDiceMax": 6,
+  "xpMin": 2000,
+  "xpMax": 3000,
+  "summary": "The sea horse is an aquatic animal with an equine head and a long, curled tail. They swim with a rocking motion as the tail straightens and then snaps back to provide thrust.",
+  "file": "monsters_mystara_savage_coast.json"
+ },
+ {
+  "id": "heraldic_servant_v",
+  "name": "Heraldic Servant V",
+  "collection": "Mystara & Savage Coast",
+  "variants": 4,
+  "climateTerrain": "Any",
+  "frequency": "Very rare",
+  "hitDice": "6+2",
+  "hitDiceMin": 6,
+  "hitDiceMax": 8,
+  "xpMin": 1400,
+  "xpMax": 5000,
+  "summary": "This heraldic servant looks like a large dog with a smooth white coat, a broad mouth, and huge pendulous ears. It moves rather awkwardly but is actually quite strong and fast.",
+  "file": "monsters_mystara_savage_coast.json"
+ },
+ {
   "id": "herathian_voat",
   "name": "Herathian Voat",
   "collection": "Mystara & Savage Coast",
@@ -15508,6 +16423,21 @@
   "xpMax": 2000,
   "summary": "Also known as Slagovich juggernaut, this meat-eating horror is the product of yet another ancient Herathian experiment. It is also one of the Savage Coast's most destructive monsters.",
   "file": "monsters_mystara_savage_coast.json"
+ },
+ {
+  "id": "herd_animal_athas",
+  "name": "Herd Animal (Athas)",
+  "collection": "Dark Sun",
+  "variants": 3,
+  "climateTerrain": "Scrub Plains",
+  "frequency": "Common",
+  "hitDice": "1+2",
+  "hitDiceMin": 1,
+  "hitDiceMax": 2,
+  "xpMin": 35,
+  "xpMax": 120,
+  "summary": "The kip is a shy, six-legged, armored creature that digs and eats roots of plants and trees. Their supple, armor-like covering makes excellent durable leather goods.",
+  "file": "monsters_dark_sun.json"
  },
  {
   "id": "herd_mammal",
@@ -15763,6 +16693,21 @@
   "xpMax": 24000,
   "summary": "The legendary hive mothers are also called the Ultimate tyrants, or just Ultimates. They are twice the size of typical beholders, and differ in appearance as well.",
   "file": "monsters_monstrous_manual_core.json"
+ },
+ {
+  "id": "hivebrood",
+  "name": "Hivebrood",
+  "collection": "Mystara & Savage Coast",
+  "variants": 5,
+  "climateTerrain": "Any cavern",
+  "frequency": "Rare",
+  "hitDice": "As host+1d4 hp or 2+1,whichever is greater",
+  "hitDiceMin": 3,
+  "hitDiceMax": 12,
+  "xpMin": 420,
+  "xpMax": 4000,
+  "summary": "Hivebrood insects have many specialized forms, each one performing a specific function for the hive. The five different functional types of hivebrood member are the broodling, soldier, lieutenant, mother, and controller.",
+  "file": "monsters_mystara_savage_coast.json"
  },
  {
   "id": "hobgoblin",
@@ -16155,6 +17100,21 @@
   "file": "monsters_other_campaigns_magazines.json"
  },
  {
+  "id": "human_mm",
+  "name": "Human",
+  "collection": "Monstrous Manual Core",
+  "variants": 24,
+  "climateTerrain": null,
+  "frequency": "Rare",
+  "hitDice": "1-6 hp/2 HD",
+  "hitDiceMin": 0,
+  "hitDiceMax": 0,
+  "xpMin": 15,
+  "xpMax": 15,
+  "summary": "Barbarians belong to primitive cultures that possess rudimentary skills such as animal husbandry and simple manufacturing (weaving, carving).",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
   "id": "human_abber_nomads",
   "name": "Human (Abber Nomad)",
   "collection": "Ravenloft",
@@ -16168,6 +17128,36 @@
   "xpMax": 65,
   "summary": "The Abber nomads are a stoic and proud people who dwell in the dreaded Nightmare Lands.",
   "file": "monsters_ravenloft.json"
+ },
+ {
+  "id": "human_athas",
+  "name": "Human (Athas)",
+  "collection": "Dark Sun",
+  "variants": 6,
+  "climateTerrain": "Any land",
+  "frequency": "Common",
+  "hitDice": "2+2",
+  "hitDiceMin": 2,
+  "hitDiceMax": 5,
+  "xpMin": 35,
+  "xpMax": 120,
+  "summary": "Slavery is an integral part of the Athasian culture and crucial to the continuing economic success of the cities and villages of Athas. Slaves do most of the physical work, from common labor, such as fixing a wagon wheel, to more creative labor, such as the arts, that most freeman appreciate but view the creation as beneath them.",
+  "file": "monsters_dark_sun.json"
+ },
+ {
+  "id": "human_cerilia",
+  "name": "Human (Cerilia)",
+  "collection": "MC Annuals",
+  "variants": 5,
+  "climateTerrain": null,
+  "frequency": "Rare",
+  "hitDice": "2+",
+  "hitDiceMin": 0,
+  "hitDiceMax": 0,
+  "xpMin": 15,
+  "xpMax": 15,
+  "summary": "Their culture is semifeudal and based on a class of free farmers and craftsmen. Local rulers are usually titled nobles.",
+  "file": "monsters_mc_annuals.json"
  },
  {
   "id": "human_dragon_slayer",
@@ -16198,6 +17188,21 @@
   "xpMax": null,
   "summary": "Of all the men of Kara-Tur, few are more feared than the wako and frost barbarians. Wako are merciless pirates, preying on all who travel the seas.",
   "file": "monsters_forgotten_realms_continents.json"
+ },
+ {
+  "id": "human_krynn",
+  "name": "Human (Krynn)",
+  "collection": "Dragonlance",
+  "variants": 4,
+  "climateTerrain": "Arctic/Plain, hill, and mountain",
+  "frequency": "Very rare",
+  "hitDice": "1",
+  "hitDiceMin": 0,
+  "hitDiceMax": 1,
+  "xpMin": 15,
+  "xpMax": 15,
+  "summary": "Several such groups are detailed below, selected to illustrate Krynn's cultural diversity. Each group's hierarchy, attitudes, and other characteristics are explained, but many variations are likely to exist.",
+  "file": "monsters_dragonlance.json"
  },
  {
   "id": "human_alt",
@@ -16408,6 +17413,21 @@
   "xpMax": 1400,
   "summary": "A hydden is a humanoid creature possessing two standard human legs that are used to propel the creature across ground . It also has four arms which it can use independently.",
   "file": "monsters_other_campaigns_magazines.json"
+ },
+ {
+  "id": "hydra",
+  "name": "Hydra",
+  "collection": "Monstrous Manual Core",
+  "variants": 4,
+  "climateTerrain": "Any swamp",
+  "frequency": "Uncommon",
+  "hitDice": "5-12",
+  "hitDiceMin": 5,
+  "hitDiceMax": 7,
+  "xpMin": 2000,
+  "xpMax": 3000,
+  "summary": "Hydrae are immense reptilian monsters with multiple heads. For each Hit Die the hydra has, it will have one head.",
+  "file": "monsters_monstrous_manual_core.json"
  },
  {
   "id": "hydroloth",
@@ -16905,6 +17925,21 @@
   "file": "monsters_mc_annuals.json"
  },
  {
+  "id": "insect",
+  "name": "Insect",
+  "collection": "Monstrous Manual Core",
+  "variants": 28,
+  "climateTerrain": null,
+  "frequency": null,
+  "hitDice": "2 or 3",
+  "hitDiceMin": 0,
+  "hitDiceMax": 10,
+  "xpMin": 15,
+  "xpMax": 6000,
+  "summary": "Both worker and warrior ants fight. If a warrior manages to bite, it also tries to sting for 3d4 points damage.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
   "id": "insect_swarm",
   "name": "Insect Swarm",
   "collection": "Dark Sun",
@@ -16950,6 +17985,21 @@
   "file": "monsters_spelljammer.json"
  },
  {
+  "id": "insectoid_exoskeleton",
+  "name": "Insectoid (Exoskeleton)",
+  "collection": "Ravenloft",
+  "variants": 3,
+  "climateTerrain": "Ravenloft",
+  "frequency": "Rare",
+  "hitDice": "2",
+  "hitDiceMin": 2,
+  "hitDiceMax": 7,
+  "xpMin": 120,
+  "xpMax": 1400,
+  "summary": "Insectoid skeletons are, from a distance, easy to mistake for their still-living brethren. However, upon closer examination it quickly becomes obvious that these creatures are no longer living.",
+  "file": "monsters_ravenloft.json"
+ },
+ {
   "id": "intellect_devourer",
   "name": "Intellect Devourer",
   "collection": "Monstrous Manual Core",
@@ -16962,6 +18012,21 @@
   "xpMin": 650,
   "xpMax": 6000,
   "summary": "Ustilagor are the larval form of intellect devourers. Like their parents, they look like brains with four legs.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
+  "id": "intelligent_plant",
+  "name": "Intelligent Plant",
+  "collection": "Monstrous Manual Core",
+  "variants": 7,
+  "climateTerrain": "Temperate or subtropical forest",
+  "frequency": "Very rare",
+  "hitDice": "6, +1 hp per year",
+  "hitDiceMin": 0,
+  "hitDiceMax": 8,
+  "xpMin": 35,
+  "xpMax": 2000,
+  "summary": "This tree is named for its noose-like vines. Hangman trees are deciduous, resembling thick oaks with few branches and sparse foliage.",
   "file": "monsters_monstrous_manual_core.json"
  },
  {
@@ -18945,6 +20010,36 @@
   "file": "monsters_other_campaigns_magazines.json"
  },
  {
+  "id": "life_shaped_creations_guardian",
+  "name": "Life-Shaped Creations: Guardian",
+  "collection": "MC Annuals",
+  "variants": 5,
+  "climateTerrain": "Tropical cliffs",
+  "frequency": "Very rare",
+  "hitDice": "2",
+  "hitDiceMin": 0,
+  "hitDiceMax": 3,
+  "xpMin": 7,
+  "xpMax": 120,
+  "summary": "These canine beasts have wide, grasping paws and extremely flexible legs, allowing them to climb even sheer slopes. On Athas, they accompany halfling climbers, giving them protection and aiding them with their keen sense of smell, hearing, and sight.",
+  "file": "monsters_mc_annuals.json"
+ },
+ {
+  "id": "life_shaped_creations_transport",
+  "name": "Life-Shaped Creations: Transport",
+  "collection": "MC Annuals",
+  "variants": 4,
+  "climateTerrain": "Tropical cliffs",
+  "frequency": "Very rare",
+  "hitDice": "4",
+  "hitDiceMin": 4,
+  "hitDiceMax": 9,
+  "xpMin": 120,
+  "xpMax": 975,
+  "summary": "Breeze sprites (which is what ber-ethern means) are the smallest mounts used by the windriders of Athas. They are insectoid flyers with room to carry one halfling rider and 25 pounds of cargo.",
+  "file": "monsters_mc_annuals.json"
+ },
+ {
   "id": "light",
   "name": "Light (Aasimon)",
   "collection": "Planescape",
@@ -19065,6 +20160,21 @@
   "file": "monsters_other_campaigns_magazines.json"
  },
  {
+  "id": "living_idol",
+  "name": "Living Idol",
+  "collection": "Forgotten Realms & Continents",
+  "variants": 4,
+  "climateTerrain": "Any",
+  "frequency": "Very rare",
+  "hitDice": "9",
+  "hitDiceMin": 9,
+  "hitDiceMax": 16,
+  "xpMin": 9000,
+  "xpMax": 16000,
+  "summary": "Living idols appear to be very large stone statues. They can be of any shape, either monster, animal, human, or demihuman.",
+  "file": "monsters_forgotten_realms_continents.json"
+ },
+ {
   "id": "living_lahar",
   "name": "Living Lahar",
   "collection": "Other Campaigns / Magazines",
@@ -19080,6 +20190,21 @@
   "file": "monsters_other_campaigns_magazines.json"
  },
  {
+  "id": "living_statue",
+  "name": "Living Statue",
+  "collection": "Mystara & Savage Coast",
+  "variants": 6,
+  "climateTerrain": "Any",
+  "frequency": "Very rare",
+  "hitDice": "3",
+  "hitDiceMin": 1,
+  "hitDiceMax": 5,
+  "xpMin": 120,
+  "xpMax": 650,
+  "summary": "Living statues are almost always made in humanoid form, though other forms are possible. Unless it moves, a living statue looks just like a normal statue made from stone, crystal or metal.",
+  "file": "monsters_mystara_savage_coast.json"
+ },
+ {
   "id": "living_steel",
   "name": "Living Steel",
   "collection": "MC Annuals",
@@ -19093,6 +20218,21 @@
   "xpMax": 5000,
   "summary": "Living steel usually appears as a humanoid mass of pure, shining steel, almost liquid in its motions. It reflects bright light and absorbs heat; to those with infravision, it appears as a cold blue lump.",
   "file": "monsters_mc_annuals.json"
+ },
+ {
+  "id": "living_tatoo",
+  "name": "Living Tatoo",
+  "collection": "Ravenloft",
+  "variants": 5,
+  "climateTerrain": "Nightmare Lands",
+  "frequency": "Very rare",
+  "hitDice": "3+3",
+  "hitDiceMin": 2,
+  "hitDiceMax": 4,
+  "xpMin": 270,
+  "xpMax": 975,
+  "summary": "Living tattoos come in many varieties, but the powers of the creature and the role that it is to play in its owner's life are always reflected in the shape of the tattoo.",
+  "file": "monsters_ravenloft.json"
  },
  {
   "id": "living_wall",
@@ -19138,6 +20278,36 @@
   "xpMax": 3000,
   "summary": "Living webs, also known as carnivorous webs or duleep, are omnivores that roam subterranean caverns and deserted ruins.",
   "file": "monsters_forgotten_realms_continents.json"
+ },
+ {
+  "id": "lizard",
+  "name": "Lizard",
+  "collection": "Monstrous Manual Core",
+  "variants": 4,
+  "climateTerrain": "Any warm land",
+  "frequency": "Very rare",
+  "hitDice": "10",
+  "hitDiceMin": 3,
+  "hitDiceMax": 10,
+  "xpMin": 175,
+  "xpMax": 3000,
+  "summary": "Fire lizards resemble wingless red dragons and are sometimes called “false dragons”. They are gray-colored with mottled red and brown back and reddish undersides.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
+  "id": "lizard_mystara",
+  "name": "Lizard (Mystara)",
+  "collection": "Mystara & Savage Coast",
+  "variants": 8,
+  "climateTerrain": "Temperate forests and hills",
+  "frequency": "Uncommon",
+  "hitDice": "4+2",
+  "hitDiceMin": 2,
+  "hitDiceMax": 6,
+  "xpMin": 65,
+  "xpMax": 650,
+  "summary": "With its scaly skin and fearsome face, the 6-foot-long draco lizard looks draconian – its appearance explains how this creature got its name.",
+  "file": "monsters_mystara_savage_coast.json"
  },
  {
   "id": "lizard_man",
@@ -19198,6 +20368,36 @@
   "xpMax": 270,
   "summary": "Jarak-sinn are a vile race of lizard men devoted to the worship of Chislev. All civilized races avoid associating with the vulgar, vicious, foul jarak.sinn.",
   "file": "monsters_dragonlance.json"
+ },
+ {
+  "id": "lizard_kin_mystara",
+  "name": "Lizard-kin (Mystara)",
+  "collection": "Mystara & Savage Coast",
+  "variants": 4,
+  "climateTerrain": "Temperate or subtropical swamp or forests",
+  "frequency": "Uncommon",
+  "hitDice": "2",
+  "hitDiceMin": 2,
+  "hitDiceMax": 7,
+  "xpMin": 65,
+  "xpMax": 420,
+  "summary": "These reptilian humanoids stand about a foot tall, with bodies sheathed in rough brown or green skin. Their black, pupil-less eyes boast infravision with a 90-foot range.",
+  "file": "monsters_mystara_savage_coast.json"
+ },
+ {
+  "id": "lizard_kin_savage_coast",
+  "name": "Lizard-kin (Savage Coast)",
+  "collection": "Mystara & Savage Coast",
+  "variants": 4,
+  "climateTerrain": "Temperate to subtropicalswamps and forests",
+  "frequency": "Uncommon",
+  "hitDice": "2",
+  "hitDiceMin": 2,
+  "hitDiceMax": 3,
+  "xpMin": 65,
+  "xpMax": 420,
+  "summary": "All lizard kin speak a variant of the shazak tongue, which has a written form that shazaks and a few gurrash mages understand. Fluency with one dialect gives a basic understanding of the other two.",
+  "file": "monsters_mystara_savage_coast.json"
  },
  {
   "id": "locathah",
@@ -19618,6 +20818,21 @@
   "xpMax": 11000,
   "summary": "Non-Zhentish wizards are all viewed as a threat by Zhent wizards. And there are usually lots of wizards, Zhent and non-Zhent, in Zhentil Keep.",
   "file": "monsters_mc_annuals.json"
+ },
+ {
+  "id": "magen",
+  "name": "Magen",
+  "collection": "Mystara & Savage Coast",
+  "variants": 4,
+  "climateTerrain": "Any",
+  "frequency": "Very rare",
+  "hitDice": "3+2",
+  "hitDiceMin": 2,
+  "hitDiceMax": 5,
+  "xpMin": 120,
+  "xpMax": 420,
+  "summary": "Wizards construct magens out of a magically charged gelatin using shaped molds. Magens usually resemble perfectly formed humans, though some vain wizards fashion the magen faces to mirror their own.",
+  "file": "monsters_mystara_savage_coast.json"
  },
  {
   "id": "maggot_golem",
@@ -20805,6 +22020,21 @@
   "file": "monsters_planescape.json"
  },
  {
+  "id": "minimal_mammal",
+  "name": "Minimal Mammal",
+  "collection": "Other Campaigns / Magazines",
+  "variants": 29,
+  "climateTerrain": null,
+  "frequency": "Very Rare",
+  "hitDice": "1",
+  "hitDiceMin": 0,
+  "hitDiceMax": 3,
+  "xpMin": 7,
+  "xpMax": 120,
+  "summary": "Minimals fight in the same manner as the normal breeds. Some of the carnivores are even more aggressive.",
+  "file": "monsters_other_campaigns_magazines.json"
+ },
+ {
   "id": "minion_of_set",
   "name": "Minion of Set",
   "collection": "Planescape",
@@ -21073,6 +22303,21 @@
   "xpMax": 175,
   "summary": "Moat cats are magical crossbreeds of newts and large cats such as cheetahs or mountain lions. Amphibious, they must keep their skin wet, and thus make perfect guardians for a wizard's castle moat.",
   "file": "monsters_other_campaigns_magazines.json"
+ },
+ {
+  "id": "modron",
+  "name": "Modron",
+  "collection": "Planescape",
+  "variants": 15,
+  "climateTerrain": "Mechanus",
+  "frequency": "Common",
+  "hitDice": "1+1 or 1-1",
+  "hitDiceMin": 2,
+  "hitDiceMax": 18,
+  "xpMin": 175,
+  "xpMax": 36000,
+  "summary": "It is only logical, as it is with all things modron, that they are native to the orderly plane of Mechanus. The two, plane and modrons, probably would not exist without each other - modron society defines the plane, just as the plane shapes them.",
+  "file": "monsters_planescape.json"
  },
  {
   "id": "moigno",
@@ -21988,6 +23233,21 @@
   "xpMax": 120,
   "summary": "This wood-dwelling, intelligent form of plant life has many similarities to a zombie, but it is in fact neither animal nor undead.",
   "file": "monsters_mc_annuals.json"
+ },
+ {
+  "id": "negative_quasielemental",
+  "name": "Negative Quasielemental",
+  "collection": "Planescape",
+  "variants": 4,
+  "climateTerrain": "Quasiplane of Ash",
+  "frequency": "Common",
+  "hitDice": "6, 9, or 12",
+  "hitDiceMin": null,
+  "hitDiceMax": null,
+  "xpMin": null,
+  "xpMax": null,
+  "summary": "For reasons that graybeards love to rattle their bone-boxes about, quasielementals simply aren't as powerful, in general, as elementals or paraelementals.",
+  "file": "monsters_planescape.json"
  },
  {
   "id": "neglected_spirit_ancestral",
@@ -23010,6 +24270,36 @@
   "file": "monsters_planescape.json"
  },
  {
+  "id": "ooze_slime_jelly_i",
+  "name": "Ooze/Slime/Jelly I",
+  "collection": "Monstrous Manual Core",
+  "variants": 4,
+  "climateTerrain": "Any subterranean",
+  "frequency": "Very rare",
+  "hitDice": "2+2",
+  "hitDiceMin": 2,
+  "hitDiceMax": 17,
+  "xpMin": 420,
+  "xpMax": 420,
+  "summary": "Olive slime is a strain of monstrous plant life, closely related to green slime, that grows while clinging to ceilings. More dangerous than green slime, olive slime favors moist, subterranean regions.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
+  "id": "ooze_slime_jelly_ii",
+  "name": "Ooze/Slime/Jelly II",
+  "collection": "Monstrous Manual Core",
+  "variants": 5,
+  "climateTerrain": "Subterranean",
+  "frequency": "Uncommon",
+  "hitDice": "6",
+  "hitDiceMin": 2,
+  "hitDiceMax": 6,
+  "xpMin": 65,
+  "xpMax": 650,
+  "summary": "This monster resembles a giant amoeba, seeping through darkened corridors, through cracks and under doors, searching for flesh or cellulose to devour. Their form allows them to travel on walls and ceilings and drop on unsuspecting prey.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
   "id": "ophidian",
   "name": "Ophidian",
   "collection": "MC Annuals",
@@ -23445,6 +24735,21 @@
   "file": "monsters_other_campaigns_magazines.json"
  },
  {
+  "id": "paraelemental",
+  "name": "Paraelemental",
+  "collection": "Planescape",
+  "variants": 4,
+  "climateTerrain": "Paraplane of Ice",
+  "frequency": "Common",
+  "hitDice": "8, 12, or 16",
+  "hitDiceMin": null,
+  "hitDiceMax": null,
+  "xpMin": null,
+  "xpMax": null,
+  "summary": "generally regarded as slightly less powerful than elementals, yet still mightier than quasielementals (though plenty of inner-planar scholars dispute such rankings).",
+  "file": "monsters_planescape.json"
+ },
+ {
   "id": "paraelemental_beast_sun",
   "name": "Paraelemental Beast, Sun",
   "collection": "Dark Sun",
@@ -23473,6 +24778,21 @@
   "xpMax": 2000,
   "summary": "Native to Mechanus, this creature weals a floor-length black leather dress, the top of which molds to every curve of its body.",
   "file": "monsters_planescape.json"
+ },
+ {
+  "id": "parasite_al_qadim",
+  "name": "Parasite",
+  "collection": "MC Annuals",
+  "variants": 5,
+  "climateTerrain": "Any land",
+  "frequency": "Very rare",
+  "hitDice": "½",
+  "hitDiceMin": 0,
+  "hitDiceMax": 1,
+  "xpMin": 15,
+  "xpMax": 270,
+  "summary": "This small worm has metallic skin and four eyes that look like tiny red gems. It coils into the shape of a ring and waits for an intelligent creature to wear it.",
+  "file": "monsters_mc_annuals.json"
  },
  {
   "id": "parasite",
@@ -23578,6 +24898,21 @@
   "xpMax": null,
   "summary": "Pearl dragons are easily identifiable because their scales appear to be made of that precious substance for which they are named. As they age, their scales become increasingly lustrous.",
   "file": "monsters_mc_annuals.json"
+ },
+ {
+  "id": "pedipalp",
+  "name": "Pedipalp",
+  "collection": "Forgotten Realms & Continents",
+  "variants": 3,
+  "climateTerrain": "All except artic/all except tundra",
+  "frequency": "Rare",
+  "hitDice": "1+1",
+  "hitDiceMin": 1,
+  "hitDiceMax": 4,
+  "xpMin": 35,
+  "xpMax": 650,
+  "summary": "Pedipalpi resemble a cross between a spider and a scorpion, and can be found in many colors. Brown and tan are the most common, but russet and bottle-green individuals are also numerous.",
+  "file": "monsters_forgotten_realms_continents.json"
  },
  {
   "id": "pegasus",
@@ -24105,6 +25440,21 @@
   "file": "monsters_planescape.json"
  },
  {
+  "id": "plant_savage_coast",
+  "name": "Plant (Savage Coast)",
+  "collection": "Mystara & Savage Coast",
+  "variants": 5,
+  "climateTerrain": "River",
+  "frequency": "Common",
+  "hitDice": "1 hp",
+  "hitDiceMin": 0,
+  "hitDiceMax": 8,
+  "xpMin": 35,
+  "xpMax": 975,
+  "summary": "The amber lotus is a variety of aquatic plant thriving in the Dream River marking the eastern border of Renardy. The amber lotus has wide, circular leaves, much like those found on a water lily.",
+  "file": "monsters_mystara_savage_coast.json"
+ },
+ {
   "id": "plant_carnivorous",
   "name": "Plant, Carnivorous (Oerth)",
   "collection": "Greyhawk",
@@ -24283,6 +25633,21 @@
   "xpMax": 8000,
   "summary": "The porton is a strange creature unique to the world of Gnibile. It appears as a shimmering disk, definitely insubstantial and not truly visible in and of itself.",
   "file": "monsters_other_campaigns_magazines.json"
+ },
+ {
+  "id": "positive_quasielemental",
+  "name": "Positive Quasielemental",
+  "collection": "Planescape",
+  "variants": 4,
+  "climateTerrain": "Quasiplane of Lightning",
+  "frequency": "Common",
+  "hitDice": "6, 9, or 12",
+  "hitDiceMin": null,
+  "hitDiceMax": null,
+  "xpMin": null,
+  "xpMax": null,
+  "summary": "Note: For general information on quasielementals, refer to the first few paragraphs of the entry for negative quasielementals.",
+  "file": "monsters_planescape.json"
  },
  {
   "id": "power_symbiont",
@@ -24898,6 +26263,21 @@
   "xpMax": null,
   "summary": "Ask any blood in Sigil, and she'll tell you that the Ragers are a band of addle-coved bashers who're a menace to anything in their path. Then she'll tell you what she really thinks, in words that can't be repeated here.",
   "file": "monsters_planescape.json"
+ },
+ {
+  "id": "raggamoffyn",
+  "name": "Raggamoffyn",
+  "collection": "MC Annuals",
+  "variants": 4,
+  "climateTerrain": "Temperate urban",
+  "frequency": "Uncommon",
+  "hitDice": "1",
+  "hitDiceMin": 1,
+  "hitDiceMax": 7,
+  "xpMin": 120,
+  "xpMax": 3000,
+  "summary": "Raggamoffyns speak no known language, though they understand spoken common well enough.",
+  "file": "monsters_mc_annuals.json"
  },
  {
   "id": "ragnhilder",
@@ -25770,6 +27150,21 @@
   "file": "monsters_spelljammer.json"
  },
  {
+  "id": "rohch",
+  "name": "Rohch",
+  "collection": "Forgotten Realms & Continents",
+  "variants": 4,
+  "climateTerrain": "Any forest",
+  "frequency": "Uncommon",
+  "hitDice": "1",
+  "hitDiceMin": 1,
+  "hitDiceMax": 8,
+  "xpMin": 15,
+  "xpMax": 2000,
+  "summary": "The creatures have a mix of tough carapace covering their bodies. Tufts of fur jut from parts of their legs.",
+  "file": "monsters_forgotten_realms_continents.json"
+ },
+ {
   "id": "roller",
   "name": "Roller (Living Machine)",
   "collection": "Other Campaigns / Magazines",
@@ -26413,6 +27808,21 @@
   "xpMax": 2000,
   "summary": "Gossamers are spectral creatures that feed upon the life energy of their victims. They are counted among Loht's host of the dead, or saugh.",
   "file": "monsters_spelljammer.json"
+ },
+ {
+  "id": "saurial",
+  "name": "Saurial",
+  "collection": "MC Annuals",
+  "variants": 4,
+  "climateTerrain": "Jungle",
+  "frequency": "Very rare",
+  "hitDice": "2",
+  "hitDiceMin": 2,
+  "hitDiceMax": 4,
+  "xpMin": 35,
+  "xpMax": 120,
+  "summary": "There are many different races of saurials, but only finheads, bladebacks, flyers, and hornheads are currently in the Realms. These are the names provided by the natives of the Realms to these newcomers.",
+  "file": "monsters_mc_annuals.json"
  },
  {
   "id": "savant_aboleth",
@@ -27420,6 +28830,21 @@
   "file": "monsters_forgotten_realms_continents.json"
  },
  {
+  "id": "shapeshifter_mystara",
+  "name": "Shapeshifter (Mystara)",
+  "collection": "Mystara & Savage Coast",
+  "variants": 4,
+  "climateTerrain": "Any",
+  "frequency": "Very rare",
+  "hitDice": "8",
+  "hitDiceMin": 3,
+  "hitDiceMax": 14,
+  "xpMin": 2000,
+  "xpMax": 8000,
+  "summary": "Certain species also exist whose main feature is the ability to change shape.",
+  "file": "monsters_mystara_savage_coast.json"
+ },
+ {
   "id": "shaqat_beetle",
   "name": "Shaqat Beetle",
   "collection": "Other Campaigns / Magazines",
@@ -28395,6 +29820,21 @@
   "file": "monsters_other_campaigns_magazines.json"
  },
  {
+  "id": "slaad",
+  "name": "Slaad",
+  "collection": "Planescape",
+  "variants": 5,
+  "climateTerrain": "Limbo",
+  "frequency": "Uncommon",
+  "hitDice": "7+3",
+  "hitDiceMin": 7,
+  "hitDiceMax": 15,
+  "xpMin": 2000,
+  "xpMax": 22000,
+  "summary": "Slaad heads are huge and their claws extremely sharp. A symbol of power is embedded in the forehead.",
+  "file": "monsters_planescape.json"
+ },
+ {
   "id": "slasrath",
   "name": "Slasrath",
   "collection": "Planescape",
@@ -28603,6 +30043,21 @@
   "xpMax": 10000,
   "summary": "Flail snails are silicon-based gastropods distantly related to ordinary garden snails. Their shells average eight feet high at the crown and are masses of neon blues, reds, greens, and yellows.",
   "file": "monsters_greyhawk.json"
+ },
+ {
+  "id": "snake",
+  "name": "Snake",
+  "collection": "Monstrous Manual Core",
+  "variants": 9,
+  "climateTerrain": "Any temperate",
+  "frequency": "Very rare",
+  "hitDice": "6",
+  "hitDiceMin": 1,
+  "hitDiceMax": 10,
+  "xpMin": 175,
+  "xpMax": 3000,
+  "summary": "There are basically two types of snakes, in all manner of sizes. The poisonous snakes make up for their relatively smaller size with deadly venoms, while the larger constrictors squeeze their victims to death.",
+  "file": "monsters_monstrous_manual_core.json"
  },
  {
   "id": "snake_flying",
@@ -29115,6 +30570,36 @@
   "file": "monsters_planescape.json"
  },
  {
+  "id": "sphinx",
+  "name": "Sphinx",
+  "collection": "Monstrous Manual Core",
+  "variants": 4,
+  "climateTerrain": "Warm lands",
+  "frequency": "Very rare",
+  "hitDice": "12",
+  "hitDiceMin": 8,
+  "hitDiceMax": 12,
+  "xpMin": 1400,
+  "xpMax": 7000,
+  "summary": "Androsphinxes are huge, winged mythological creatures with the bodies of male lions and man-like facial features. They can speak the languages of common and all sphinxes.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
+  "id": "spider_mm",
+  "name": "Spider",
+  "collection": "Monstrous Manual Core",
+  "variants": 10,
+  "climateTerrain": "Any nonarcticland",
+  "frequency": "Common",
+  "hitDice": "1-1",
+  "hitDiceMin": 1,
+  "hitDiceMax": 7,
+  "xpMin": 65,
+  "xpMax": 2000,
+  "summary": "Spiders have eight legs and eight eyes. They usually fit into two categories: web-spinners, which have bulbous abdomens and thin, sleek legs; and hunting spiders, which have smaller bodies, larger heads and fangs, and hairy bodies and legs.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
   "id": "spider_athas",
   "name": "Spider (Athas)",
   "collection": "Dark Sun",
@@ -29233,6 +30718,21 @@
   "xpMax": 1,
   "summary": "Though an ancient species in the Forgotten Realms, monkey spiders' tiny size and harmlessness have kept them unnoticed until now.",
   "file": "monsters_forgotten_realms_continents.json"
+ },
+ {
+  "id": "spider_kin",
+  "name": "Spider-kin",
+  "collection": "Mystara & Savage Coast",
+  "variants": 4,
+  "climateTerrain": "Non-artic forest",
+  "frequency": "Rare",
+  "hitDice": "3",
+  "hitDiceMin": 0,
+  "hitDiceMax": 5,
+  "xpMin": 65,
+  "xpMax": 650,
+  "summary": "These creatures are about the size of small ponies and are nearly indistinguishable from the various types of giant, web-spinning spiders.",
+  "file": "monsters_mystara_savage_coast.json"
  },
  {
   "id": "spider_spy",
@@ -29548,6 +31048,36 @@
   "xpMax": null,
   "summary": "These ugly, dour cousins of gnomes are able to become giant-sized at will.",
   "file": "monsters_monstrous_manual_core.json"
+ },
+ {
+  "id": "sprite",
+  "name": "Sprite",
+  "collection": "Greyhawk",
+  "variants": 6,
+  "climateTerrain": "Meadows and woods",
+  "frequency": "Rare",
+  "hitDice": "1",
+  "hitDiceMin": 0,
+  "hitDiceMax": 1,
+  "xpMin": 270,
+  "xpMax": 650,
+  "summary": "Sprites are shy and reclusive faerie people, related to other faerie-folk, like brownies and leprechauns. There are several varieties, including pixies and nixies.",
+  "file": "monsters_greyhawk.json"
+ },
+ {
+  "id": "spyder_fiend",
+  "name": "Spyder-Fiend",
+  "collection": "MC Annuals",
+  "variants": 5,
+  "climateTerrain": "Any",
+  "frequency": "Uncommon (very rare outside the Steaming Fen)",
+  "hitDice": "4",
+  "hitDiceMin": 4,
+  "hitDiceMax": 12,
+  "xpMin": 5000,
+  "xpMax": 25000,
+  "summary": "The head and neck usually are covered with matted, dirty fur. Under all the grime, the fur is gray with lighter patches around the eyes and snout.",
+  "file": "monsters_mc_annuals.json"
  },
  {
   "id": "squeaker",
@@ -30043,6 +31573,21 @@
   "xpMax": 650,
   "summary": "Su-monsters look like big gray monkeys, 4 to 5 feet tall. They have large bones and muscular limbs, but they always appear a bit underfed, because their ribs and vertebrae show prominently.",
   "file": "monsters_monstrous_manual_core.json"
+ },
+ {
+  "id": "subterranean_fish",
+  "name": "Subterranean Fish",
+  "collection": "MC Annuals",
+  "variants": 3,
+  "climateTerrain": "Underground pools, streams, and rivers",
+  "frequency": "Rare",
+  "hitDice": "1",
+  "hitDiceMin": 1,
+  "hitDiceMax": 1,
+  "xpMin": 35,
+  "xpMax": 35,
+  "summary": "While not as vicious as barracuda or piranha, these fish are carnivorous and enjoy the taste of flesh, attacking creatures of rat size and larger (even larger than themselves) when they are hungry.",
+  "file": "monsters_mc_annuals.json"
  },
  {
   "id": "subterranean_pudding",
@@ -32040,6 +33585,21 @@
   "file": "monsters_other_campaigns_magazines.json"
  },
  {
+  "id": "tropical_fish",
+  "name": "Tropical Fish",
+  "collection": "MC Annuals",
+  "variants": 4,
+  "climateTerrain": "Tropical salt water",
+  "frequency": "Uncommon",
+  "hitDice": "6",
+  "hitDiceMin": 1,
+  "hitDiceMax": 6,
+  "xpMin": 420,
+  "xpMax": 3000,
+  "summary": "The giant grouper is a lurking predator that can be found near coral reefs and the wrecks of sunken ships. The largest specimens have been known to reach a length of 20 feet and weigh 1,000 pounds.",
+  "file": "monsters_mc_annuals.json"
+ },
+ {
   "id": "tropical_mammal",
   "name": "Tropical Mammal",
   "collection": "Other Campaigns / Magazines",
@@ -32625,6 +34185,21 @@
   "file": "monsters_forgotten_realms_continents.json"
  },
  {
+  "id": "urchin",
+  "name": "Urchin",
+  "collection": "Monstrous Manual Core",
+  "variants": 6,
+  "climateTerrain": "Sea bed, coast",
+  "frequency": "Uncommon",
+  "hitDice": "1+1",
+  "hitDiceMin": 1,
+  "hitDiceMax": 5,
+  "xpMin": 65,
+  "xpMax": 975,
+  "summary": "They resemble 3-foot-diameter balls covered with thousands of 3-inch-long, needle-sharp spines. There are several species of urchins, which can be distinguished from each other by their distinctive colors.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
   "id": "urd",
   "name": "Urd",
   "collection": "Other Campaigns / Magazines",
@@ -33043,6 +34618,21 @@
   "xpMax": 650,
   "summary": "These horrid creatures are products of the Lower Planes.",
   "file": "monsters_planescape.json"
+ },
+ {
+  "id": "variant_skeleton",
+  "name": "Variant Skeleton",
+  "collection": "MC Annuals",
+  "variants": 3,
+  "climateTerrain": "Any",
+  "frequency": "Very rare",
+  "hitDice": "1-1",
+  "hitDiceMin": 1,
+  "hitDiceMax": 4,
+  "xpMin": 65,
+  "xpMax": 975,
+  "summary": "Although it looks like a normal skeleton, a dust skeleton weighs about one-fifth as much, as its bones are dried almost to the point of disintegration. Wherever it walks, the skeleton leaves a faint trail of blue-gray dust hanging in the air.",
+  "file": "monsters_mc_annuals.json"
  },
  {
   "id": "varkha",
@@ -33582,6 +35172,21 @@
   "xpMin": null,
   "xpMax": null,
   "summary": "The wallaras (sometimes called chameleon men) are the oldest of the Lizard-kin races and are descended from dragons. Once a proud and wise race, the wallaras were reduced to their current primitive state through the action of the araneas.",
+  "file": "monsters_mystara_savage_coast.json"
+ },
+ {
+  "id": "wallaran_spirit",
+  "name": "Wallaran Spirit",
+  "collection": "Mystara & Savage Coast",
+  "variants": 3,
+  "climateTerrain": "Dreamlands",
+  "frequency": "Very rare",
+  "hitDice": "10",
+  "hitDiceMin": 10,
+  "hitDiceMax": 10,
+  "xpMin": 1000,
+  "xpMax": 1000,
+  "summary": "Wallaran spirits take the form of various animals from the wallaran grasslands. Many different types exist, but three of the most common forms are the kangaroo, the koala, and the kookaburra.",
   "file": "monsters_mystara_savage_coast.json"
  },
  {
@@ -34350,6 +35955,21 @@
   "file": "monsters_dark_sun.json"
  },
  {
+  "id": "whale",
+  "name": "Whale",
+  "collection": "Monstrous Manual Core",
+  "variants": 5,
+  "climateTerrain": "Oceans",
+  "frequency": "Common",
+  "hitDice": "12 to 36",
+  "hitDiceMin": null,
+  "hitDiceMax": null,
+  "xpMin": null,
+  "xpMax": null,
+  "summary": "Common whales range in size from a 10-foot-long calf to 110-foot-long blue whales. The skin is normally blue-gray.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
   "id": "whale_astral",
   "name": "Whale, Astral",
   "collection": "Other Campaigns / Magazines",
@@ -34740,6 +36360,21 @@
   "file": "monsters_ravenloft.json"
  },
  {
+  "id": "witchlight_marauder",
+  "name": "Witchlight Marauder",
+  "collection": "Spelljammer",
+  "variants": 5,
+  "climateTerrain": "Any",
+  "frequency": "Very rare",
+  "hitDice": "15",
+  "hitDiceMin": 4,
+  "hitDiceMax": 45,
+  "xpMin": 270,
+  "xpMax": 40000,
+  "summary": "Orc shamans created the witchlight marauders during the escalation of the Unhuman Wars to “counter ruthless elf aggression”, as one surviving orc scroll reads.",
+  "file": "monsters_spelljammer.json"
+ },
+ {
   "id": "wizshade",
   "name": "Wizshade",
   "collection": "MC Annuals",
@@ -34888,6 +36523,36 @@
   "xpMax": 20000,
   "summary": "Of all the nature spirits of Rashemen, the most powerful is the great being known as the wood man.",
   "file": "monsters_mc_annuals.json"
+ },
+ {
+  "id": "worm",
+  "name": "Worm",
+  "collection": "Monstrous Manual Core",
+  "variants": 6,
+  "climateTerrain": "Subterranean",
+  "frequency": "Rare",
+  "hitDice": "15",
+  "hitDiceMin": 0,
+  "hitDiceMax": 15,
+  "xpMin": 15,
+  "xpMax": 13000,
+  "summary": "A constant threat to subterranean explorers, the purple worm burrows through the earth in search of prey. The worm is sensitive to minute vibrations in the earth, and can sense prey at a range of 60 feet.",
+  "file": "monsters_monstrous_manual_core.json"
+ },
+ {
+  "id": "worm_mystara",
+  "name": "Worm (Mystara)",
+  "collection": "Mystara & Savage Coast",
+  "variants": 7,
+  "climateTerrain": "Subterranean",
+  "frequency": "Very rare",
+  "hitDice": "25-50",
+  "hitDiceMin": 2,
+  "hitDiceMax": 70,
+  "xpMin": 650,
+  "xpMax": 25000,
+  "summary": "A great annelid's skin looks like damp rock, usually grayish brown in color. The creature is segmented, just like an ordinary earthworm; the largest great annelids may have 600 segments or more.",
+  "file": "monsters_mystara_savage_coast.json"
  },
  {
   "id": "worm_lukhorn",
@@ -35143,6 +36808,21 @@
   "xpMax": null,
   "summary": "Ah, life – there's no spot in the multiverse where it hasn't managed to take hold. Perhaps, in a tome dedicated to the creatures of the inhospitable Inner Planes, such a concept should be a theme, or even the theme.",
   "file": "monsters_planescape.json"
+ },
+ {
+  "id": "xakhun_spider",
+  "name": "Xakhun Spider",
+  "collection": "Other Campaigns / Magazines",
+  "variants": 4,
+  "climateTerrain": "Any non-arctic",
+  "frequency": "Very rare",
+  "hitDice": "1+1",
+  "hitDiceMin": 1,
+  "hitDiceMax": 4,
+  "xpMin": 270,
+  "xpMax": 1400,
+  "summary": "As an extension of their worship of Lolth, the Xakhun revere spiders, for they are all the denoness' children. Four types of spiders are most commonly encountered aboard Xakhun windships.",
+  "file": "monsters_other_campaigns_magazines.json"
  },
  {
   "id": "xanthon_the_baneful",
@@ -35758,6 +37438,21 @@
   "xpMax": 22000,
   "summary": "Zodar are an incredibly powerful race of bipeds. They are all identical, standing exactly six feet tall.",
   "file": "monsters_spelljammer.json"
+ },
+ {
+  "id": "zombie",
+  "name": "Zombie",
+  "collection": "Monstrous Manual Core",
+  "variants": 5,
+  "climateTerrain": "Any",
+  "frequency": "Rare",
+  "hitDice": "2",
+  "hitDiceMin": 2,
+  "hitDiceMax": 6,
+  "xpMin": 65,
+  "xpMax": 975,
+  "summary": "Zombies are mindless, animated corpses controlled by their creators, usually evil wizards or priests.",
+  "file": "monsters_monstrous_manual_core.json"
  },
  {
   "id": "zombie_fog",
