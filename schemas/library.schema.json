@@ -1385,8 +1385,7 @@
         "spellSheets",
         "spellSlotAllotments",
         "status",
-        "favoriteSpellIDs",
-        "wizardSpellbook"
+        "favoriteSpellIDs"
       ],
       "properties": {
         "id": {
@@ -2733,8 +2732,7 @@
         "id",
         "level",
         "caster",
-        "isSpent",
-        "orderKey"
+        "isSpent"
       ],
       "properties": {
         "id": {
