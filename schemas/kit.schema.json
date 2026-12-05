@@ -410,6 +410,20 @@
         }
       }
     },
+    "ArmorPicks": {
+      "description": "Armaduras do kit (scripts/curate_kit_armor.py). Nomes de armor.json.",
+      "type": "object",
+      "required": ["body", "shields", "helms", "required", "recommended", "discouraged"],
+      "additionalProperties": false,
+      "properties": {
+        "body": { "description": "O que o kit deixa ter na criação; null = regra da classe; [] = nada.", "type": ["array", "null"], "items": { "type": "string" } },
+        "shields": { "type": ["array", "null"], "items": { "type": "string" } },
+        "helms": { "type": ["array", "null"], "items": { "type": "string" } },
+        "required": { "type": "array", "items": { "type": "string" } },
+        "recommended": { "type": "array", "items": { "type": "string" } },
+        "discouraged": { "type": "array", "items": { "type": "string" } }
+      }
+    },
     "ArmorRules": {
       "type": "object",
       "required": [
@@ -417,6 +431,9 @@
         "notes"
       ],
       "properties": {
+        "picks": {
+          "$ref": "#/$defs/ArmorPicks"
+        },
         "metalAllowed": {
           "type": "boolean"
         },

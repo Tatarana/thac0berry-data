@@ -1,0 +1,1746 @@
+{
+ "amazon_priestess": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Banded mail",
+   "Bronze plate mail"
+  ],
+  "shields": [
+   "Buckler Shield",
+   "Small Shield",
+   "Medium Shield",
+   "Body Shield"
+  ],
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "barbarian_berserker_priest": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "nobleman_priest": {
+  "body": [
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "outlaw_priest": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": [
+   "Banded mail",
+   "Brigandine",
+   "Bronze plate mail",
+   "Chain mail",
+   "Field plate",
+   "Full plate",
+   "Plate mail",
+   "Ring mail"
+  ]
+ },
+ "pacifist_priest": {
+  "body": [],
+  "shields": [],
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "savage_druid": {
+  "body": [],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "savage_priest": {
+  "body": [
+   "Leather"
+  ],
+  "shields": [
+   "Buckler Shield",
+   "Small Shield",
+   "Medium Shield",
+   "Body Shield"
+  ],
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "sensei": {
+  "body": [],
+  "shields": [],
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "amazon_fighter": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Banded mail",
+   "Bronze plate mail"
+  ],
+  "shields": [
+   "Buckler Shield",
+   "Small Shield",
+   "Medium Shield",
+   "Body Shield"
+  ],
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "barbarian_fighter": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "battle_dancer": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Leather"
+  ],
+  "discouraged": []
+ },
+ "beast_rider": {
+  "body": [
+   "Hide",
+   "Leather",
+   "Padded"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "beastmaster_ranger": {
+  "body": [
+   "Leather"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "berserker": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "brushrunner": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ]
+ },
+ "brute": {
+  "body": [
+   "Padded",
+   "Leather"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": [
+   "Buckler Shield",
+   "Small Shield",
+   "Medium Shield",
+   "Body Shield"
+  ]
+ },
+ "chevalier": {
+  "body": [
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "clansman": {
+  "body": [],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "dreamwalker": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Padded",
+   "Leather"
+  ],
+  "discouraged": []
+ },
+ "explorer_ranger": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": [
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate",
+   "Buckler Shield",
+   "Small Shield",
+   "Medium Shield",
+   "Body Shield"
+  ]
+ },
+ "feralan": {
+  "body": [],
+  "shields": [],
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "flamespeaker": {
+  "body": [
+   "Padded",
+   "Leather"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "forest_lord": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": [
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate",
+   "Buckler Shield",
+   "Small Shield",
+   "Medium Shield",
+   "Body Shield"
+  ]
+ },
+ "giant_killer": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Buckler Shield",
+   "Small Shield",
+   "Medium Shield",
+   "Body Shield"
+  ],
+  "discouraged": []
+ },
+ "greenwood_ranger": {
+  "body": [],
+  "shields": [],
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "islander": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Hide"
+  ],
+  "discouraged": []
+ },
+ "justifier": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Leather"
+  ],
+  "discouraged": []
+ },
+ "medicine_man_medicine_woman": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Leather"
+  ],
+  "discouraged": []
+ },
+ "militarist": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Plate mail",
+   "Chain mail"
+  ],
+  "discouraged": []
+ },
+ "mountain_man": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": [
+   "Banded mail",
+   "Brigandine",
+   "Bronze plate mail",
+   "Chain mail",
+   "Field plate",
+   "Full plate",
+   "Plate mail",
+   "Ring mail"
+  ]
+ },
+ "noble_carolingian_warrior": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Chain mail",
+   "Scale mail",
+   "Buckler Shield",
+   "Small Shield",
+   "Medium Shield",
+   "Body Shield"
+  ],
+  "discouraged": []
+ },
+ "noble_warrior": {
+  "body": [
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [
+   "Buckler Shield",
+   "Small Shield",
+   "Medium Shield",
+   "Body Shield"
+  ],
+  "recommended": [],
+  "discouraged": []
+ },
+ "pathfinder_ranger": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Leather",
+   "Padded"
+  ],
+  "discouraged": [
+   "Buckler Shield",
+   "Small Shield",
+   "Medium Shield",
+   "Body Shield"
+  ]
+ },
+ "pirate_outlaw": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": [
+   "Banded mail",
+   "Brigandine",
+   "Bronze plate mail",
+   "Chain mail",
+   "Field plate",
+   "Full plate",
+   "Plate mail",
+   "Ring mail"
+  ]
+ },
+ "plainsrider": {
+  "body": [
+   "Padded",
+   "Leather"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "ravager_barbarian": {
+  "body": [],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "sea_dog": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": [
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ]
+ },
+ "sea_ranger": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Padded",
+   "Leather"
+  ],
+  "discouraged": []
+ },
+ "seer_barbarian": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Padded"
+  ],
+  "discouraged": []
+ },
+ "spiritist": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ]
+ },
+ "squire_paladin": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Chain mail"
+  ],
+  "discouraged": []
+ },
+ "stalker_ranger": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Leather"
+  ],
+  "discouraged": [
+   "Buckler Shield",
+   "Small Shield",
+   "Medium Shield",
+   "Body Shield"
+  ]
+ },
+ "true_paladin": {
+  "body": [
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [
+   "Buckler Shield",
+   "Small Shield",
+   "Medium Shield",
+   "Body Shield"
+  ],
+  "recommended": [],
+  "discouraged": []
+ },
+ "veteran": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Chain mail",
+   "Buckler Shield",
+   "Small Shield",
+   "Medium Shield",
+   "Body Shield"
+  ],
+  "discouraged": []
+ },
+ "witchman": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Hide"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "wizard_slayer": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Hide",
+   "Small Shield"
+  ],
+  "discouraged": []
+ },
+ "wyrmslayer": {
+  "body": [
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ],
+  "shields": [
+   "Medium Shield",
+   "Body Shield"
+  ],
+  "helms": null,
+  "required": [
+   "Medium Shield",
+   "Body Shield"
+  ],
+  "recommended": [
+   "Full plate"
+  ],
+  "discouraged": []
+ },
+ "beggar_thief": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ]
+ },
+ "buccaneer": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ]
+ },
+ "burglar_halfling": {
+  "body": [
+   "Padded",
+   "Leather"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "dwarven_chanter": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail",
+   "Splint mail",
+   "Banded mail"
+  ],
+  "shields": [],
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "elven_minstrel": {
+  "body": [
+   "Padded",
+   "Leather"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "gnome_professor": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "gypsy_bard": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Hide"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "halfling_whistler": {
+  "body": [
+   "Padded"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "jester_bard": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "jongleur": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Padded",
+   "Leather",
+   "Studded leather"
+  ],
+  "discouraged": []
+ },
+ "loremaster": {
+  "body": [
+   "Leather"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "skald": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "true_bard": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail"
+  ],
+  "shields": [],
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "militant_psionicist": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "tribal_psionicist": {
+  "body": [
+   "Leather",
+   "Hide"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "psiologist": {
+  "body": [],
+  "shields": [],
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "danseur": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ]
+ },
+ "warder": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Buckler Shield",
+   "Small Shield",
+   "Medium Shield",
+   "Body Shield"
+  ],
+  "discouraged": []
+ },
+ "savage_hunter": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Leather"
+  ],
+  "discouraged": []
+ },
+ "free_wanderer": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Padded",
+   "Leather"
+  ],
+  "discouraged": []
+ },
+ "allati": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Hide"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "arcanist": {
+  "body": [],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "archeologist": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": [
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ]
+ },
+ "assassin_dragon": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Leather"
+  ],
+  "discouraged": []
+ },
+ "dandy": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather"
+  ],
+  "shields": [],
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "diplomat_dragon": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": [
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ]
+ },
+ "dragonslayer_dragon": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Field plate",
+   "Body Shield"
+  ],
+  "discouraged": []
+ },
+ "kensai": {
+  "body": [],
+  "shields": [],
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "northman": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Medium Shield",
+   "Body Shield"
+  ],
+  "discouraged": [
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ]
+ },
+ "outlaw_dragon": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "scholar_monk": {
+  "body": [],
+  "shields": [],
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "shikari": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": [
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ]
+ },
+ "shukenja": {
+  "body": [],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "slave_warrior": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Padded",
+   "Leather",
+   "Hide"
+  ],
+  "discouraged": []
+ },
+ "thegn": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [
+   "Buckler Shield",
+   "Small Shield",
+   "Medium Shield",
+   "Body Shield"
+  ],
+  "recommended": [
+   "Chain mail",
+   "Small Shield",
+   "Medium Shield"
+  ],
+  "discouraged": []
+ },
+ "wilderness_avenger": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Hide"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "zelganok": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Hide"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "amazon": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Scale mail",
+   "Hide",
+   "Banded mail",
+   "Bronze plate mail"
+  ],
+  "shields": [
+   "Buckler Shield",
+   "Small Shield",
+   "Medium Shield",
+   "Body Shield"
+  ],
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "barbarian": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "gladiator": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "mariner": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": [
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ]
+ },
+ "pirate": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": [
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ]
+ },
+ "savage": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "weapon_master": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "hearth_guard": {
+  "body": [
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "highborn": {
+  "body": [
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "patrician": {
+  "body": [
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "rapid_response_rider": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "wayfinder": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Leather",
+   "Buckler Shield",
+   "Small Shield",
+   "Medium Shield",
+   "Body Shield"
+  ],
+  "discouraged": []
+ },
+ "breachgnome": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Buckler Shield",
+   "Small Shield",
+   "Medium Shield",
+   "Body Shield"
+  ],
+  "discouraged": []
+ },
+ "rocktender": {
+  "body": [
+   "Padded",
+   "Leather"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "stalker_gnome": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Leather"
+  ],
+  "discouraged": [
+   "Buckler Shield",
+   "Small Shield",
+   "Medium Shield",
+   "Body Shield"
+  ]
+ },
+ "corsair_al_qadim": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "desert_rider": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": [
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ]
+ },
+ "hakima": {
+  "body": [],
+  "shields": [],
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "kahin": {
+  "body": [
+   "Hide"
+  ],
+  "shields": [],
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "mamluk": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Scale mail"
+  ],
+  "discouraged": []
+ },
+ "mercenary_barbarian": {
+  "body": [
+   "Hide",
+   "Padded",
+   "Scale mail"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "moralist": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [
+   "Chain mail"
+  ],
+  "discouraged": []
+ },
+ "outland_warrior": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": [
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ]
+ },
+ "spellslayer": {
+  "body": [
+   "Padded",
+   "Leather"
+  ],
+  "shields": [],
+  "helms": [],
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "aperusa": {
+  "body": [],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "frontiersman": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "dragon_rider": {
+  "body": null,
+  "shields": [],
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "dragon_slayer": {
+  "body": [],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "beast_rider_red_steel": {
+  "body": [
+   "Leather",
+   "Studded leather",
+   "Padded",
+   "Hide"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "fighting_monk_red_steel": {
+  "body": [],
+  "shields": [],
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "gaucho": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "honorbound": {
+  "body": null,
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": [
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ]
+ },
+ "noble_red_steel": {
+  "body": [
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail",
+   "Splint mail",
+   "Banded mail",
+   "Bronze plate mail",
+   "Plate mail",
+   "Field plate",
+   "Full plate"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "wokan": {
+  "body": [
+   "Leather",
+   "Padded",
+   "Hide"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "humanoid_bard": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail"
+  ],
+  "shields": [],
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "mine_rowdy": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "pit_fighter": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail",
+   "Brigandine",
+   "Scale mail",
+   "Hide",
+   "Chain mail"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "sellsword": {
+  "body": [
+   "Hide",
+   "Padded",
+   "Scale mail"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "wilderness_protector": {
+  "body": [
+   "Padded",
+   "Leather",
+   "Studded leather",
+   "Ring mail"
+  ],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "witch_doctor": {
+  "body": [],
+  "shields": [],
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ },
+ "alakvalt": {
+  "body": [],
+  "shields": null,
+  "helms": null,
+  "required": [],
+  "recommended": [],
+  "discouraged": []
+ }
+}
