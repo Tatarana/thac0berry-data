@@ -19969,7 +19969,7 @@
     "topic": "Warrior Tables",
     "ruleType": "core_rule",
     "summary": "Tables 13–19: class ability minimums, warrior experience levels, warrior melee attacks per round, fighter's followers, paladin spell progression, ranger abilities and ranger's followers.",
-    "content": "## Table 13: Class Ability Minimums\n\n[TABLE_REF: Table 13: Class Ability Minimums]\n\n* Optional character class. Specialist includes illusionist.\n\n## Table 14: Warrior Experience Levels\n\n[TABLE_REF: Table 14: Warrior Experience Levels]\n\n## Table 15: Warrior Melee Attacks per Round\n\n[TABLE_REF: Table 15: Warrior Melee Attacks per Round]\n\n## Table 16: Fighter's Followers\n\n[TABLE_REF: Leader]\n\n[TABLE_REF: Troops/Followers]\n\n*Player selects type.\n\n[TABLE_REF: Elite Units]\n\n## Table 17: Paladin Spell Progression\n\n[TABLE_REF: Table 17: Paladin Spell Progression]\n\n* Maximum spell ability\n\n## Table 18: Ranger Abilities\n\n[TABLE_REF: Table 17: Ranger Spell Progression]\n\n: * Maximum percentile score\n: ** Maximum spell ability\n\n## Table 19: Ranger's Followers\n\n[TABLE_REF: Table 19: Ranger's Followers]\n\n* If the ranger already has a follower of this type, ignore this result and roll again.",
+    "content": "## Table 13: Class Ability Minimums\n\n[TABLE_REF: Table 13: Class Ability Minimums]\n\n* Optional character class. Specialist includes illusionist.\n\n## Table 14: Warrior Experience Levels\n\n[TABLE_REF: Table 14: Warrior Experience Levels]\n\n## Table 15: Warrior Melee Attacks per Round\n\n[TABLE_REF: Table 15: Warrior Melee Attacks per Round]\n\n## Table 16: Fighter's Followers\n\n[TABLE_REF: Leader]\n\n[TABLE_REF: Troops/Followers]\n\n*Player selects type.\n\n[TABLE_REF: Elite Units]\n\n## Table 17: Paladin Spell Progression\n\n[TABLE_REF: Table 17: Paladin Spell Progression]\n\n* Maximum spell ability\n\n## Table 18: Ranger Abilities\n\n[TABLE_REF: Table 18: Ranger Spell Progression]\n\n: * Maximum percentile score\n: ** Maximum spell ability\n\n## Table 19: Ranger's Followers\n\n[TABLE_REF: Table 19: Ranger's Followers]\n\n* If the ranger already has a follower of this type, ignore this result and roll again.",
     "tables": [
       {
         "tableNumber": "Table 13",
@@ -20430,8 +20430,8 @@
         ]
       },
       {
-        "tableNumber": "Table 17",
-        "title": "Table 17: Ranger Spell Progression",
+        "tableNumber": "Table 18",
+        "title": "Table 18: Ranger Spell Progression",
         "headers": [
           "Ranger Level",
           "Hide in Shadows",
