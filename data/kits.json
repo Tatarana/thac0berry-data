@@ -62863,7 +62863,9 @@
     "classEligibility": {
       "classGroup": "Warrior",
       "subclass": "Gladiator",
-      "allowedClasses": []
+      "allowedClasses": [
+        "Gladiator"
+      ]
     },
     "sourceBook": "The Complete Gladiator's Handbook",
     "features": {
@@ -62924,10 +62926,7 @@
     "setting": "Dark Sun",
     "deity": null,
     "pantheon": null,
-    "titleInChurch": null,
-    "playable": false,
-    "hiddenReason": "class-not-in-app",
-    "note": "Kit of the Dark Sun gladiator class, which the app does not have (allowed classes empty)."
+    "titleInChurch": null
   },
   {
     "id": "beast_trainer",
@@ -62937,7 +62936,9 @@
     "classEligibility": {
       "classGroup": "Warrior",
       "subclass": "Gladiator",
-      "allowedClasses": []
+      "allowedClasses": [
+        "Gladiator"
+      ]
     },
     "sourceBook": "The Complete Gladiator's Handbook",
     "features": {
@@ -62998,10 +62999,7 @@
     "setting": "Dark Sun",
     "deity": null,
     "pantheon": null,
-    "titleInChurch": null,
-    "playable": false,
-    "hiddenReason": "class-not-in-app",
-    "note": "Kit of the Dark Sun gladiator class, which the app does not have (allowed classes empty)."
+    "titleInChurch": null
   },
   {
     "id": "gladiatorial_slave",
@@ -63011,7 +63009,9 @@
     "classEligibility": {
       "classGroup": "Warrior",
       "subclass": "Gladiator",
-      "allowedClasses": []
+      "allowedClasses": [
+        "Gladiator"
+      ]
     },
     "sourceBook": "The Complete Gladiator's Handbook",
     "features": {
@@ -63072,10 +63072,7 @@
     "setting": "Dark Sun",
     "deity": null,
     "pantheon": null,
-    "titleInChurch": null,
-    "playable": false,
-    "hiddenReason": "class-not-in-app",
-    "note": "Kit of the Dark Sun gladiator class, which the app does not have (allowed classes empty)."
+    "titleInChurch": null
   },
   {
     "id": "jazst",
@@ -63085,7 +63082,9 @@
     "classEligibility": {
       "classGroup": "Warrior",
       "subclass": "Gladiator",
-      "allowedClasses": []
+      "allowedClasses": [
+        "Gladiator"
+      ]
     },
     "sourceBook": "The Complete Gladiator's Handbook",
     "features": {
@@ -63146,10 +63145,7 @@
     "setting": "Dark Sun",
     "deity": null,
     "pantheon": null,
-    "titleInChurch": null,
-    "playable": false,
-    "hiddenReason": "class-not-in-app",
-    "note": "Kit of the Dark Sun gladiator class, which the app does not have (allowed classes empty)."
+    "titleInChurch": null
   },
   {
     "id": "montare",
@@ -63159,7 +63155,9 @@
     "classEligibility": {
       "classGroup": "Warrior",
       "subclass": "Gladiator",
-      "allowedClasses": []
+      "allowedClasses": [
+        "Gladiator"
+      ]
     },
     "sourceBook": "The Complete Gladiator's Handbook",
     "features": {
@@ -63220,10 +63218,7 @@
     "setting": "Dark Sun",
     "deity": null,
     "pantheon": null,
-    "titleInChurch": null,
-    "playable": false,
-    "hiddenReason": "class-not-in-app",
-    "note": "Kit of the Dark Sun gladiator class, which the app does not have (allowed classes empty)."
+    "titleInChurch": null
   },
   {
     "id": "professional_gladiator",
@@ -63233,7 +63228,9 @@
     "classEligibility": {
       "classGroup": "Warrior",
       "subclass": "Gladiator",
-      "allowedClasses": []
+      "allowedClasses": [
+        "Gladiator"
+      ]
     },
     "sourceBook": "The Complete Gladiator's Handbook",
     "features": {
@@ -63294,10 +63291,7 @@
     "setting": "Dark Sun",
     "deity": null,
     "pantheon": null,
-    "titleInChurch": null,
-    "playable": false,
-    "hiddenReason": "class-not-in-app",
-    "note": "Kit of the Dark Sun gladiator class, which the app does not have (allowed classes empty)."
+    "titleInChurch": null
   },
   {
     "id": "reaver",
@@ -63307,7 +63301,9 @@
     "classEligibility": {
       "classGroup": "Warrior",
       "subclass": "Gladiator",
-      "allowedClasses": []
+      "allowedClasses": [
+        "Gladiator"
+      ]
     },
     "sourceBook": "The Complete Gladiator's Handbook",
     "features": {
@@ -63368,10 +63364,7 @@
     "setting": "Dark Sun",
     "deity": null,
     "pantheon": null,
-    "titleInChurch": null,
-    "playable": false,
-    "hiddenReason": "class-not-in-app",
-    "note": "Kit of the Dark Sun gladiator class, which the app does not have (allowed classes empty)."
+    "titleInChurch": null
   },
   {
     "id": "charioteer",
