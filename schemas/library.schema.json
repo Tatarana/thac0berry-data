@@ -2281,6 +2281,60 @@
         }
       }
     },
+    "PsionicActive": {
+      "type": "object",
+      "required": [
+        "id",
+        "power",
+        "maintenance",
+        "ticks"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "power": {
+          "type": "string",
+          "description": "Nome do poder (o título da base, ou o escrito à mão)."
+        },
+        "maintenance": {
+          "type": "integer",
+          "description": "PSPs de cada manutenção (perguntado uma vez quando o custo do poder é variável)."
+        },
+        "period": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "round",
+                "turn",
+                "hour",
+                "day"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Período de cada manutenção; null = sem período no texto do poder."
+        },
+        "ticks": {
+          "type": "integer",
+          "description": "Manutenções já pagas (os pauzinhos)."
+        },
+        "target": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Alvo ou observação (contato com quem, quantas criaturas)."
+        }
+      }
+    },
     "PsionicPowerEntry": {
       "type": "object",
       "required": [
@@ -2448,6 +2502,13 @@
             }
           ],
           "description": "Versão dos poderes: original (CPsiH / Deck of Psionic Powers) ou revised (Skills & Powers); ausente = original."
+        },
+        "active": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/PsionicActive"
+          },
+          "description": "Poderes mantidos agora; ausente = nenhum — feito primeiro na web (2026-12-09)."
         }
       }
     },
@@ -3032,6 +3093,13 @@
             }
           ],
           "description": "Versão dos poderes: original (CPsiH / Deck) ou revised (Skills & Powers); ausente = original — feito primeiro na web."
+        },
+        "active": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/PsionicActive"
+          },
+          "description": "Poderes do wild talent mantidos agora; ausente = nenhum — feito primeiro na web (2026-12-09)."
         }
       }
     },
