@@ -2423,6 +2423,17 @@
         },
         "psp": {
           "type": "integer"
+        },
+        "avoidedCombat": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Uso que evitou combate: 15 XP/PSP em vez de 10 (CPsiH Tabela 3); ausente = superou um problema — feito primeiro na web (2026-12-09)."
         }
       }
     },
