@@ -2100,6 +2100,20 @@
           ],
           "description": "Especialização de escola (2026-09-30, Table 22) — `nil` é generalista (comportamento de sempre: nenhum bônus, nenhuma restrição). Fica opcional/`nil` de propósito pra fichas antigas (Mago criado antes desta versão) continuarem decodificando sem ficar preso a uma escola que nunca escolheu."
         },
+        "styleSpecializations": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/StyleSpecialization"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Style Specializations (CFH cap. 4), cada uma custando slots de proficiência em arma; ausente = nenhuma — feito primeiro na web."
+        },
         "companions": {
           "anyOf": [
             {
@@ -2895,6 +2909,29 @@
         "major",
         "minor"
       ]
+    },
+    "StyleSpecialization": {
+      "type": "object",
+      "required": [
+        "style",
+        "slots"
+      ],
+      "properties": {
+        "style": {
+          "type": "string",
+          "enum": [
+            "single-weapon",
+            "two-hander",
+            "weapon-and-shield",
+            "two-weapon"
+          ],
+          "description": "Estilo de luta (Complete Fighter's Handbook, cap. 4)."
+        },
+        "slots": {
+          "type": "integer",
+          "description": "Slots de proficiência em arma gastos (1; Single-Weapon e Weapon and Shield aceitam 2)."
+        }
+      }
     },
     "ThievingSkillEntry": {
       "type": "object",
