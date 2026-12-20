@@ -1956,8 +1956,7 @@
   },
   "kender": {
    "campaignSetting": "Dragonlance",
-   "playable": false,
-   "hiddenReason": "setting-not-in-forge",
+   "playable": true,
    "baseRace": "halfling"
   },
   "kender_mc": {
@@ -1969,27 +1968,69 @@
   },
   "gully_dwarf": {
    "campaignSetting": "Dragonlance",
-   "playable": false,
-   "hiddenReason": "setting-not-in-forge",
+   "playable": true,
    "baseRace": "dwarf"
   },
   "tinker_gnome_minoi": {
    "campaignSetting": "Dragonlance",
-   "playable": false,
-   "hiddenReason": "setting-not-in-forge",
+   "playable": true,
    "baseRace": "gnome",
    "name": "Tinker Gnome"
   },
   "half_elf_krynn": {
    "campaignSetting": "Dragonlance",
-   "playable": false,
-   "hiddenReason": "setting-not-in-forge",
-   "baseRace": "half_elf"
+   "playable": true,
+   "baseRace": "half_elf",
+   "classLevelLimits": [
+    {
+     "class": "Fighter",
+     "levelLimit": 14
+    },
+    {
+     "class": "Ranger",
+     "levelLimit": 16
+    },
+    {
+     "class": "Mage",
+     "levelLimit": 12
+    },
+    {
+     "class": "Cleric",
+     "levelLimit": 14
+    },
+    {
+     "class": "Druid",
+     "levelLimit": 9
+    },
+    {
+     "class": "Thief",
+     "levelLimit": 12
+    },
+    {
+     "class": "Bard",
+     "levelLimit": "unlimited"
+    }
+   ],
+   "note": "Limites da tabela Class/Race Combinations do Tales of the Lance; a mineração misturava o MC Dragonlance Appendix. High Sorcerer (10) e Knight of Solamnia (10) não são classes do app; Mage usa o limite do mago renegado."
   },
   "krynn_minotaur": {
    "campaignSetting": "Dragonlance",
-   "playable": false,
-   "hiddenReason": "setting-not-in-forge"
+   "playable": true,
+   "classLevelLimits": [
+    {
+     "class": "Fighter",
+     "levelLimit": "unlimited"
+    },
+    {
+     "class": "Mage",
+     "levelLimit": 14
+    },
+    {
+     "class": "Cleric",
+     "levelLimit": 10
+    }
+   ],
+   "note": "Limites da tabela Class/Race Combinations do Tales of the Lance (o MC Dragonlance Appendix dava Ranger 8, que o TotL não tem). Mage é o High Sorcerer; Cleric são as Holy Orders."
   },
   "bakali_dragonlance_lizard_man": {
    "campaignSetting": "Dragonlance",

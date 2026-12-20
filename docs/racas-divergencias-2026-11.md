@@ -15,6 +15,7 @@ Gerado por `scripts/build_races.py` (não edite à mão: mude `scripts/race_cura
 | Subraces | Aquatic Elf, Drow, Grey Elf, High Elf, Sylvan Elf, Deep Dwarf, Duergar, Hill Dwarf, Mountain Dwarf, Sundered Dwarf, Forest Gnome, Rock Gnome, Svirfneblin, Furchin, Hairfoot Halfling, Stout Halfling, Tallfellow Halfling | 17 |
 | Council of Wyrms | Amethyst Dragon, Black Dragon, Blue Dragon, Brass Dragon, Bronze Dragon, Cloud Dragon, Copper Dragon, Crystal Dragon, Deep Dragon, Emerald Dragon, Gold Dragon, Green Dragon, Mercury Dragon, Mist Dragon, Red Dragon, Sapphire Dragon, Shadow Dragon, Silver Dragon, Steel Dragon, Topaz Dragon, White Dragon, Yellow Dragon | 22 |
 | Dark Sun | Athasian Human, Athasian Elf, Athasian Dwarf, Athasian Half-Elf, Athasian Halfling, Athasian Aarakocra, Half-Giant, Mul, Pterran, Thri-Kreen | 10 |
+| Dragonlance | Gully Dwarf, Tinker Gnome, Half-Elf (Krynn), Kender, Krynn Minotaur | 5 |
 | Forgotten Realms | Aquatic Elf (Sea of Fallen Stars), Aquatic Half-Elf, Noble Malenti, Shalarin, Triton | 5 |
 | Greyhawk | Half-Greyhawk Dragon | 1 |
 | Planescape | Aasimar, Bariaur (male), Bariaur (female), Genasi (air), Genasi (earth), Genasi (fire), Genasi (water), Githzerai, Modron, Tiefling, Nathri, Nethling | 12 |
@@ -96,10 +97,10 @@ Total: 24 divergências em 16 raças.
 | `voadkyn` | Voadkyn | Complete Book of Humanoids Giant-kin, Voadkyn (CBOH) |  |
 | `wemic` | Wemic | Complete Book of Humanoids Wemic (CBOH) |  |
 
-### Cenário que não está na lista do Forge (18)
+### Cenário que não está na lista do Forge (13)
 
 - **Celts** (2): Fomorian, The Sidhe
-- **Dragonlance** (8): Gully Dwarf, Tinker Gnome, Half-Elf (Krynn), Kender, Kender (Monstrous Compendium), Bakali, Krynn Minotaur, Silver Half-Dragon (Krynn)
+- **Dragonlance** (3): Kender (Monstrous Compendium), Bakali, Silver Half-Dragon (Krynn)
 - **Kara-Tur** (3): Half-Chiang Lung, Half-Shen Lung, Hengeyokai
 - **Savage Coast** (4): Aranea, Lupin, Rakasta, Tortle
 - **Vikings** (1): Trollborn

@@ -10817,8 +10817,7 @@
   {
     "id": "gully_dwarf",
     "name": "Gully Dwarf",
-    "playable": false,
-    "hiddenReason": "setting-not-in-forge",
+    "playable": true,
     "campaignSetting": "Dragonlance",
     "baseRace": "dwarf",
     "source": {
@@ -10949,6 +10948,7 @@
       "demiBardKits",
       "bardCombos"
     ],
+    "racialAbilities": "Vision: Infravision up to 60 feet.\nSpecial Advantages: A gully dwarf may attempt to grovel. Any time he is in a dangerous situation and is not immediately engaged in melee, he may throw himself on the mercy of his attacker, or faint in the hope that he will be ignored in the ensuing melee. This causes his opponents to make a saving throw vs. magic. If they are successful they may attack the gully dwarf. If they fail they may not attack him for 1d6 rounds, but they may restrain him or tie him up. The saving throw is modified by the gully dwarf's level as shown on the Groveling Table.\n\nGroveling Table\n| Level | Modifier |\n| --- | --- |\n| 1-4 | 0 |\n| 5-8 | -2 |\n| 9-12 | -3 |\n| 13+ | -5 |\n\nSpecial Disadvantages: Gully dwarves are usually stupid. A player character gully dwarf is an exception to the rule, being superior to others of his kind by virtue of his ability to think. However, players should not abuse this ability and allow their characters to concoct clever plans and schemes. Intelligence checks may be requested to see if the character could actually come up with such ideas.\n\nThe chance of a magical item failing in the hands of a gully dwarf is increased from 20% to 40%.\n\nThe standard abilities of the base race apply unless stated above:\nInfravision 60 ft. Saving throw bonus vs. wands/staves/rods/spells and vs. poison (+1 per 3½ points of Constitution — see Saving Throws). 20% chance a non-class magic item malfunctions when used. +1 to hit orcs, half-orcs, goblins, hobgoblins; ogres/trolls/giants/titans suffer −4 to hit dwarves. Can detect grade/slope, new construction, shifting walls, stonework traps, and approximate depth underground.",
     "group": "Dragonlance"
   },
   {
@@ -10957,8 +10957,7 @@
     "aliases": [
       "Tinker Gnome (Minoi)"
     ],
-    "playable": false,
-    "hiddenReason": "setting-not-in-forge",
+    "playable": true,
     "campaignSetting": "Dragonlance",
     "baseRace": "gnome",
     "source": {
@@ -11115,13 +11114,13 @@
       "demiBardKits",
       "bardCombos"
     ],
+    "racialAbilities": "Vision: Infravision up to 60 feet.\nSpecial Advantages:\n- Combat Bonuses — Tinker Gnomes receive a  -4 bonus to their Armor Class when attacked by giant class creatures.\n- Detect Underground Features —Tinker Gnomes can locate sloping passages flawed stonework and approximate depth and direction underground.\n\nDetect Underground Features\n| Detect grade or slope in passage | 1-5 on 1d6 |\n| Detect unsafe walls, ceiling, and floors | 1-7 on 1d10 |\n| Determine approximate depth underground | 1-4 on 1d6 |\n| Determine approximate direction underground | 1-3 on 1d6 |\n- Saving Throw Bonus —The Tinker Gnome gains a bonus to their saving throws versus spells:\n\nSaving Throw Bonus\n| Constitution Score | Save vs Wands, Staves, Rods, and Spells |\n| --- | --- |\n| 4-6 | +1 |\n| 7-10 | +2 |\n| 11-13 | +3 |\n| 14-17 | +4 |\n| 18-19 | +5 |\n\nSpecial Disadvantages:\n- None\n\nThe standard abilities of the base race apply unless stated above:\nInfravision 60 ft. Saving throw bonus vs. wands/staves/rods/spells (+1 per 3½ points of Constitution — see Saving Throws). 20% chance a non-class, non-illusionist magic item malfunctions when used. +1 to hit kobolds/goblins; gnolls/bugbears/ogres/trolls/giants/titans suffer −4 to hit gnomes. Can detect grade/slope, unsafe walls/ceilings/floors, and approximate depth/direction underground.",
     "group": "Dragonlance"
   },
   {
     "id": "half_elf_krynn",
     "name": "Half-Elf (Krynn)",
-    "playable": false,
-    "hiddenReason": "setting-not-in-forge",
+    "playable": true,
     "campaignSetting": "Dragonlance",
     "baseRace": "half_elf",
     "source": {
@@ -11179,70 +11178,18 @@
     "classLevelLimits": [
       {
         "class": "Fighter",
-        "levelLimit": 9
-      },
-      {
-        "class": "Ranger",
-        "levelLimit": 11
-      },
-      {
-        "class": "Solamnic Knight",
-        "levelLimit": 10
-      },
-      {
-        "class": "Mage",
-        "levelLimit": 7
-      },
-      {
-        "class": "Wizard of High Sorcery",
-        "levelLimit": 10
-      },
-      {
-        "class": "Cleric",
-        "levelLimit": 5
-      },
-      {
-        "class": "Druid",
-        "levelLimit": "unlimited"
-      },
-      {
-        "class": "Holy Order of the Stars",
-        "levelLimit": "unlimited"
-      },
-      {
-        "class": "Thief",
-        "levelLimit": "unlimited"
-      },
-      {
-        "class": "Bard",
-        "levelLimit": "unlimited"
-      },
-      {
-        "class": "Fighter",
         "levelLimit": 14
-      },
-      {
-        "class": "Solamnic Knight",
-        "levelLimit": 10
-      },
-      {
-        "class": "Mariner",
-        "levelLimit": 10
       },
       {
         "class": "Ranger",
         "levelLimit": 16
       },
       {
-        "class": "Wizard of High Sorcery",
-        "levelLimit": 10
-      },
-      {
         "class": "Mage",
         "levelLimit": 12
       },
       {
-        "class": "Holy Order of the Stars",
+        "class": "Cleric",
         "levelLimit": 14
       },
       {
@@ -11250,23 +11197,24 @@
         "levelLimit": 9
       },
       {
-        "class": "Priest",
-        "levelLimit": 14
-      },
-      {
         "class": "Thief",
         "levelLimit": 12
+      },
+      {
+        "class": "Bard",
+        "levelLimit": "unlimited"
       }
     ],
     "baseMovement": 12,
+    "note": "Limites da tabela Class/Race Combinations do Tales of the Lance; a mineração misturava o MC Dragonlance Appendix. High Sorcerer (10) e Knight of Solamnia (10) não são classes do app; Mage usa o limite do mago renegado.",
     "content": "Special Traits:\n- Finding Secret/Concealed doors:\n  - Passively finding a secret door: one-in-six chance\n  - Searching for a secret door: one-in-three chance\n  - Searching for a concealed portal: One-in-two chance",
+    "racialAbilities": "Vision: Infravision up to 60 feet.\nAttack bonus: None\nResistance: 30% resistance to sleep and all charm related spells.\nSpecial Traits:\n- Finding Secret/Concealed doors:\n  - Passively finding a secret door: one-in-six chance\n  - Searching for a secret door: one-in-three chance\n  - Searching for a concealed portal: One-in-two chance",
     "group": "Dragonlance"
   },
   {
     "id": "kender",
     "name": "Kender",
-    "playable": false,
-    "hiddenReason": "setting-not-in-forge",
+    "playable": true,
     "campaignSetting": "Dragonlance",
     "baseRace": "halfling",
     "source": {
@@ -11345,6 +11293,7 @@
     ],
     "baseMovement": 6,
     "content": "Can exceed the level limits for the allowable classes if they have high prime requisite scores (DMG Table 8).\n\nCan choose to use any kit allowed to halflings. Can choose not to use a kit at all.\n\nSpecial Advantages:\n- Kender who are not thieves have a base 5% chance to perform any thieving skill except Read Languages (no chance) and Climb Walls (40% chance). Dexterity modifiers do apply, but these abilities never increase as the Kender goes up in level.\n- Kender are totally immune to the effects of both magical and nonmagical fear, whether caused by monsters like the mummy or lich or by spells such as scare and symbol of fear.\n- The Taunt: Kender are adept at the art of taunting an enemy until that foe loses all ability for rational thought or restraint and is goaded into an uncontrolled attack. If the victim can understand the Kender's speech, he, she, or it must make a saving throw versus spells (Wisdom bonuses apply). If it fails, the victim will attack the Kender wildly for 1d10 rounds, suffering a -2 penalty to all attack rolls and a +2 penalty to Armor Class.\n\nSpecial Disadvantages:\n- None\n\n**Racial Adjustment for Thieves**\n| PP | OL | F/RT | MS | HS | DN | CW | RL |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| +5% | +5% | +5% | +10% | +15% | +5% | -15% | -5% |",
+    "racialAbilities": "Vision: 30' Infravision\nSpecial Advantages:\n- Kender who are not thieves have a base 5% chance to perform any thieving skill except Read Languages (no chance) and Climb Walls (40% chance). Dexterity modifiers do apply, but these abilities never increase as the Kender goes up in level.\n- Kender are totally immune to the effects of both magical and nonmagical fear, whether caused by monsters like the mummy or lich or by spells such as scare and symbol of fear.\n- The Taunt: Kender are adept at the art of taunting an enemy until that foe loses all ability for rational thought or restraint and is goaded into an uncontrolled attack. If the victim can understand the Kender's speech, he, she, or it must make a saving throw versus spells (Wisdom bonuses apply). If it fails, the victim will attack the Kender wildly for 1d10 rounds, suffering a -2 penalty to all attack rolls and a +2 penalty to Armor Class.\n\nSpecial Disadvantages:\n- None",
     "group": "Dragonlance"
   },
   {
@@ -11503,8 +11452,7 @@
   {
     "id": "krynn_minotaur",
     "name": "Krynn Minotaur",
-    "playable": false,
-    "hiddenReason": "setting-not-in-forge",
+    "playable": true,
     "campaignSetting": "Dragonlance",
     "source": {
       "label": "MC",
@@ -11572,20 +11520,22 @@
     ],
     "classLevelLimits": [
       {
-        "class": "Wizard of High Sorcery",
+        "class": "Fighter",
+        "levelLimit": "unlimited"
+      },
+      {
+        "class": "Mage",
         "levelLimit": 14
       },
       {
-        "class": "Holy Orders of the Stars",
+        "class": "Cleric",
         "levelLimit": 10
-      },
-      {
-        "class": "Ranger",
-        "levelLimit": 8
       }
     ],
     "baseMovement": 12,
+    "note": "Limites da tabela Class/Race Combinations do Tales of the Lance (o MC Dragonlance Appendix dava Ranger 8, que o TotL não tem). Mage é o High Sorcerer; Cleric são as Holy Orders.",
     "content": "- Can track prey by scent with 50% accuracy when following a trail that is one day old or less. For each day after the trail was made, this chance is reduced by 10%.",
+    "racialAbilities": "Vision: Normal\nAttack bonus: 2-8/1-4 (horns and bite) or by weapon\nResistance: None mentioned",
     "kitForms": [
       "minotaur",
       "minotaurs"
