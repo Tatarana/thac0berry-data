@@ -291,7 +291,10 @@ def build(mined, cur):
             for k in copied:
                 r[k] = base[k]
             r["inheritsFromBase"] = copied
-        if r["id"] not in legacy_ids and r["playable"]:
+        curated = cur["races"].get(r["id"], {}).get("racialAbilities")
+        if curated:
+            r["racialAbilities"] = curated
+        elif r["id"] not in legacy_ids and r["playable"]:
             r["racialAbilities"] = compose_abilities(r | {"content": mined[r["source"]["minedId"]].get("content")}, base.get("racialAbilities") if std else None)
             if r["racialAbilities"] is None:
                 del r["racialAbilities"]

@@ -2053,7 +2053,8 @@
      "levelLimit": "unlimited"
     }
    ],
-   "note": "Limites da tabela Class/Race Combinations do Tales of the Lance; a mineração misturava o MC Dragonlance Appendix. High Sorcerer (10) e Knight of Solamnia (10) não são classes do app; Mage usa o limite do mago renegado."
+   "note": "Limites da tabela Class/Race Combinations do Tales of the Lance; a mineração misturava o MC Dragonlance Appendix. High Sorcerer (10) e Knight of Solamnia (10) não são classes do app; Mage usa o limite do mago renegado.",
+   "racialAbilities": "Vision: Infravision up to 60 feet.\nResistance: 30% resistance to sleep and all charm related spells.\nSpecial Traits:\n- Finding Secret/Concealed doors:\n  - Passively finding a secret door: one-in-six chance\n  - Searching for a secret door: one-in-three chance\n  - Searching for a concealed portal: One-in-two chance"
   },
   "krynn_minotaur": {
    "campaignSetting": "Dragonlance",
@@ -2072,7 +2073,8 @@
      "levelLimit": 10
     }
    ],
-   "note": "Limites da tabela Class/Race Combinations do Tales of the Lance (o MC Dragonlance Appendix dava Ranger 8, que o TotL não tem). Mage é o High Sorcerer; Cleric são as Holy Orders."
+   "note": "Limites da tabela Class/Race Combinations do Tales of the Lance (o MC Dragonlance Appendix dava Ranger 8, que o TotL não tem). Mage é o High Sorcerer; Cleric são as Holy Orders.",
+   "racialAbilities": "Vision: Normal\nNatural Armor: AC 7 (thick hide). Minotaurs rarely wear armor beyond leather (-1 AC) and fighters almost always refuse shields.\nNatural attacks: horns (2d4) and bite (1d4), or by weapon.\nWeapons: minotaurs in a warrior class can use the fighter weapon specialization rules. Huge minotaur weapons need Strength 15 or more for others to use without penalty.\nSeafarers: often proficient in Fishing, Rope Use, Seamanship, Swimming, Weather Sense and Navigation."
   },
   "bakali_dragonlance_lizard_man": {
    "campaignSetting": "Dragonlance",
