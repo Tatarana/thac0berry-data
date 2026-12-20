@@ -1957,7 +1957,34 @@
   "kender": {
    "campaignSetting": "Dragonlance",
    "playable": true,
-   "baseRace": "halfling"
+   "baseRace": "halfling",
+   "classLevelLimits": [
+    {
+     "class": "Fighter",
+     "levelLimit": 9
+    },
+    {
+     "class": "Ranger",
+     "levelLimit": 9
+    },
+    {
+     "class": "Cleric",
+     "levelLimit": 8
+    },
+    {
+     "class": "Druid",
+     "levelLimit": 8
+    },
+    {
+     "class": "Thief",
+     "levelLimit": 15
+    },
+    {
+     "class": "Bard",
+     "levelLimit": 6
+    }
+   ],
+   "note": "Limites da tabela Class/Race Combinations do Tales of the Lance."
   },
   "kender_mc": {
    "campaignSetting": "Dragonlance",
@@ -1969,7 +1996,22 @@
   "gully_dwarf": {
    "campaignSetting": "Dragonlance",
    "playable": true,
-   "baseRace": "dwarf"
+   "baseRace": "dwarf",
+   "classLevelLimits": [
+    {
+     "class": "Fighter",
+     "levelLimit": 6
+    },
+    {
+     "class": "Cleric",
+     "levelLimit": 5
+    },
+    {
+     "class": "Thief",
+     "levelLimit": 8
+    }
+   ],
+   "note": "Limites da tabela Class/Race Combinations do Tales of the Lance."
   },
   "tinker_gnome_minoi": {
    "campaignSetting": "Dragonlance",
