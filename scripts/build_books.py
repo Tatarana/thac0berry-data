@@ -43,6 +43,8 @@ BOOKS = [
     ("CBN", "Core"),
     ("TOM", "Core"),
     ("CBE", "Core"),
+    # 2026-12-31: Player's Option: Combat & Tactics, só o movimento (scripts/add_combat_and_tactics.py).
+    ("POCT", "Core"),
     ("DSC", "Dark Sun"),
     ("DK", "Dark Sun"),
     ("WatW", "Dark Sun"),

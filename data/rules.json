@@ -86251,5 +86251,447 @@
       "unarmed combat",
       "multiple specialization"
     ]
+  },
+  {
+    "id": "poct_ch01_movement",
+    "book": "POCT",
+    "chapterNumber": 1,
+    "chapterTitle": "Player's Option Combat System",
+    "breadcrumbs": "Player's Option: Combat & Tactics > Chapter 1: Player's Option Combat System > Movement",
+    "topic": "Movement",
+    "ruleType": "optional_rule",
+    "summary": "Combat movement in squares: base movement by race, adjusted for Strength and Dexterity, then for encumbrance.",
+    "content": "Obviously, **movement** is an important part of a fight. If a character is wielding a sword, he can't hurt anyone with it unless he gets very close to them. The more time a character spends moving, the less he is able to do when he gets there.\n\nIn the standard AD&D game, every character and monster has a base movement rate. Since *Player's Option* combat rounds are shorter than AD&D rounds, each point of that base movement rate allows a PC, NPC, or creature to move one square per combat round in melee scale. A human fighter with a movement rate of 12 can move 12 squares, or 60 feet, in one combat round. If a character moves diagonally, it costs 3 movement points for each 2 squares, rounded up. If a character moves three squares diagonally, it costs 5 movement points: 3 for the first two squares and 2 for the third square.\n\nRemember, this is a conservative advance. Figures can exceed their normal movement rates by *charging, running,* or *sprinting* (see Attack Options, below). The same human fighter sprints 180 feet in a combat round, which isn't bad for an untrained runner wearing sturdy boots, heavy clothes, and carrying a sword.\n\nCharacters determine their combat system movement in three steps:\n- Determine the character's base movement rate from his character race;\n- Adjust the base movement rate for exceptional ability scores;\n- Modify the character's movement due to his encumbrance.\n\n## Base Movement\n\nEvery character (and monster) begins with a base movement determined by race. For monsters, this information appears in the appropriate Monstrous Manual™ accessory under Movement. For characters, the base move varies by race:\n\n[TABLE_REF: Base Movement by Race]\n\nUnless the DM wants to generate ability scores for every NPC in the game, it's safe to assume that any generic member of the race has the base movement rate listed. However, player characters and exceptional NPCs may be able to move faster than normal.\n\n## Exceptional Abilities and Movement\n\nCharacters with exceptional Strength or Dexterity scores can increase their base movement rate beyond the normal limits of their race. Similarly, characters with weaknesses in these areas are slower than others of their kind.\n\n### Strength\n\nAdd the character's hit probability adjustment to her base movement rate. If you are also playing with the Skills & Powers rulebook, add the hit probability adjustment based on the character's Strength/Stamina (not Strength/Muscle) instead.\n\n### Dexterity\n\nAdd the character's reaction adjustment to his base movement rate. If you are also playing with the Skills & Powers rules, use the adjustment for Dexterity/Balance instead.\n\n*For example, Loftos the Swift, a human fighter, has a Strength of 17 and a Dexterity of 16. His Strength gives him a hit probability bonus of +1, and his Dexterity gives him a reaction bonus of +1, too. His base movement rate, therefore, is 12+1+1, or 14.*\n\n## Encumbrance\n\nEven the fastest sprinter won't move so quickly when he's carrying 140 pounds of armor, weapons, and adventuring gear. A character's encumbrance falls into five categories: *none, light, moderate, heavy,* and *severe*. Encumbrance is described in the Player's Handbook in Chapter 6: Money and Equipment.\n\nTo determine the character's encumbrance category, find his Strength and read across the table. The numbers on the table are the breakpoints for each category. A character with a Strength of 14 is not encumbered until he has 56 pounds of gear, lightly encumbered until he has 86 pounds of gear, moderately encumbered until he carries 116 pounds of gear, and heavily encumbered up to a load of 146 pounds.\n\nTo calculate a monster's strength for this purpose, add 3½ points per size category (rounded down) to the monster's base Hit Dice (ignoring plusses). Thus, an ogre has a generic Strength score of 18 (Large creature is size category 4, x 3½ = 14, plus 4 Hit Dice = 18).\n\n[TABLE_REF: Encumbrance Breakpoints]\n\nA creature's final movement is figured by comparing current encumbrance with natural base movement.\n\n[TABLE_REF: Combat Movement by Encumbrance]\n\nIn addition to affecting how far a character can move in a combat round, encumbrance also affects how well a character can fight. Moderately encumbered characters suffer a –1 penalty to attack rolls. Heavily encumbered characters suffer a –2 attack penalty, and their Armor Class suffers a +1 penalty. If the character is severely encumbered, he suffers a –4 penalty to all attacks and a +3 penalty to his Armor Class. Fatigue may temporarily increase a character's effective encumbrance; see Fatigue for more information.\n\n### Simplified Encumbrance\n\nIf the standard encumbrance rules aren't worth the trouble, here's an easier way to do it. Most of the weight a character carries is in armor and weapons. To streamline things, only use the character's armor, shield, and largest weapon when figuring the total weight carried. This slightly favors PCs, but it's much faster than tracking every addition of weight.\n\nIn Chapter Seven, armor is rated with a base encumbrance. This is the typical encumbrance level of a human wearing that armor. For example, plate mail is rated as moderate encumbrance, with a movement of 6 for a typical human. These default values make it easy to eyeball NPC movement rates.\n\nIf you use the simplified encumbrance rule, make sure that it is not abused. If the DM feels that a PC is taking advantage of this rule (for example, carrying dozens of weapons or vast amounts of adventuring gear), he can insist on using the more detailed accounting of the normal encumbrance rules.",
+    "tables": [
+      {
+        "tableNumber": "",
+        "title": "Base Movement by Race",
+        "headers": [
+          "Character Race",
+          "Movement Rate"
+        ],
+        "rows": [
+          [
+            "Human",
+            "12"
+          ],
+          [
+            "Elf or Half-elf",
+            "12"
+          ],
+          [
+            "Dwarf",
+            "6"
+          ],
+          [
+            "Gnome",
+            "6"
+          ],
+          [
+            "Halfling",
+            "6"
+          ]
+        ]
+      },
+      {
+        "tableNumber": "",
+        "title": "Encumbrance Breakpoints",
+        "headers": [
+          "Character Strength",
+          "Light",
+          "Moderate",
+          "Heavy",
+          "Severe"
+        ],
+        "rows": [
+          [
+            "3",
+            "6",
+            "7",
+            "8",
+            "10"
+          ],
+          [
+            "4-5",
+            "11",
+            "14",
+            "17",
+            "20"
+          ],
+          [
+            "6-7",
+            "21",
+            "30",
+            "39",
+            "47"
+          ],
+          [
+            "8-9",
+            "36",
+            "51",
+            "66",
+            "81"
+          ],
+          [
+            "10-11",
+            "41",
+            "59",
+            "77",
+            "97"
+          ],
+          [
+            "12-13",
+            "46",
+            "70",
+            "94",
+            "118"
+          ],
+          [
+            "14-15",
+            "56",
+            "86",
+            "116",
+            "146"
+          ],
+          [
+            "16",
+            "71",
+            "101",
+            "131",
+            "161"
+          ],
+          [
+            "17",
+            "86",
+            "122",
+            "158",
+            "194"
+          ],
+          [
+            "18",
+            "111",
+            "150",
+            "189",
+            "228"
+          ],
+          [
+            "18/01",
+            "136",
+            "175",
+            "214",
+            "253"
+          ],
+          [
+            "18/51",
+            "161",
+            "200",
+            "239",
+            "278"
+          ],
+          [
+            "18/76",
+            "186",
+            "225",
+            "264",
+            "303"
+          ],
+          [
+            "18/91",
+            "236",
+            "275",
+            "314",
+            "353"
+          ],
+          [
+            "18/00",
+            "336",
+            "375",
+            "414",
+            "453"
+          ]
+        ]
+      },
+      {
+        "tableNumber": "",
+        "title": "Combat Movement by Encumbrance",
+        "headers": [
+          "Base Move",
+          "None",
+          "Light",
+          "Moderate",
+          "Heavy",
+          "Severe"
+        ],
+        "rows": [
+          [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "2",
+            "2",
+            "2",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "3",
+            "3",
+            "2",
+            "2",
+            "1",
+            "1"
+          ],
+          [
+            "4",
+            "4",
+            "3",
+            "2",
+            "1",
+            "1"
+          ],
+          [
+            "5",
+            "5",
+            "4",
+            "3",
+            "1",
+            "1"
+          ],
+          [
+            "6",
+            "6",
+            "4",
+            "3",
+            "2",
+            "1"
+          ],
+          [
+            "7",
+            "7",
+            "5",
+            "4",
+            "2",
+            "1"
+          ],
+          [
+            "8",
+            "8",
+            "6",
+            "4",
+            "2",
+            "1"
+          ],
+          [
+            "9",
+            "9",
+            "7",
+            "5",
+            "2",
+            "1"
+          ],
+          [
+            "10",
+            "10",
+            "7",
+            "5",
+            "3",
+            "1"
+          ],
+          [
+            "11",
+            "11",
+            "8",
+            "6",
+            "3",
+            "1"
+          ],
+          [
+            "12",
+            "12",
+            "9",
+            "6",
+            "3",
+            "1"
+          ],
+          [
+            "13",
+            "13",
+            "10",
+            "7",
+            "3",
+            "1"
+          ],
+          [
+            "14",
+            "14",
+            "11",
+            "7",
+            "4",
+            "1"
+          ],
+          [
+            "15",
+            "15",
+            "12",
+            "8",
+            "4",
+            "1"
+          ],
+          [
+            "16",
+            "16",
+            "12",
+            "8",
+            "4",
+            "1"
+          ],
+          [
+            "17",
+            "17",
+            "13",
+            "9",
+            "4",
+            "1"
+          ],
+          [
+            "18",
+            "18",
+            "14",
+            "9",
+            "5",
+            "1"
+          ]
+        ]
+      }
+    ],
+    "relatedRuleIds": [
+      "poct_ch01_combat_actions",
+      "poct_ch01_scale",
+      "phb_ch06_encumbrance"
+    ],
+    "relatedSpells": [],
+    "relatedMagicItems": [],
+    "searchKeywords": [
+      "combat",
+      "fatigue",
+      "movement",
+      "player's option",
+      "combat & tactics"
+    ]
+  },
+  {
+    "id": "poct_ch01_combat_actions",
+    "book": "POCT",
+    "chapterNumber": 1,
+    "chapterTitle": "Player's Option Combat System",
+    "breadcrumbs": "Player's Option: Combat & Tactics > Chapter 1: Player's Option Combat System > Combat Actions",
+    "topic": "Combat Actions",
+    "ruleType": "optional_rule",
+    "summary": "What a character can do in a combat round, and how far each action lets the character move.",
+    "content": "**Combat Actions** Combat actions are basic strategies that a character can follow in a round of combat. Does Argath the Brave stand his ground and wait for the orcs to come to him, or does he charge rashly into the center of their line? Does Rowan the Mage cast a spell or spend her round moving to a better vantage point? You decide when you select your character's combat action for that round.\n\nThere are several factors involved in choosing a combat action. It is dangerous to do anything but attack or parry when your character is threatened by an adjacent opponent. It's downright useless to declare a charge when your character is grappled by a giant constrictor snake.\n\nPlayer characters have the right to choose any action they like in combat, as long as they meet the basic requirements for it. (It makes no sense for a character without magical items to announce that he will use one for his combat action.) However, once the requirements have been met, all options are open. The DM should not disallow a combat action except under the most extreme circumstances. No matter how foolish or difficult something may seem, let the PC try it if he really wants to. (Of course, the DM can assign difficulty modifiers if she deems it necessary.)\n\nThe following choices are available as combat actions in the *Player's Option* combat system:\n\n- Attack\n- Cast a Spell\n- Charge\n- Cover\n- Fire/Throw Missiles\n- Guard\n- Move\n- Parry\n- Run\n- Sprint\n- Unarmed Combat\n- Use a Magical Item\n- Withdraw\n\nEach of these actions is explained in more detail later in this section.\n\n## Combat Actions and Movement\n\nA character's choice of combat action governs how far he can move in a given combat round. For example, a wizard certainly can't move a considerable distance, picking his way through swinging weapons and uneven footing, while attempting to cast a spell, which requires great concentration and precision. Likewise, a warrior cannot safely withdraw from a fight merely by turning and walking away at normal speed. Certain kinds of actions naturally preclude movement, while other choices are actually more effective when larger distances are crossed. Some choices allow for a range of movment options.\n\nThe various combat actions fit into three basic movement categories. These categories include no-move actions, half-move actions, and full-move actions. Some of the combat actions listed above may fit into only one category, while others may function with two or even all three types of movement.\n\n### No-Move Actions\n\nNo-move actions are just that—the character performs some sort of action during her proper action phase, whether it is fighting an opponent or using a wand, without moving significantly during the round. Even if a character chooses any one of the no-move actions, however, she can still adjust her position during her action phase. She can move one square in any direction and choose any facing as a free adjustment to her position. If the character is threatened, she can adjust her position without provoking an attack of opportunity by making sure that her adjustment does not take her out of the enemy's front squares or turn her back to him. No-move actions include:\n- Attack\n- Cast a Spell\n- Cover\n- Fire/Throw Missiles (normal ROF)\n- Guard\n- Parry\n- Unarmed Combat\n- Use a Magical Item\n\n### Half-Move Actions\n\nHalf-move actions allow a character to move up to half his normal movement rate and still perform some other action, such as attacking with a weapon or firing missiles. There are, however, limits to what can be done or how far a character can move and still accomplish these actions. Half-move actions include:\n- Attack\n- Charge\n- Fire/Throw Missiles (half the normal ROF)\n- Guard\n- Unarmed Combat\n- Withdraw\n\n### Full-move Actions\n\nFull-move actions involve a character moving his full normal movement rate (or even more, in some cases) before attempting other actions. Full-Move actions include:\n- Charge\n- Move\n- Run\n- Sprint\n\n## Movement and Initiative\n\nCompare these two actions: one character with a readied bow decides to fire at an orc chieftain 40 feet away, and a second character with a readied sword decides to run over to the orc and take a swing at him. Which action is resolved first? Obviously, the archer's attack will arrive before the swordsman gets his swing. Moving takes time, especially in a 10–15 second combat round.\n\nCharacters don't instantaneously blink across a battlefield just because it's their turn to move. They begin their move at one point in time and then finish moving sometime later. A character who begins his move when fast actions are resolved may finish his move while average or slow actions are resolved.\n\nMovement always begins in a character's base initiative phase and is performed in half-move increments, one phase at a time. For a half-move action, the total amount of movement takes place in a single phase. For a full-move action, the character moves no more than half of his total movement in each of two consecutive phases, so a sprinting character is actually travelling 1.5 times his full normal movement in each of his two movement phases. After any movement is completed for the character, the rest of the combat action is resolved. Note that an action may be delayed by movement, but it will never occur sooner than normal because of movement. In other words, if a fast character with a two-handed sword (a slow weapon) chooses to make a half-move and attack, the half-move occurs in the fast phase, but the attack does not happen until the slow phase (unless the character was charging; see below).\n\nNote that when several allies (characters or creatures that all won or lost initiative together) are acting in the same phase, characters performing actions do so before their companions begin to move.\n\n*For example, Boldo the swordsman intends to take a half-move and attack an orc, while his companion, Fletcher the bowman, prepares to fire an arrow at it. If Boldo's half-move and Fletcher's shot both occur in the same phase, the arrow actually streaks toward the orc before the swordsman lunges forward to close with it.*\n\nAlso note that the 1-square adjustment of a no-move action is considered simultaneous with the action itself. Thus, the adjustment and the no-move action all occur before any normal movement is performed by allies who are eligible to do so during the same phase.\n\n## Combat Movement on the Battle Map\n\nWhen a character actually moves across the battlefield, don't pick up the figure and then drop it back down again several spaces away. Trace the exact path the character is following from square to square on the battle map. A character never knows when there is a trap he may trigger or an invisible enemy threatening part of his planned move.\nCharacters can make any facing changes they want with no cost in movement points during their move. Remember, too, that characters can make a single facing change during an enemy's move if the enemy moves adjacent to them.\n\n## Moving Through Other Figures in Combat\n\nA character can move through a square occupied by a friendly figure as long as that figure isn't threatened or attacking in the current round. Enemies can only occupy the same square if they are grappled or if one is prone. Otherwise, larger creatures can attempt to make an overrun.\n\n### Overruns\n\nWhen a larger creature attempts to move into a smaller, standing enemy's square, it is called an overrun. Mounted figures use their mount's size for this purpose, so a human on a size L horse can overrun a human on foot. Overruns create an attack of opportunity for the figure being stepped on. After the defender's attack, the defender must roll a successful saving throw vs. paralyzation or be knocked down. Even if he does successfully save, he is forced one square away from his current location. This save is modified by a –4 penalty for a creature two sizes larger than the defender, a –8 penalty for a creature three sizes larger, etc.\n\n*For example, a halfling (size S) gets in an ogre's way. After the halfing's attack of opportunity, he must roll a successful saving throw vs. paralyzation or be knocked down. The ogre is two sizes larger, so the saving throw is rolled with a –4 penalty. Even if the halfling successfully saves, he is forced out of the square.*\n\nWhen a defender is knocked down by an overrunning creature, he may suffer a trampling attack. The trampler gets an attack of opportunity that inflicts 1d4 points of damage per difference in size. Even though the defender is prone, no modifiers apply; trampling is an afterthought on the attacker's part. The DM can adjust the damage as he sees fit; very dense creatures such as clay or stone golems may not be seriously hurt by even a giant's trample.\n\n*Continuing our example, the halfling fails his saving throw and is knocked flat by the ogre's rush. The ogre gets a free attack of opportunity and rolls a hit. Since there is a two-category difference in size between them, the halfling suffers 2d4 points of damage. Being trampled by someone ten times your weight can be lethal.*\n\nA prone creature with an enemy in its square may get up by using a full-move action. Since two standing enemy figures cannot occupy the same square, size always wins; the larger of the two creatures displaces the smaller one. In addition, the standing figure always chooses which square the displaced figure enters. If the creatures are of the same size, an opposed Strength roll is made to determine who stays and who is displaced.\n\n*Concluding our example, the halfling decides to rise again to avoid getting trampled some more. Since the ogre is larger than the halfling, the halfling must be displaced one square in order to rise. Since the ogre is also the standing creature, it decides which square the halfling is displaced to. If the roles had been reversed, with the halfling in the square of a prone ogre that wished to stand, the halfling would still have to be displaced, since it is smaller. However, this time the halfing, which is the standing figure, chooses which square to be displaced to.*\n\nOf course, the standing figure might wish to keep the other figure from rising, or the prone figure might decide to fight it out rather than try to rise. If one figure wishes to keep another figure prone, an overbearing attack is necessary, but treat the situation as if the attack roll to hit AC 10 is automatically successful (see Overbearing, Chapter Five).\n\n## Choosing an Action\n\nWhen it is time for a character to select an action for the round, the action is chosen independently without selecting a movement category beforehand. For example, if a warrior chooses to attack, there is no need to declare whether this is a no-move attack or a half-move and attack. The player simply announces that his warrior intends to attack.\n\nThis allows some flexibility in the system so that the ebb and flow of battle does not thwart the characters' actions each round. By waiting until a character's action phase occurs to determine how much movement is needed to perform a chosen action, much of this problem is eliminated.\n\nStill, there are times when characters may be prevented from completing their action by a change in their situation. A spellcaster may have his spell interrupted, or a fleeing character may find himself trapped with no place to run. When a character's action is prevented by an enemy's interference, the action is lost for the round and the character can take no other action for that round.\n\nOn the other hand, characters may sometimes start an action and then think better of it. A character may begin a charge and then pull up short when he realizes he is about to run into a hedge of pikes, or a character who had planned to fire a crossbow may suddenly recognize his target as a potential ally.\n\nAt that point, a character can choose to either hold or abort a combat action when his action phase arises. Holding an action simply involves delaying the intended action for one or more action phases.\n\n*For example, Tyar the Glorious wins initiative and declares that he will attack (because there is an orc in front of him). Tyar would normally perform his attack on the average phase, due to his long sword. However, on the fast phase Twillo the Sly, Tyar's thiefly companion, successfully kills the orc with a backstabbing attack. Tyar sees an ogre that will most likely advance during the average phase, but only after Tyar is elligible to take his attack (since Tyar won initiative). Tyar decides to hold his attack until the slow phase so that he can attack the ogre after it advances.*\n\nA character may also choose to abort his planned action in favor of another. There are some limits to the new choice of actions, and the character's turn automatically bounces to immediately after the very slow phase of the combat round. It is treated like an extra phase and is resolved normally in all respects. See the individual action choices for more details.\n\n## The Actions\n\nBelow are listed each of the actions available to a character and how they are resolved.\n\n### Attack\n\nThis is the basic action for characters and monsters in a fight. When a character chooses to attack, he makes his normal hand-held weapon attacks. Characters and creatures can make a half-move and attack or they can stand their ground and attack as a no-move action.\n\nMonsters with multiple attacks perform all their attacks on the same phase. If a dragon attacks with average speed, its bite, claws, tail, and wing buffets all take place in the average phase of the combat round. Characters using a weapon in each hand strike in the same fashion, during the action phase of the slower weapon.\n\nCharacters who have multiple attacks with the same weapon (such as high-level fighters or weapon specialists) make their first attack normally and then make one attack each phase thereafter until they've resolved all of their multiple attacks. A long sword specialist with two attacks in a round makes his first attack in the average phase and his second in the slow phase of the round.\n\nNormally, a character can combine a move and an attack only by moving first and resolving attacks later. However, a character can choose to attack first and then make a half-move at the end of the round. Note that characters can adjust their position each time they attack, so a hero with multiple attacks could attack several creatures standing apart from each other.\n\nAttacks of opportunity (see Threatening) do not count as a character's attack for the round. It is possible for a creature to get more attacks than normal if its opponent provides it with an opening for an attack of opportunity.\n\nCharacters and monsters may choose a number of attack options, such as *grab, block, trap,* or *disarm*. The fighter might use his bill-hook to pull a mounted opponent off his horse, or he might try to trip the animal. He could even go on the defensive and try to block his enemy's blow. Refer to Attack Options in Chapter Two for more information about the various alternatives.\n\n### Cast a Spell\n\nWizards and priests may choose to cast spells during combat. All spells are assigned an action phase just as weapons are. The character is considered to begin casting in the very fast phase and to finish in the spell's action phase. If the spellcaster is injured by an attack during the casting, the spell is lost.\n\nSpells and spell-like abilities are assigned action phases based on their casting times:\n\n[TABLE_REF: Spell Action Phases]\n\nWhen a character casts a spell, she loses any Dexterity benefit to her Armor Class, since she must hold still and concentrate to make the spell work. After the spell has been cast, the mage or priest may apply her Dexterity bonus to her Armor Class again. If the spellcaster doesn't cast a very slow spell, she can take a half-move at the end of the round.\n\nPsionic powers take effect during a randomly determined phase, regardless of the psionic creature's regular Base Phase.\n\n### Charge\n\nCharacters and monsters can charge to rapidly close for combat and make an attack. Charging is a full-move action, but a charging character may move 1½ times his base movement when he charges. A knight with a movement of 6 can charge an enemy up to 9 spaces away.\n\nCharacters begin their charge on their base initiative, moving up to one-half the distance of the charge. In the following phase, they move the remainder of the distance. Unlike most attack forms, the charge attack is resolved the moment the attacker arrives. If the knight above has a base initiative of fast and an opponent is standing 7 squares away, the knight moves 5 spaces in the fast phase and 2 more in the average phase, at which point he attacks immediately.\n\nCharging (which might more accurately be called the reckless attack) gives characters several advantages but also imposes some penalties. The charging character gains a +2 bonus on his attack roll. Some weapons, such as lances, are suited for charging and inflict double damage when used in a charge.\n\nBecause they are so intent on the attack, however, charging characters are at a disadvantage defensively. They lose all Dexterity bonuses to Armor Class and suffer a +1 penalty to AC in addition to that. Guarding characters with weapons longer than the charger's automatically strike first. In addition, characters can set spears (see Guard) against charges.\n\n### Cover\n\nA character with a cocked and loaded crossbow, or an arrow nocked and drawn in a bow, can announce that he is covering an opponent within his weapon's short range. The covering character can only choose to cover a single square on the board, as long as that square is within the weapon's short range and in sight. Only characters with a weapon proficiency slot in bow or crossbow can cover someone in this manner. Covering situations usually are created by the circumstances of the initial encounter; for example, an archer may surprise his enemy, cover him, and order him to drop his weapon. Characters can also declare a combat action to cover someone.\n\nSince the arrow or bolt is ready to be fired, the covering character's first shot is fast (or very fast if the character is a specialist.) See Bows and Crossbows in Chapter Seven. The covering character automatically wins initiative against the covered target. It is possible for a very fast creature to beat out the shot of a proficient archer, but even very fast creatures can be covered by a specialist.\n\nThe character can hold his cover until later in the round, if he wants to see what his target is going to do. He can fire first in any later phase. After the first shot has been loosed, the covering character can perform the rest of his missile fire at the regular action phase and rate of fire.\n\nThe covering shot itself is made with a +2 bonus to the attack roll. Covering is handy for freezing opponents in their tracks, since everybody knows how quickly an arrow or bolt can be released once it is drawn.\n\nCovering can also be used with any hand-held bladed weapon—basically, the character puts her sword to an opponent's throat in a single adjacent square and menaces him. The victim must be stunned, dazed, pinned, unconscious, or surprised for a character to cover him with a melee weapon. As with bows and crossbows, the covering character automatically wins initiative against her target and can attack in the fast phase, or in the very fast phase if she is a specialist. The attack is made with a +2 bonus to hit, and the critical number (see Critical Hits in Chapter Six) drops to a 16.\n\n### Fire/Throw Missiles\n\nFiring missiles and throwing hand-held weapons (including splashing holy water or oil) is another basic action that is very common in combat. The character can stand still and attack at his full rate of fire, or he can make a half-move and fire or throw missiles at 1/2 his normal rate.\n\nThe one exception to this move-and-fire routine is for missile weapons that have a rate of fire less than 1/round (this includes large crossbows and most firearms). In this case, the character wielding such a weapon can move half his normal rate and still fire the weapon *only on the initial discharge of the weapon*. The weapon is assumed to be loaded and cocked. After this first shot, the character can only fire the weapon as a no-move action.\n\nFiring or throwing missiles is dangerous when a character is threatened by another creature, since it creates an attack of opportunity. The only exception to this rule is during the same combat round that the threatening creature actually moves up to threaten the character. The character can get his shots in while his enemy closes, but after that he had better switch to a melee weapon.\n\nCharacters with multiple missile attacks in the same combat round perform their first attack on the normal action phase, and then follow with one missile per phase until they've completed their full rate of fire. For example, a dart specialist has 3 attacks per round with his darts, a fast weapon. He therefore throws his first dart in the fast phase, the second in the average phase, and the third in the slow phase.\n\nSome monsters, such as manticores, may have multiple missiles that are fired simultaneously. These attacks are all resolved in the same phase.\n\n### Guard\n\nWhen a character guards, she waits for her opponents to come to her. Guarding is a half-move action, or a no-move action if the character stands her ground. A guarding character strikes the moment an attacker moves into the guarding character's threatening squares, regardless of her actual initiative and action phase. The only way an enemy can attack a guarding character first is with a longer-ranged weapon.\n\nIf a guarding character is attacked by a charging character, the character that won initiative attacks first (unless one of the characters has a longer-ranged weapon than the other). If both the charging and guarding characters have weapons of equal range, then the character with the larger weapon strikes first. Guarding characters are considered to be *set for charge*, and spears and spear-like polearms inflict double damage against charging creatures (see Chapter Seven).\n\n*For example, Aerwen loses initiative and is armed with a long sword, normally a weapon of average speed. A very fast size M creature takes a half-move to attack her with claws in the fast phase, but since Aerwen is guarding, she attacks first. If the very fast creature were charging, it would attack first since it won initiative for the round. If Aerwen had a long spear (range 2), she would get the first blow despite the creature's charge.*\n\nIf no one attacks a guarding character, she can abort to an attack at the end of the round and take a half-move to reach someone.\n\n### Move\n\nMoving allows a character to cover a lot of ground without dropping his defenses. Moving is normally a full-move action, but if a character only moves half his maximum move or less, he can consider it a half-move action instead.\n\nMovement normally begins on a character's base initiative, without modifiers for weapon speed. Each half-move a character makes requires one phase, so a fast character does half his move in the fast phase and finishes his move in the average phase.\n\n### Parry\n\nSometimes the best thing to do is take cover and try not to get clobbered. Any character can choose to parry as a combat action. Parrying is a no-move action that is in effect for the entire combat round. If a character parries, he cannot move, attack, or cast spells.\n\nParrying reduces a nonwarrior character's Armor Class by one-half his level. A 6th-level wizard with an AC of 5 who parries reduces his AC to 2. Warriors who choose to parry reduce their AC by one-half their level, plus one. A 6th-level fighter gets an AC bonus of 4 by parrying.\n\n### Run\n\nA character can double his base movement by running. Running is considered a full-move action; the character can't do anything else in the same combat round that he runs. Running on a battlefield is dangerous; the character loses all Dexterity bonuses to his Armor Class and suffers a +1 AC penalty on top of that. In addition, he is considered to be charging if he runs into a square threatened by an opponent with a set spear.\n\nCharacters can maintain a run as long as they have the necessary fatigue points (see Fatigue, below). Outside of combat, they can run for a number of rounds equal to their Constitution score. After that, they must stop and rest. See Jogging and Running in the Player's Handbook under Chapter 14: Time and Movement for more information.\n\n### Sprint\n\nA character can triple his base movement by sprinting. Like running, sprinting is a full-move action that drops the character's defenses for the round.\n\n### Unarmed Combat\n\nAny character may choose to make an unarmed attack instead of attacking with his weapons. There are four basic types of unarmed combat: punching, wrestling, overbearing, and martial arts. Refer to Chapter Five for more information on resolving unarmed attacks.\n\nA character can perform an unarmed attack on his base initiative if he doesn't have to move to reach his target, or he can take a half-move action to close for combat. Attacking armed opponents (including monsters with natural attacks) is dangerous for an unarmed fighter; if the character attacks an armed creature that is threatening him, he suffers an immediate attack of opportunity from his intended victim. The armed defender gains a +4 bonus on his attack roll and his damage roll against an unarmed attacker.\n\nMonsters with natural weaponry almost never make unarmed attacks. However, it is possible for intelligent creatures to “pull in their claws” and try to batter a character into unconsciousness. Monsters without natural attacks may resort to unarmed combat if they are disarmed or want to capture their enemy.\n\n### Use A Magical Item\n\nGenerally, a character can use a magical item as a fast action or make a half-move and use an item as an average action. Some magical items take more or less time, as noted below:\n\n[TABLE_REF: Magical Item Action Phases]\n\nFor most magical items with functions that do not emulate combat or spellcasting actions, the magic of the item is activated during the resolution step at the end of the round. In a few cases where powers take an unusual amount of time to activate, the DM is the final arbiter. If an item combines weapon-like characteristics and miscellaneous magic, such as a rod of lordly might, it should be treated as a weapon when being used to attack and as a magical item when its other functions are being used.\n\n### Withdraw\n\nWithdrawing is the only safe way to leave a square that is threatened by an opponent. When a character withdraws, he backs carefully away from his opponent without turning his back or creating an attack of opportunity for his opponent.\n\nWithdrawing is a half-move that takes place on the character's base initiative. A withdrawing character cannot attack or cast spells, although he can still get attacks of opportunity.",
+    "tables": [
+      {
+        "tableNumber": "",
+        "title": "Spell Action Phases",
+        "headers": [
+          "Casting Time",
+          "Phase"
+        ],
+        "rows": [
+          [
+            "1-3",
+            "Fast"
+          ],
+          [
+            "4-6",
+            "Average"
+          ],
+          [
+            "7-9",
+            "Slow"
+          ],
+          [
+            "1 round or more",
+            "Very Slow"
+          ]
+        ]
+      },
+      {
+        "tableNumber": "",
+        "title": "Magical Item Action Phases",
+        "headers": [
+          "Item",
+          "Phase"
+        ],
+        "rows": [
+          [
+            "Potion",
+            "Average"
+          ],
+          [
+            "Scroll",
+            "Very Slow"
+          ],
+          [
+            "Rod, Staff, or Wand",
+            "Fast"
+          ],
+          [
+            "Miscellaneous Magical Item",
+            "Average"
+          ]
+        ]
+      }
+    ],
+    "relatedRuleIds": [
+      "poct_ch01_movement",
+      "poct_ch01_scale",
+      "phb_ch06_encumbrance"
+    ],
+    "relatedSpells": [],
+    "relatedMagicItems": [],
+    "searchKeywords": [
+      "actions",
+      "attack of opportunity",
+      "combat",
+      "combat actions",
+      "critical hit",
+      "disadvantage",
+      "fatigue",
+      "initiative",
+      "player's option",
+      "combat & tactics"
+    ]
+  },
+  {
+    "id": "poct_ch01_scale",
+    "book": "POCT",
+    "chapterNumber": 1,
+    "chapterTitle": "Player's Option Combat System",
+    "breadcrumbs": "Player's Option: Combat & Tactics > Chapter 1: Player's Option Combat System > Scale",
+    "topic": "Scale",
+    "ruleType": "optional_rule",
+    "summary": "Melee scale (5-foot squares) and missile scale (5-yard squares) on the battle map.",
+    "content": "In normal combat situations, each 1-inch square on the map represents an area 5 feet square. This is referred to as melee **scale**. Under certain special circumstances, each 1-inch square can represent 5 yards. This is known as missile scale.\n\n## Melee Scale\n\nThe melee scale is the default scale for battles that take place indoors, inside dungeons, in darkness or fog, or at close range. As long as the combatants are all starting within 50 or 60 yards of each other, most battle maps are big enough to run in melee scale from the start. This will save you the trouble of converting from missile scale to melee scale during the battle (see Missile Scale, below).\nIn melee scale, remember that spell and missile ranges are based on yards, not feet. A thrown dagger normally has a short range of 10 yards, or 30 feet. In melee scale, this is 6 squares on the battle map. A spell with a 30-yard range can be targeted 18 squares away.\n\n## Range\n\nMost characters and monsters can only make melee attacks against creatures standing in one of their front spaces. However, some weapons provide extra reach for characters, and some monsters cover a greater area because of size.\n\n### Weapons\n\nMany polearms are assigned a range, much like missile weapons. A polearm with a range of 2 can strike enemies standing in the character's front square or any adjacent square beyond the row of front squares.\n\nSome weapons are defined as *range only* weapons. Pikes and lances fall into this category. These weapons can be used to make normal attacks in the squares they can reach but cannot be used against targets in between the wielder and the weapon's point.\n\nCreatures wielding range 2 or larger weapons or natural attack forms cannot make melee attacks through an occupied square to another square unless as part of a spear or pike hedge (see Chapter Two).\n\n### Monsters\n\nAny Large creature armed with a weapon adds 1 to its range, due to its great natural reach. For example, an ogre wielding a spear (normally range 1) has a range of 2 with the weapon. Any Huge creature armed with a weapon adds 2 to the weapon's range. A Gargantuan creature adds 3 to a weapon's range; a titan swinging a 15-foot sword endangers an enemy quite a ways off.\n\nSome monsters may also have natural attacks that allow them to strike opponents at ranges greater than 1.\n\n## Missile Scale\n\nSome battles may open in missile scale, which is five *yards* to the square. The only reason to set up a battle in missile scale is when the two hostile forces try to engage each other with spells or missiles at ranges greater than 50 yards or so. Naturally, this usually happens in outdoor settings with good visibility. If neither side has any missile or spell capability, there is no reason to set up the battle in missile scale. Save yourself the trouble of converting and set it up in melee scale from the start.\n\n*For example, the heroes encounter a party of orcs while climbing a high mountain pass. The DM decides that the two groups spot each other at a range of 500 yards, since there isn't much cover. Nothing happens until the groups close to 210 yards, since that is the maximum range of the party's longbows. The DM tells the players that they begin the battle in missile scale, 42 squares away from the orcs.*\n\nIn missile scale, characters and monsters move 1/3 as fast as normal. A character that could normally move 12 squares in a combat round can only move four spaces per round in missile scale. There are nine melee squares in a single missile square, so up to nine Man-sized creatures can occupy a square when missile scale is in effect.\n\nSince all spell and missile weapon ranges are expressed in yards, it is easy to figure ranges in missile scale. A target eight squares away is actually 40 yards distant.\n\n## Switching Scale\n\nWhen two opposing creatures move adjacent to each other, it's time to switch the scale from missile to melee scale. Select one figure as an anchor, and move all the other figures three times as far from the anchor as they were. In effect, you're zooming in on the battle.\nAn easier but less accurate method of zooming in on the battle is to simply announce that you're switching scale and allow both players and monsters to get a second set-up. As long as everyone sticks by the spirit of the set-up, just eyeball it. Make certain that the opposing forces have three times as many squares between them as they did before the scale was zoomed in.\n\n## Combined Scale\n\nA handy way to keep track of where the party members are in relation to each other is to have them set up their marching order in melee scale. Set up the monster group in melee scale in relation to each other. Now, assume that all the spaces between the party and the monsters are missile squares. Make sure you indicate where the scale changes by setting a pencil or ruler on the map.\nThis combined scale method assures that monsters trying to close under missile fire have to withstand the normal amount of attacks before they get close enough for melee. It's also useful for determing the areas of effect of any spells cast at the opposing group. When any two opposing characters come in contact, switch the scale.",
+    "tables": [],
+    "relatedRuleIds": [
+      "poct_ch01_movement",
+      "poct_ch01_combat_actions",
+      "phb_ch06_encumbrance"
+    ],
+    "relatedSpells": [],
+    "relatedMagicItems": [],
+    "searchKeywords": [
+      "combat",
+      "scale",
+      "player's option",
+      "combat & tactics"
+    ]
   }
 ]

@@ -90,93 +90,99 @@
     "order": 15
   },
   {
+    "id": "POCT",
+    "title": "Player's Option: Combat & Tactics",
+    "setting": "Core",
+    "order": 16
+  },
+  {
     "id": "DSC",
     "title": "Dark Sun Campaign Setting",
     "setting": "Dark Sun",
-    "order": 16
+    "order": 17
   },
   {
     "id": "DK",
     "title": "Dragon Kings",
     "setting": "Dark Sun",
-    "order": 17
+    "order": 18
   },
   {
     "id": "WatW",
     "title": "The Will and the Way",
     "setting": "Dark Sun",
-    "order": 18
+    "order": 19
   },
   {
     "id": "TKA",
     "title": "Thri-Kreen of Athas",
     "setting": "Dark Sun",
-    "order": 19
+    "order": 20
   },
   {
     "id": "DoD",
     "title": "Domains of Dread",
     "setting": "Ravenloft",
-    "order": 20
+    "order": 21
   },
   {
     "id": "PCS",
     "title": "Planescape Campaign Setting",
     "setting": "Planescape",
-    "order": 21
+    "order": 22
   },
   {
     "id": "PWH",
     "title": "The Planewalker's Handbook",
     "setting": "Planescape",
-    "order": 22
+    "order": 23
   },
   {
     "id": "TIP",
     "title": "The Inner Planes",
     "setting": "Planescape",
-    "order": 23
+    "order": 24
   },
   {
     "id": "SofS",
     "title": "Sea of Fallen Stars",
     "setting": "Forgotten Realms",
-    "order": 24
+    "order": 25
   },
   {
     "id": "FA",
     "title": "Faiths & Avatars",
     "setting": "Forgotten Realms",
-    "order": 25
+    "order": 26
   },
   {
     "id": "PP",
     "title": "Powers & Pantheons",
     "setting": "Forgotten Realms",
-    "order": 26
+    "order": 27
   },
   {
     "id": "TotL",
     "title": "Tales of the Lance",
     "setting": "Dragonlance",
-    "order": 27
+    "order": 28
   },
   {
     "id": "CWS",
     "title": "Council of Wyrms Setting",
     "setting": "Council of Wyrms",
-    "order": 28
+    "order": 29
   },
   {
     "id": "AA",
     "title": "Arabian Adventures",
     "setting": "Al-Qadim",
-    "order": 29
+    "order": 30
   },
   {
     "id": "CShaH",
     "title": "The Complete Sha'ir's Handbook",
     "setting": "Al-Qadim",
-    "order": 30
+    "order": 31
   }
 ]
