@@ -67,6 +67,8 @@ BOOKS = [
     # GT4b (2026-10-12): Al-Qadim, pelas páginas da wiki (scripts/add_al_qadim.py).
     ("AA", "Al-Qadim"),
     ("CShaH", "Al-Qadim"),
+    # 2026-12-31: material HomeBrew da mesa, a classe Psi Warrior (scripts/add_psi_warrior.py).
+    ("HB", "HomeBrew"),
 ]
 
 

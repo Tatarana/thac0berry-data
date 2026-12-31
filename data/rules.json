@@ -86693,5 +86693,31 @@
       "player's option",
       "combat & tactics"
     ]
+  },
+  {
+    "id": "hb_ch01_psi_warrior",
+    "book": "HB",
+    "chapterNumber": 1,
+    "chapterTitle": "Character Classes",
+    "breadcrumbs": "HomeBrew > Character Classes > Psi Warrior",
+    "topic": "Psi Warrior (HomeBrew)",
+    "ruleType": "optional_rule",
+    "summary": "A HomeBrew class of the warrior group: a fighter with a limited number of psionic powers that strengthen his body, his senses and his blows.",
+    "content": "**HomeBrew class**, adapted from the Psychic Warrior of D&D 3.5 to the *Complete Psionics Handbook*.\n\n**Ability Requirements:** Strength 13, Intelligence 12, Wisdom 15, Constitution 11\n**Prime Requisites:** Strength and Wisdom\n**Races Allowed:** Human and half-elf; any other race with the DM's approval\n**Alignment:** Any\n\nThe psi warrior is a fighter whose latent psionic talent was awakened by extreme physical and mental discipline. He casts no spells and studies no arcane lore: he manifests a limited number of psionic powers, almost always meant to strengthen his own body, his senses or his blows in combat.\n\nThe psi warrior belongs to the warrior group. He rolls d8 for hit points up to 9th level and gains 3 hit points per level after that. He uses the fighter's experience table, weapon and nonweapon proficiency slots (weapon specialization included), number of attacks per round, exceptional Strength, Constitution bonus, starting money and racial level limits. If his Strength and Wisdom are both 16 or more, he gains a 10% bonus to the experience points he earns. A psi warrior has no kits and cannot be multi-classed or dual-classed.\n\n### Level Progression\n\n| Level | THAC0 | Devotions | Sciences |\n|---|---|---|---|\n| 1 | 20 | 2 | — |\n| 2 | 20 | 2 | — |\n| 3 | 18 | 3 | 1 |\n| 4 | 18 | 3 | 1 |\n| 5 | 16 | 4 | 1 |\n| 6 | 16 | 4 | 2 |\n| 7 | 14 | 5 | 2 |\n| 8 | 14 | 5 | 2 |\n| 9 | 12 | 6 | 3 |\n| 10 | 12 | 6 | 3 |\n| 11 | 10 | 7 | 3 |\n| 12 | 10 | 8 | 4 |\n| 13 | 8 | 8 | 4 |\n| 14 | 8 | 9 | 4 |\n| 15 | 6 | 10 | 5 |\n| 16 | 6 | 10 | 5 |\n| 17 | 4 | 11 | 5 |\n| 18 | 4 | 12 | 6 |\n| 19 | 2 | 12 | 6 |\n| 20 | 2 | 13 | 6 |\n\n### Saving Throws\n\nAt each level, the better of the warrior and the psionicist saving throws.\n\n| Level | Paralyzation, Poison or Death Magic | Rod, Staff or Wand | Petrification or Polymorph | Breath Weapon | Spell |\n|---|---|---|---|---|---|\n| 1-4 | 13 | 15 | 10 | 16 | 15 |\n| 5-6 | 11 | 13 | 9 | 13 | 14 |\n| 7-8 | 10 | 12 | 9 | 12 | 13 |\n| 9-10 | 8 | 10 | 8 | 9 | 11 |\n| 11-12 | 7 | 9 | 8 | 8 | 10 |\n| 13-14 | 5 | 7 | 6 | 5 | 8 |\n| 15-16 | 4 | 6 | 5 | 4 | 7 |\n| 17+ | 3 | 5 | 4 | 4 | 6 |\n\n### Psionic Powers\n\n* The psi warrior chooses his powers only from the psi warrior list, in four disciplines, all open from 1st level: Clairsentience, Psychokinesis, Psychometabolism and Psychoportation. His powers have no prerequisites, he has no primary discipline, and the psionicist's rule of two devotions per science in each discipline does not apply.\n* PSPs at 1st level: the base score for Wisdom, plus the modifiers for Intelligence and Constitution (*Complete Psionics Handbook*, Table 5). Each new level: 8 + the Wisdom modifier.\n* He recovers PSPs in the same way as a psionicist, but never during combat.\n* In one round he can use one normal power plus one power with a preparation time of 0. Devotions can never be combined.\n* He has no defense modes and cannot have a wild talent.\n\n### Benefits\n\n* +1 on saving throws against mental and psionic attacks and charm effects.\n* Psionic Detection as a free nonweapon proficiency.\n\n### Hindrances\n\n* A psi warrior who wears armor heavier than studded leather loses access to his PSPs for that day. Shields are allowed; hide armor is not.",
+    "tables": [],
+    "relatedRuleIds": [
+      "cpsih_ch01_psionic_strength_points",
+      "cpsih_ch02_power_checks"
+    ],
+    "relatedSpells": [],
+    "relatedMagicItems": [],
+    "searchKeywords": [
+      "psi warrior",
+      "psychic warrior",
+      "homebrew",
+      "psionics",
+      "warrior",
+      "PSP"
+    ]
   }
 ]

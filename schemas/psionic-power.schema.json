@@ -70,6 +70,13 @@
             "type": "string"
           }
         },
+        "exclusiveClasses": {
+          "description": "Classes que podem aprender o poder (HomeBrew: Psi Warrior). Ausente = regra normal do Psionicist. O iPad ainda ignora.",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
         "tacticalCombat": {
           "anyOf": [
             {
