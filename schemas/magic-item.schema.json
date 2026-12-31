@@ -122,6 +122,16 @@
           "items": {
             "$ref": "#/$defs/SpellRef"
           }
+        },
+        "movement": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MovementEffect"
+            },
+            {
+              "type": "null"
+            }
+          ]
         }
       }
     },
@@ -382,6 +392,74 @@
             "null"
           ],
           "description": "Dano, cura ou observação do item quando difere da magia."
+        }
+      }
+    },
+    "MovementEffect": {
+      "type": "object",
+      "description": "Efeito no movimento de quem usa o item (scripts/add_magic_item_movement.py). Só a web lê.",
+      "required": [],
+      "additionalProperties": false,
+      "properties": {
+        "base": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Movimento base que o item dá."
+        },
+        "bonus": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Soma ou desconto fixo."
+        },
+        "multiplier": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Multiplica o movimento."
+        },
+        "multiplierForTwo": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Com dois do mesmo item."
+        },
+        "slowedOverPounds": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Perde 1 a cada 10 lb acima disto (corpo + equipamento)."
+        },
+        "maxLoad": {
+          "enum": [
+            "unencumbered",
+            "light",
+            "moderate",
+            "heavy",
+            "severe",
+            null
+          ],
+          "description": "Só vale até esta carga."
+        },
+        "when": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Só vale nesta situação: explicado, não aplicado."
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Ressalva do livro."
         }
       }
     }

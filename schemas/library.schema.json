@@ -826,6 +826,20 @@
             }
           ]
         },
+        "baseMovement": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Movimento base que o item dá (12, 18, 24...); ausente/null = o do item em que se baseia, se houver."
+        },
+        "movementBonus": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Soma ou desconto fixo no movimento."
+        },
         "basedOn": {
           "anyOf": [
             {
