@@ -160,6 +160,12 @@ decisões, descartados, lista para decisão do usuário, perícias sem regra): `
 - O repo do iPad precisa de `python Scripts/sync_data.py` (lá). Os kits novos de classe que o app não tem ou
   `allowedClasses` vazio nunca aparecem no iPad por classe; os campos novos são ignorados lá.
 
+## Itens mágicos que mudam o movimento (`movement`)
+
+O que o item faz com o andar de quem o usa (base, bônus, multiplicador, limite de peso), lido do texto;
+a web calcula Movement e Combat Movement com ele. `scripts/add_magic_item_movement.py` (2026-12-31).
+Itens criados têm `baseMovement` e `movementBonus` (`CustomMagicItemData`).
+
 ## Funções ativáveis dos itens mágicos (`power.uses`)
 
 O que um item lança ou ativa (magia equivalente, cargas por uso, limite por dia, efeito), lido à
