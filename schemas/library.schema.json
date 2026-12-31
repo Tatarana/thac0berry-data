@@ -338,6 +338,7 @@
         "Anchorite",
         "Gypsy",
         "Gladiator",
+        "Psi Warrior",
         "Guerreiro",
         "Paladino",
         "Patrulheiro",
@@ -2311,12 +2312,13 @@
           "enum": [
             "kit",
             "race",
-            "tribe"
+            "tribe",
+            "class"
           ]
         },
         "name": {
           "type": "string",
-          "description": "Nome do kit, da raça ou da tribo que deu a proficiência."
+          "description": "Nome do kit, da raça, da tribo ou da classe que deu a proficiência."
         }
       }
     },

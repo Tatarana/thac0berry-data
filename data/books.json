@@ -184,5 +184,11 @@
     "title": "The Complete Sha'ir's Handbook",
     "setting": "Al-Qadim",
     "order": 31
+  },
+  {
+    "id": "HB",
+    "title": "HomeBrew",
+    "setting": "HomeBrew",
+    "order": 32
   }
 ]
