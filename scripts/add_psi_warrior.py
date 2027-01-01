@@ -332,6 +332,7 @@ At each level, the better of the warrior and the psionicist saving throws.
 
 * +1 on saving throws against mental and psionic attacks and charm effects.
 * Psionic Detection as a free nonweapon proficiency.
+* Nonweapon proficiencies of the General, Warrior and Psionicist groups at their normal slot cost; those of other groups cost one extra slot.
 
 ### Hindrances
 
